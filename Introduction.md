@@ -1,4 +1,3 @@
-<img src="https://github.com/ShotgunNinja/Kerbalism/blob/master/misc/guide.png" width=466 align=right />
 **Kerbalism** is a gameplay mod for Kerbal Space Program, designed to make my *(and now, your)* game more interesting by being not trivial and at the same time not frustrating either.
 
 New mechanics are introduced, representing some of the problems that a real space program must overcome.
