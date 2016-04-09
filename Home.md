@@ -13,13 +13,5 @@
 - [[Planner|planner-gui]]
 - [[Background Simulation|background]]
 - [[Science Tweaks|science-tweaks]]
-- References
-    - Modules
-        - [[Scrubber|module-scrubber]]
-        - [[Greenhouse|module-greenhouse]]
-        - [[Entertainment|module-entertainment]]
-        - [[Malfunction|module-malfunction]]
-        - [[Antenna|module-antenna]]
-        - [[TankLight|module-tanklight]]
-    - [[Hooks|hooks]]
-        - DisableKerbal
+- [[Modules]]
+- [[Hooks|hooks]]
