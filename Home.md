@@ -14,4 +14,4 @@
 - [[Background Simulation|background]]
 - [[Science Tweaks|science-tweaks]]
 - [[Modules]]
-- [[Hooks|hooks]]
+- [[Hooks Test]]
