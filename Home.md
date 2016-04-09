@@ -1,6 +1,9 @@
 ![](https://github.com/ShotgunNinja/Kerbalism/blob/master/misc/banner.png)
 - [[Introduction|introduction]]
-- [[Life Support|life-support]]
+- [[Climate Control|climate-control]]
+- [[Food & Oxygen|food-and-oxygen]]
+- [[Scrubber|scrubber]]
+- [[Greenhouse|greenhouse]]
 - [[Quality of Life|quality-of-life]]
 - [[Malfunctions|malfunctions]]
 - [[Signals|signals]]
