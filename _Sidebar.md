@@ -1,1 +1,0 @@
-<img src="https://github.com/ShotgunNinja/Kerbalism/blob/master/misc/guide.png" width=466 align=right />
