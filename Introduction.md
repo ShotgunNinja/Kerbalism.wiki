@@ -9,4 +9,4 @@ A *coherent background simulation* of the mechanics and resources is central to 
 
 Some mechanics rely on randomness to some degree, and this may seem unfair. However, as Seneca said, *quod non dedit fortuna, non eripit*. After all, space is hard. How hard you are about to discover.
 
-<img src="https://github.com/ShotgunNinja/Kerbalism/blob/master/misc/guide.png" align=right />
+<img src="https://github.com/ShotgunNinja/Kerbalism/blob/master/misc/guide.png" border=20 />
