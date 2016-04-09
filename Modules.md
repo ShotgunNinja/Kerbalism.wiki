@@ -54,12 +54,8 @@ Add the *Antenna* module to parts that can transmit data in some way or another.
 | relay_cost    |               | ElectricCharge per-second when relay is active
 | min_transmission_cost|        | ElectricCharge per-Mbit when transmitting data from a distance of zero
 | max_transmission_cost|        | ElectricCharge per-Mbit when transmitting data from the max distance
-| packetInterval|               | For compatibility with *ModuleDataTransmitter*, just set it to 1.0
-| packetSize    |               | For compatibility with *ModuleDataTransmitter*, just set it to 1.0
-| packetResourceCost|           | For compatibility with *ModuleDataTransmitter*, overwritten by the mod anyway
-| requiredResource|             | For compatibility with *ModuleDataTransmitter*, set it as ElectricCharge
-| DeployFxModules|              | Same meaning as in ModuleDataTransmitter
 
+*Note that Antenna inherit ModuleDataTransmitter and you can/should specify all its properties too, with the notable exceptions of packetInterval, packetSize, packetResourceCost and requiredResources that get overwritten by the mod.* 
 
 ###TankLight
 The *TankLight* module can be used to play an animation when resources in a part get below a threshold, and play it in reverse when the resource get back above that threshold.
