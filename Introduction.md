@@ -1,4 +1,4 @@
-**Kerbalism** is a gameplay mod for Kerbal Space Program, designed to make my *(and now, your)* game more interesting by being not trivial and at the same time not frustrating either.
+**Kerbalism** is a gameplay mod for Kerbal Space Program, designed to make the game more interesting by being not trivial and at the same time not frustrating either.
 
 New mechanics are introduced, representing some of the problems that a real space program must overcome.
 They mimic reality as much as it is possible, gameplay-wise, without crossing the boundary of *realism for the sake of it*.
