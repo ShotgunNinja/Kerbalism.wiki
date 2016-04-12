@@ -1,4 +1,4 @@
-In *Hooks.cs* you can find the class *Kerbalism_Hooks*, designed to permit interaction with Kerbalism from other mods  without compiling against it nor depending on its presence in any way.
+In *Hooks.cs* you can find the class *Kerbalism_Hooks*, designed to permit interaction with Kerbalism from other mods  without compiling against it. Just copy its source somewhere in your code and call the functions.
 
 As you can see, there isn't much there actually. Mostly because I couldn't think of anything else. You can request a new hook by raising an *Issue*.
 
