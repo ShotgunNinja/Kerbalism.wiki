@@ -12,7 +12,7 @@ Sensors data can be transmitted completely. Goos, MatLab and surface samples hav
 ###Changed experiment situation and biome masks
 Eva reports are biome-dependent only on the surface *(no more 'orbit eva dance')* and are not possible in flight *(no more 'ladder eva dance')*. Other experiments masks have also been tweaked.
 
-###Increment mass of Goo and MatLab
+###Increased mass of Goo and MatLab
 Their mass was ridiculously low. Now these experiments are hard to carry around, especially during re-entry. You may want to ditch your MatLab before re-entry.
 
 ###Telemetry experiment
