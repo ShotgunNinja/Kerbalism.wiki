@@ -11,7 +11,7 @@ You can also enable and disable Scrubbers in the editor, both to set the initial
 | ---------------| -----------
 | Off            | Disabled by the player
 | No power       | There is not enough *ElectricCharge*
-| No CO2         | There is not enough *CO2* (a pseudo-resource produced by Kerbals, you don't see it)
+| No CO2         | There is not enough *CO2* (not enough Kerbals / too many Scrubbers)
 | Running        | The *Scrubber* is running, all values nominal
 | Intake         | The vessel is inside a breathable atmosphere, *Oxygen* tanks are refilling
 
