@@ -20,10 +20,11 @@ All scrubbers have a level of *efficiency*, determined at time of launch by the 
 
 Efficiency *does* make the difference: it start at a modest level but rise rapidly with each new related technology.
 
-| TECHNOLOGY                  | EFFICIENCY    | EFFECT ON LIFE EXPECTANCY (compared to zero efficiency)
+| TECHNOLOGY                  | EFFICIENCY    | EFFECT ON LIFE EXPECTANCY **
 | --------------------------- |:-------------:| --:
 | start                       | *50%*         | 2.0
 | miniaturization             | *60%*         | 2.5
 | precision engineering       | *70%*         | 3.3
 | science tech                | *80%*         | 5.0
 | experimental science        | *90%*         | 10.0
+** *compared to not having a scrubber*
