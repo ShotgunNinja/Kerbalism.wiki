@@ -16,7 +16,7 @@ You can also enable and disable Scrubbers in the editor, both to set the initial
 | Intake         | The vessel is inside a breathable atmosphere, *Oxygen* tanks are refilling
 
 ###Efficiency
-All scrubbers have a level of *efficiency*, determined at time of launch from the techonological progress of your space agency. You can't upgrade a scrubber after its vessel has been launched.
+All scrubbers have a level of *efficiency*, determined at time of launch by the techonological progress of your space agency. You can't upgrade a scrubber after its vessel has been launched.
 
 Efficiency *does* make the difference: it start at a modest level but rise rapidly with each new related technology.
 
