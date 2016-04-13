@@ -13,7 +13,7 @@ As you have figured out from the previous paragraph, traveling outward from the 
 We noticed that access to actual soil *does* improve growth. This mean greenhouses on the surface of celestial bodies will grow faster, making them more practical for our *(highly hypothetical)* colonies.
 
 ###Waste Bonus
-Greenhouses can benefit from fertilizer. And what better source than the Kerbals excrements? *Yes, excrements.*
+Greenhouses can benefit from fertilizer. And what better source than the Kerbals own *waste*?
 
 ###Harvest
 Finally, if you managed to overcome all difficulties and actually survive long enough to see a crop grow to fruition, then you deserve a full harvest of Food. It will be stored right in your vessel, and the *Greenhouse* process will start over again.
