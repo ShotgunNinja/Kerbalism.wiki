@@ -19,4 +19,4 @@ Greenhouses can benefit from fertilizer. And what better source than the Kerbals
 Finally, if you managed to overcome all difficulties and actually survive long enough to see a crop grow to fruition, then you deserve a full harvest of Food. It will be stored right in your vessel, and the *Greenhouse* process will start over again.
 
 ###Emergency Harvest
-Unpredictable situations can leave you starving in space while a greenhouse that has grown for some time, but isn't quite ready for harvest yet, is sitting right next to you. In these cases, you can choose to perform an *emergency harvest* by right clicking on it. Granted, it will give you much less *Food* than it should. But you'll survive another day, and that is what count.
+Unpredictable situations can leave you starving in space while a greenhouse that has grown for some time, but isn't quite ready for harvest yet, is sitting right next to you. In these cases, you can choose to perform an *emergency harvest* by right clicking on it. Granted, it will give you much less *Food* than it should. But you'll survive another day, and that is what matter.
