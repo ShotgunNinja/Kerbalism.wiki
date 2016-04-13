@@ -5,7 +5,7 @@ Embedded in all manned pods, it will reclaim back some of the used *Oxygen* at t
 ###State
 Right click on any pod that has an embedded scrubber to see its current state and to enable or disable it.
 
-You can also enable and disable Scrubbers in the editor, both for set the initial state at launch and to have the [[Planner]] include it in its calculations or not. It is enabled by default.
+You can also enable and disable Scrubbers in the editor, both to set the initial state at launch and to have the [[Planner]] include it in its calculations or not. It is enabled by default.
 
 | STATE          | DESCRIPTION
 | ---------------| -----------
