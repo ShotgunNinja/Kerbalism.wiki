@@ -15,7 +15,7 @@ Ultimately, Kerbals will break after some time. Rotate the crew on your space st
 ###Breakdown
 When Kerbals reach their limits, things could get a bit unpredictable. Sure they will not die for lack of quality of life, but after a while their mental capabilities will start to degenerate and finally they'll *breakdown*.
 
-|Type of breakdown | Description                                            | Effects
+|Type              | Description                                            | Effects
 |------------------|------------------------------------------------------- |-------------------------
 |Mumbling          | A Kerbal has been in space for too long                | *none*
 |Argument          | The crew is arguing constantly about pointless matters | *none*
