@@ -1,0 +1,16 @@
+Just when you through that space may not be that hard after all, turns out it is filled with deadly radiation.
+
+###Magnetosphere
+Some celestial bodies have a magnetosphere that extend far into space, protecting anything inside it from some form of radiations. You are usually safe inside a magnetosphere.
+
+###Radiation Belts
+Magnetospheres may have a region populated by extremely charged particles. Crossing this *belt* will expose your crew to extreme level of radiations, so do it quickly if you must.
+
+###Cosmic Radiations
+The vast expanse of space seems to be filled with radiation coming from the galaxy. We didn't notice it before because our magnetosphere protect us from it.
+
+###Storm Radiation
+Coronal mass ejections from the Sun will hit planetary systems from time to time, causing short but intense radiation to all vessels caught outside a magnetosphere and in direct line of sight with the Sun. While weaker than belt-level radiation, you shouldn't overestimate the effects on your Kerbals.
+
+###Shielding
+We have the means to protect us from radiation. Well, not exactly, but at least we can delay their effects by equipping our vessels with Shielding. All manned command pods can be loaded with a special resource called *Shielding*. It weights a lot, and with increased crew capacity comes increased shielding requirements!
