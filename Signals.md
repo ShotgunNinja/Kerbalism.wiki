@@ -1,4 +1,4 @@
-Science data transmission and remote probe control *require a link* home. Celestial bodies block the signal, while other vessels can act as relay. Antennas *have range* and wildly different data transmission costs, that scale with distance. Signal processing can be improved by researching technologies, leading to increased ranges. *Magnetic storms* can disrupt communications.
+Science data transmission and remote probe control *require a link* home. Celestial bodies block the signal, while other vessels can act as relay. Antennas *have range* and wildly different data transmission costs, that scale with distance. Signal processing can be improved by researching technologies, leading to increased ranges. *Magnetic storms* can blackout communications.
 
 ###Relay
 Every antenna can relay signals coming from other vessels. This must be esplicitly enabled per-antenna, as the act of relaying cost *ElectricCharge*, even in background. To enable or disable relaying for an antenna click on it with the *RMB* and select *'Enable/Disable relay'*. All antennas have different *relay costs*, choose wisely.
@@ -18,5 +18,5 @@ As you progress and discover new technologies, the [Error Correcting Code](https
 | large electrics        | 66%              | 4.4x
 | experimental electrics | 100%             | 6.6x
 
-###Magnetic storms
-When a [Coronal Mass Ejection](https://en.wikipedia.org/wiki/Coronal_mass_ejection) from the Sun hit a body magnetosphere, all communications are disrupted for some time. See the [[Space Weather]] section for more details.
+###Blackouts
+When a [Coronal Mass Ejection](https://en.wikipedia.org/wiki/Coronal_mass_ejection) from the Sun hit a magnetosphere, the signal-to-noise ratio drop to zero. Communications will blackout until the solar storm is over.
