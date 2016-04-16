@@ -11,7 +11,7 @@ From left to right:
 - malfunctions
 - link status
 
-###Problem Icons
+###Problem icons
 |   |   |
 |---|---|
 |![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/sun-black.png) | Vessel is not in direct sunlight
