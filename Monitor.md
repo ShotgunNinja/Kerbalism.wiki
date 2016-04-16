@@ -28,10 +28,36 @@ From left to right:
 | ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/plant-yellow.png) | Greenhouse is growing slowly
 | ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/plant-red.png) | Greenhouse is not growing
 
+###Battery icon
+|   |   |
+|---|---|
+| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/battery-white.png) | *ElectricCharge* above 20%
+| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/battery-yellow.png) | *ElectricCharge* below 20%
+| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/battery-red.png) | no *ElectricCharge* left
+
+###Supply icon
+|   |   |
+|---|---|
+| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/box-white.png) | *Food/Oxygen* above 20%
+| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/box-yellow.png) | *Food/Oxygen* below 20%
+| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/box-red.png) | no *Food/Oxygen* left
+
+###Malfunctions icon
+|   |   |
+|---|---|
+| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/wrench-white.png) | No malfunctions
+| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/wrench-yellow.png) | *Minor* malfunctions
+| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/wrench-red.png) | *Major* malfunctions
+
+
+###Signal icon
+|   |   |
+|---|---|
+| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/signal-white.png) | Direct link
+| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/signal-yellow.png) | Signal relayed by another vessel
+| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/signal-red.png) | No link / Blackout
 
 ###Vessel Config & Notes
 Clicking on a vessel in the monitor will show the *vessel config* panel, where its possible to disable and re-enable warning messages per-category, if so desired. It is also possible to show and modify notes per-vessel, that can be useful is some situations.
-<img src='https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/monitor1.png' align=right />
 
-###Vessel Notes
-TODO
+![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/monitor1.png)
