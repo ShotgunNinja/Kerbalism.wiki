@@ -4,8 +4,8 @@ The *vessel monitor* is available in the space center, the tracking station and 
 
 From left to right:
 - vessel name
-- name of the body the vessel is currently around
-- cycles through problem icons, if any
+- body name
+- problem icons, if any
 - battery level
 - food & oxygen level
 - malfunctions
