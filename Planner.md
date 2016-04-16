@@ -4,8 +4,7 @@ All the calculations are done relative to a target *body* and *situation*, that 
 
 Hover the mouse on an etry to show tooltips with explanations and additional informations.
 
-![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/planner_0.png)
-![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/planner_1.png)
+
 
 The planner make some assumptions, as a matter of fact. Plan for the worst case scenario, expect the unexpected. Remember the wise words of *Wernher von Kerman* himself:
 
