@@ -55,7 +55,7 @@ From left to right:
 |---|---|
 | ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/signal-white.png) | Direct link
 | ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/signal-yellow.png) | Signal relayed by another vessel
-| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/signal-red.png) | No link / Blackout
+| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/signal-red.png) | No signal / Blackout
 
 ###Vessel Config & Notes
 Clicking on a vessel in the monitor will show the *vessel config* panel, where its possible to disable and re-enable warning messages per-category, if so desired. It is also possible to show and modify notes per-vessel, that can be useful is some situations.
