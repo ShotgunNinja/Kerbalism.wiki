@@ -1,4 +1,4 @@
-Temperatures in space range from ridiculously low to extremely high. To assure the survival of Kerbals, manned pods internal space is *climatized*. This cost *ElectricCharge*, in proportion to the difference between the external and the *survival temperature (295K, 21.85°C)*.
+Temperatures in space range from ridiculously low to extremely high. To assure the survival of Kerbals, the internal environment of manned pods is *climatized*. This cost *ElectricCharge*, in proportion to the difference between the external and the *survival temperature (295K, 21.85°C)*.
 
 When a pod can't be climatized for lack of *ElectricCharge*, Kerbals will start to freeze or burn. They can be expected to survive for a few minutes in this situation, depending on the external temperature *(about 30min in low orbit around the home body)*.
 
