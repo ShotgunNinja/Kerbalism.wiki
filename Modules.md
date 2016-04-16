@@ -17,7 +17,7 @@ Add the *Greenhouse* module to, well, things that grow food.
 | PROPERTY      | DEFAULT       | DESCRIPTION
 | ------------- |:-------------:| ---
 | ec_rate       |               | ElectricCharge consumption per-second at max lamps intensity
-| waste_rate    |               | Amount of Waste required to activate the *waste bonus* (see [[Greenhouse]])
+| waste_rate    |               | Amount of Waste required to activate the *waste bonus*
 | harvest_size  |               | Amount of Food produced at harvest time
 | growth_rate   |               | Grow rate per-second in average light conditions
 | animation_name|               | Name of animation used to open/close the shutters
