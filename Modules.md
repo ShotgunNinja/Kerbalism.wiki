@@ -17,7 +17,7 @@ Add the *Greenhouse* module to, well, things that grow food.
 | PROPERTY      | DEFAULT       | DESCRIPTION
 | ------------- |:-------------:| ---
 | ec_rate       |               | ElectricCharge consumption per-second at max lamps intensity
-| waste_rate    |               | Amount of Waste required to activate the *waste bonus*
+| waste_rate    |               | Amount of Waste required to activate the waste bonus
 | harvest_size  |               | Amount of Food produced at harvest time
 | growth_rate   |               | Grow rate per-second in average light conditions
 | animation_name|               | Name of animation used to open/close the shutters
@@ -35,7 +35,7 @@ Add the *Entertainment* module to a part that somehow should reduce stress of Ke
 *Note thar entertainment rates of components are multiplied together, so you may want to use values greater than 1.0*
 
 ###Malfunction
-Adding the *Malfunction* module will enable the [[Malfunction]] mechanics for the part. It only support parts containing one or more of the following modules: *ModuleEngines*, *ModuleEnginesFX*, *ModuleDeployableSolarPanel*, *ModuleGenerator*, *ModuleResourceConverter*, *ModuleResourceHarvester*, *ModuleReactionWheel*, *Antenna*.
+Adding the *Malfunction* module will enable the [[Malfunctions]] mechanic for the part. It only support parts containing one or more of the following modules: *ModuleEngines*, *ModuleEnginesFX*, *ModuleDeployableSolarPanel*, *ModuleGenerator*, *ModuleResourceConverter*, *ModuleResourceHarvester*, *ModuleReactionWheel*, *Antenna*.
 
 Kerbalism add the Malfunction module to all compatible parts it can find. So it make sense to specify the following property for a part using the *AFTER[Kerbalism]* directive of *ModuleManager*, if the default values aren't good enough.
 
