@@ -22,4 +22,4 @@ When Kerbals reach their limits, things could get a bit unpredictable. Sure they
 |Fat Finger        | The wrong button was pressed on the control panel      | Loss of science data
 |Rage              | A component was the victim of your Kerbal's rage       | A component malfunctioned
 |Depressed         | Somebody is not respecting the rationing guidelines    | Loss of *Food*
-|Wrong Valve       | The wrong valve is opened for lack of concentration    | Loss of *Oxygen* 
+|Wrong Valve       | The wrong valve was opened for lack of concentration   | Loss of *Oxygen* 
