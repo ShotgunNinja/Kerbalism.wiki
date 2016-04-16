@@ -13,4 +13,4 @@ The vast expanse of space seems to be filled with radiation coming from the gala
 [Coronal Mass Ejection](https://en.wikipedia.org/wiki/Coronal_mass_ejection) from the Sun will hit planetary systems from time to time, causing short but intense radiation to all vessels caught outside a magnetosphere and in direct line of sight with the Sun. While weaker than belt-level radiation, you shouldn't overestimate the effects on your Kerbals.
 
 ###Shielding
-We have the means to protect us from radiation. Well, not exactly, but at least we can delay their effects by equipping our vessels with Shielding. All manned command pods can be loaded with a special resource called *Shielding*, that weights a lot.
+We have the means to protect us from radiation. Well, not exactly, but at least we can delay their effects by shielding our vessels. All manned command pods can be loaded with a special resource, called *Shielding*, that weights a lot and reduce the radiation reaching the crew. 
