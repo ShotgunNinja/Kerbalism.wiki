@@ -6,5 +6,5 @@ As you can see, there isn't much there actually. Mostly because I couldn't think
 Return true if Kerbalism is installed.
 
 ###`void DisableKerbal(string k_name, bool disabled)`
-Disable or enable again resource consumption for a specific kerbal. It does nothing if Kerbalism isn't installed.
-This can be useful, for example, if a mod put kerbals in some special state where life support resource consumption doesn't make sense *(eg: hibernation)*.
+Disable or re-enable Kerbalism mechanics for a specific Kerbal. It does nothing if Kerbalism isn't installed.
+This can be useful, for example, if a mod put Kerbals in some special state where life support resource consumption doesn't make sense *(eg: hibernation)*. The disabled state is serialized.
