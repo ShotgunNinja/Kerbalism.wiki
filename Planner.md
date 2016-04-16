@@ -2,7 +2,7 @@ The *vessel planner* is available in the editors. It provide estimated life expe
 
 All the calculations are done relative to a target *body* and *situation*, that can be changed by clicking on the respective labels.
 
-Hover the mouse on an etry to show tooltips with explanations and additional informations.
+Hover the mouse on an entry to show tooltips with explanations and additional informations.
 
 ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/planner_0.png)
 ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/planner_1.png)
