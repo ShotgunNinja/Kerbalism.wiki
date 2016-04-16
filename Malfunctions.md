@@ -1,7 +1,7 @@
 Components fail and usually they do it just when you need them. Plan for redundancy.
 
 ###Malfunctions
-In the extreme environments of space, our components can't maintain their original specs for long. They will degrade over time. Malfunction effects *stacks*. This mean a component never fail completely, But multiple malfunctions can effectively reduce its specs to the point of it being useless.
+In the extreme environments of space, our components can't maintain their original specs for long. They will degrade over time. Malfunction effects *stacks*. This mean a component never fail completely, but multiple malfunctions can effectively reduce its specs to the point of it being useless.
 
 | Component         | Malfunction effect
 |-------------------|-------------------
