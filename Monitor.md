@@ -1,6 +1,6 @@
 The *vessel monitor* is available in the space center, the tracking station and in flight. It show the state of your vessels and Kerbals.
 
-<img src='https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/monitor0.png' align=right />
+<img src='https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/monitor_0.png' align=right />
 
 From left to right:
 - vessel name
@@ -60,4 +60,4 @@ From left to right:
 ###Vessel Config & Notes
 Clicking on a vessel in the monitor will show the *vessel config* panel, where its possible to disable and re-enable warning messages per-category, if so desired. It is also possible to show and modify notes per-vessel, that can be useful is some situations.
 
-![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/monitor1.png)
+![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/monitor_1.png)
