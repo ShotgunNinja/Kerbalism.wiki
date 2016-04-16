@@ -10,3 +10,28 @@ From left to right:
 - food & oxygen level
 - malfunctions
 - link status
+
+###Problem Icons
+|   |   |
+|---|---|
+|![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/sun-black.png) | Vessel is not in direct sunlight
+| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/storm-yellow.png) | Solar storm inbound
+| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/storm-red.png) | Solar storm in progress
+| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/radiation-yellow.png) | Exposed to intense ratiation
+| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/radiation-red.png) | Exposed to extreme ratiation
+| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/health-yellow.png) | Kerbal doesn't feel well
+| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/health-red.png) | Kerbal is about to die
+| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/brain-yellow.png) | Kerbal is losing his/her mind
+| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/brain-red.png) | Kerbal is breaking down
+| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/recycle-yellow.png) | Scrubber is disabled
+| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/recycle-red.png) | Scrubber has not enough power to run
+| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/plant-yellow.png) | Greenhouse is growing slowly
+| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/plant-red.png) | Greenhouse is not growing
+
+
+###Vessel Config & Notes
+Clicking on a vessel in the monitor will show the *vessel config* panel, where its possible to disable and re-enable warning messages per-category, if so desired. It is also possible to show and modify notes per-vessel, that can be useful is some situations.
+<img src='https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/monitor1.png' align=right />
+
+###Vessel Notes
+TODO
