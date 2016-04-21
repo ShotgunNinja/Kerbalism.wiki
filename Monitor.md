@@ -61,3 +61,8 @@ From left to right:
 Clicking on a vessel in the monitor will show the *vessel config* panel, where is possible to disable and re-enable warning messages per-category, if so desired. It is also possible to show and modify notes per-vessel, useful is some situations.
 
 ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/monitor_1.png)
+
+###Groups and Filtering
+From the *vessel config* you can see and change the *group* a vessel is assigned to. The group is just a string. When at least one of the vessel is assigned to a group, the *filter bar* will appear at the bottom of the monitor. Click on it and type a group string to hide all vessels except the members of that group.
+
+![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/filter.gif)
