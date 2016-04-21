@@ -8,3 +8,8 @@ Return true if Kerbalism is installed.
 ###`DisableKerbal(string k_name, bool disabled)`
 Disable or re-enable Kerbalism mechanics for a specific Kerbal. It does nothing if Kerbalism isn't installed.
 This can be useful, for example, if a mod put Kerbals in some special state where life support resource consumption doesn't make sense *(eg: hibernation)*. The disabled state is serialized.
+
+###`InjectRadiation(string k_name, double amount)`
+Expose the specified Kerbal to an arbitrary amount of radiation, in rad.
+Amount can be negative to remove radiation.
+You probably want to scale the amount by TimeWarp.FixedDeltaTime if you are calling this function at every simulation step.
