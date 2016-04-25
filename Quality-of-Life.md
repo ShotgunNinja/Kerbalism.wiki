@@ -23,3 +23,6 @@ When Kerbals reach their limits, things could get a bit unpredictable. Sure they
 |Rage              | A component was the victim of your Kerbal's rage       | A component malfunctioned
 |Depressed         | Somebody is not respecting the rationing guidelines    | Loss of *Food*
 |Wrong Valve       | The wrong valve was opened for lack of concentration   | Loss of *Oxygen* 
+
+###Internal Areas
+If you are using the [ConnectedLivingSpace](https://github.com/codepoetpbowden/ConnectedLivingSpace) mod, all _Living Space_ and _Entertainment_ calculations are relative to a contiguous internal area of the vessel. If you are not using it, the whole vessel is considered a single internal area instead.
