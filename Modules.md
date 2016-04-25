@@ -35,6 +35,17 @@ Add the *Entertainment* module to a part that somehow should provide comfort to 
 
 *Note thar entertainment rates of components are multiplied together, so you may want to use values greater than 1.0*
 
+###GravityRing
+The *GravityRing* is module for parts that implement rotating habitats.
+
+| PROPERTY        | DEFAULT       | DESCRIPTION
+| :-:             | :-:           | ---
+| description     |               | A *(possibly funny)* description of how the part is providing relief to the Kerbals
+| entertainment_rate |            | Comfort rate at max rotation speed
+| ec_rate         |               | *ElectricCharge* per-second consumed at max rotation speed
+| open_animation  |               | An animation to inflate or otherwise 'prepare' the habitat
+| rotate_animation |              | An animation to rotate the habitat, will be played on loop
+
 ###Malfunction
 Adding the *Malfunction* module will enable the [[Malfunctions]] mechanic for the part. It only support parts containing one or more of the following modules: *ModuleEngines*, *ModuleEnginesFX*, *ModuleDeployableSolarPanel*, *ModuleGenerator*, *ModuleResourceConverter*, *ModuleResourceHarvester*, *ModuleReactionWheel*, *Antenna*.
 
