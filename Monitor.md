@@ -65,7 +65,7 @@ Clicking on a vessel in the monitor will show the *vessel config* panel, where i
 ###Vessel Info Window
 Right clicking on a vessel in the monitor will show the *vessel info* window, containing detailed informations about the vessel, the crew and the internal spaces.
 
-![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/vessel_info.png)
+![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/vessel_info_0.png)![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/vessel_info_1.png)
 
 ###Groups and Filtering
 From the *vessel config* you can see and change the *group* a vessel is assigned to. The group is just a string. When at least one of the vessel is assigned to a group, the *filter bar* will appear at the bottom of the monitor. Click on it and type a group string to hide all vessels except the members of that group.
