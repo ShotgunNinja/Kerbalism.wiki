@@ -63,7 +63,7 @@ Add the *Antenna* module to parts that can transmit data in some way or another.
 
 | PROPERTY      | DEFAULT       | DESCRIPTION
 | ------------- |:-------------:| ---
-| scope         |               | One of 'orbit', 'home', 'near', 'far', 'extreme'. The actual ranges are computed from the bodies info
+| scope         |               | One of '_orbit_', '_home_', '_near_', '_medium_', '_far_' or '_extreme_'. The actual ranges are computed from the bodies info
 | relay_cost    |               | ElectricCharge per-second when relay is active
 | min_transmission_cost|        | ElectricCharge per-Mbit when transmitting data from a distance of zero
 | max_transmission_cost|        | ElectricCharge per-Mbit when transmitting data from the max distance
