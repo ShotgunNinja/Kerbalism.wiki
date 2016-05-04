@@ -47,7 +47,7 @@ The *GravityRing* is module for parts that implement rotating habitats.
 | rotate_animation |              | An animation to rotate the habitat, will be played on loop
 
 ###Malfunction
-The *Malfunction* module enable the [[Malfunctions]] mechanic for a part. Kerbalism add this module to all supported parts it can find, so you don't need to. If you want your own module to be supported raise an *Issue*.
+The *Malfunction* module enable the [[Malfunctions]] mechanic for a part. Kerbalism add this module to all supported parts it can find automatically, so you don't need to. If you want your own module to be supported raise an *Issue*.
 
 Currently it support parts containing one or more of the following modules: *ModuleEngines*, *ModuleEnginesFX*, *ModuleDeployableSolarPanel*, *ModuleGenerator*, *ModuleResourceConverter*, *ModuleResourceHarvester*, *ModuleReactionWheel*, *Antenna*, *FissionReactor* and *KPBSConverter*.
 
