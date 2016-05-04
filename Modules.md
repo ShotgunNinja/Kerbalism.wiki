@@ -47,14 +47,16 @@ The *GravityRing* is module for parts that implement rotating habitats.
 | rotate_animation |              | An animation to rotate the habitat, will be played on loop
 
 ###Malfunction
-Adding the *Malfunction* module will enable the [[Malfunctions]] mechanic for the part. It only support parts containing one or more of the following modules: *ModuleEngines*, *ModuleEnginesFX*, *ModuleDeployableSolarPanel*, *ModuleGenerator*, *ModuleResourceConverter*, *ModuleResourceHarvester*, *ModuleReactionWheel*, *Antenna*.
+The *Malfunction* module enable the [[Malfunctions]] mechanic for a part. Kerbalism add this module to all supported parts it can find, so you don't need to. If you want your own module to be supported *raise an issue*.
 
-Kerbalism add the Malfunction module to all compatible parts it can find. So it make sense to specify the following property for a part using the *AFTER[Kerbalism]* directive of *ModuleManager*, if the default values aren't good enough.
+Currently it only support parts containing one or more of the following modules: *ModuleEngines*, *ModuleEnginesFX*, *ModuleDeployableSolarPanel*, *ModuleGenerator*, *ModuleResourceConverter*, *ModuleResourceHarvester*, *ModuleReactionWheel*, *Antenna*, *FissionReactor* and *KPBSConverter*.
 
-| PROPERTY      | DEFAULT       | DESCRIPTION
-| ------------- |:-------------:| ---
-| min_lifetime  | *216000.0*    | No malfunctions are guaranteed to happen before this time has elapsed, in seconds
-| max_lifetime  | *2160000.0*   | A malfunction is guaranteed to happen after this time has elapsed, in seconds
+These are the settings for the Malfunction module:
+
+| PROPERTY      | DEFAULT        | DESCRIPTION
+| ------------- |:--------------:| ---
+| min_lifetime  | *432000.0*     | No malfunctions are guaranteed to happen before this time has elapsed, in seconds
+| max_lifetime  | *21600000.0*   | A malfunction is guaranteed to happen after this time has elapsed, in seconds
 
 *Note that age accumulation is influenced by manufacturing quality and these value specify lifetime at basic quality level.*
 
