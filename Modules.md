@@ -36,7 +36,7 @@ Add the *Entertainment* module to a part that somehow should provide comfort to 
 *Note thar entertainment rates of components are multiplied together, so you may want to use values greater than 1.0*
 
 ###GravityRing
-The *GravityRing* is module for parts that implement rotating habitats.
+Add the *GravityRing* module to parts that implement rotating habitats.
 
 | PROPERTY        | DEFAULT       | DESCRIPTION
 | :-:             | :-:           | ---
@@ -80,3 +80,12 @@ The *TankLight* module can be used to play an animation when resources in a part
 | animation_name  |               | name of the animation to play
 | resource_name   |               | name of the resource to check
 | threshold       | *0.15*        | threshold in proportion to capacity [0..1]
+
+###Feature tags
+To give users the choice of disabling individual mechanics, Kerbalism abuse the NEEDS filter of ModuleManager and you should do the same when adding the *Scrubber*, *Malfunction* or *Antenna* module to a part.
+
+| MODULE          | FEATURE-TAG         | EXAMPLE
+| :-:             | :-:                 | ---
+| Scrubber        | *EnableScrubber*    | `@PART[myPart]:NEEDS[Kerbalism,EnableScrubber]`
+| Malfunction     | *EnableMalfunction* | `@PART[myPart]:NEEDS[Kerbalism,EnableMalfunction]`
+| Antenna         | *EnableSignal*      | `@PART[myPart]:NEEDS[Kerbalism,EnableSignal]`
