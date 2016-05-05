@@ -1,7 +1,4 @@
-Beep, beep, beep.
-
-###Link
-Science data transmission and remote probe control *require a link* home. Celestial bodies block the signal, while other vessels can act as relay. Antennas have different ranges.
+Science data transmission and remote probe control *require a link* home. Celestial bodies block the signal, while other vessels can act as relay. Antennas have different ranges and transmission costs.
 
 ###Relay
 Every antenna can relay signals coming from other vessels. This must be esplicitly enabled per-antenna, as the act of relaying cost *ElectricCharge*, even in background. To enable or disable relaying for an antenna click on it with the *RMB* and select *'Enable/Disable relay'*. All antennas have different *relay costs*.
