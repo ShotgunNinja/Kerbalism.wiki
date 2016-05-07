@@ -28,7 +28,7 @@ In Settings.cfg you can tweak the environment simulation and other stuff.
 | MonoPropellantOnResque | *5.0* | Amount of monopropellant gifted to resque missions
 | HeadlightCost | *0.005* | EC/s consumed by the EVA helmet headlights
 | DeathReputationPenalty | *50.0* | Reputation penalty in case of death
-| BreakdownReputationPenalty | *10.0* | Reputation penalty in case of mental breakdown
+| BreakdownReputationPenalty | *10.0* | Reputation penalty in case of breakdown
 | MessageLength | *6.66* | How long will messages remain on screen, in seconds
 
 ###Rule
