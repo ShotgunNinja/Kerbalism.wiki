@@ -29,7 +29,7 @@ In Settings.cfg you can tweak the environment simulation and other stuff.
 | HeadlightCost | *0.005* | EC/s consumed by the EVA helmet headlights
 | DeathReputationPenalty | *50.0* | Reputation penalty in case of death
 | BreakdownReputationPenalty | *10.0* | Reputation penalty in case of breakdown
-| MessageLength | *6.66* | How long will messages remain on screen, in seconds
+| MessageLength | *6.66* | How long messages remain on screen, in seconds
 
 ###Rule
 A rule describe a mechanic that increment an accumulator per-kerbal based on the environment and the availability of resources. Have a look in the profiles/ directory to see some examples.
