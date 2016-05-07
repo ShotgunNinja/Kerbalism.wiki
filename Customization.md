@@ -36,7 +36,7 @@ A rule describe a mechanic that increment an accumulator per-kerbal based on the
 
 | PROPERTY          | DEFAULT | DESCRIPTION
 | ------------------| :-----: | ------------------------------
-| name              |         | Unique name for the rule and the associated kerbal property.
+| name              |         | Unique name for the rule
 | resource_name     | *empty* | Name of resource consumed, if any
 | waste_name        | *empty* | Name of waste resource produced, if any
 | waste_ratio       | *1.0*   | Amount of waste produced, in proportion to resource
