@@ -49,14 +49,14 @@ A rule describe a mechanic that increment an accumulator per-kerbal based on the
 | on_eva            | *0.0*   | The amount of resource to bring on EVA
 | on_resque         | *999.0* | The amount of resource gifted to resque missions
 | breakdown         | *false* | If true, a problematic event is generated instead of the Kerbal death
-| warning_threshold | *0.33*  | The degeneration threshold that turn the ui icon yellow and display a warning message
-| danger_threshold  | *0.66*  | The degeneration threshold that turn the ui icon red and display a danger message
+| warning_threshold | *0.33*  | The degeneration threshold that turn the heart/brain icon yellow and display a warning message
+| danger_threshold  | *0.66*  | The degeneration threshold that turn the heart/brain icon red and display a danger message
 | fatal_threshold   | *1.0*   | The degeneration threshold that trigger Kerbal death, or a problematic event if breakdown is true
 | warning_message   | *empty* | If specified, the message to display when degeneration reach the *warning_threshold*. Can contain macros (*read below*).
 | danger_message    | *empty* | If specified, the message to display when degeneration reach the *danger_threshold*. Can contain macros (*read below*).
 | fatal_message     | *empty* | If specified, the message to display when degeneration reach the *fatal_threshold*. Can contain macros, *read below*
 | relax_message     | *empty* | If specified, the message to display when degeneration goes back up to *warning_threshold*. Can contain macros, *read below*
-| low_threshold     | *0.15*  |
+| low_threshold     | *0.15*  | The resource level threshold that turn the supply icon yellow and display a message
 | low_message       | *empty* | If specified, the message to display when resource level reach the *low_threshold*. Can contain macros (*read below*).
 | empty_message     | *empty* | If specified, the message to display when resource level reach *zero*. Can contain macros (*read below*).
 | refill_message    | *empty* | If specified, the message to display when resource level goes back up to *low_threshold*. Can contain macros (*read below*).
