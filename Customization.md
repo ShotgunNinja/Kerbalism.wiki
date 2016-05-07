@@ -1,15 +1,10 @@
 Under the hood, Kerbalism is a framework running arbitrary rules that consume resources and accumulate a value per-kerbal. These rules can be influenced by environment values like temperature, radiation or quality of life.
 
-Without any rules, Kerbalims degenerate into a background resource simulation with an EC monitor/planner ui.
+Without any rules, Kerbalism degenerate into a background resource simulation with an EC monitor/planner ui.
 
-###Rule
-Documentation coming soon
-
-###Profiles
-Documentation coming soon
 
 ###Settings
-In Settings.cfg you can tweak the environment simulation.
+In Settings.cfg you can tweak the environment simulation and other stuff.
 
 | PROPERTY                 | DEFAULT  | DESCRIPTION
 | ----------------|:--------:| ---
@@ -35,3 +30,67 @@ In Settings.cfg you can tweak the environment simulation.
 | DeathReputationPenalty | *50.0* | Reputation penalty in case of death
 | BreakdownReputationPenalty | *10.0* | Reputation penalty in case of mental breakdown
 | MessageLength | *6.66* | How long will messages remain on screen, in seconds
+
+###Rule
+A rule describe a mechanic that increment an accumulator per-kerbal based on the environment and the availability of resources. Have a look in the profiles/ directory to see some examples.
+
+| PROPERTY          | DEFAULT | DESCRIPTION
+| ------------------| :-----: | ------------------------------
+| name              |         | Unique name for the rule
+| resource_name     | *empty* | Name of resource consumed, if any
+| waste_name        | *empty* | Name of waste resource produced, if any
+| waste_ratio       | *1.0*   | Amount of waste produced, in proportion to resource
+| rate              | *0.0*   | Resource consumed per-second, or per-interval if interval is more than 0
+| interval          | *0.0*   | Resource is consumed and property degenerated continuously if interval is 0, and every *interval* seconds if interval is more than 0
+| degeneration      | *0.0*   | Rate of degeneration for the Kerbal property per-second, or per-interval if interval is more than 0
+| variance          | *0.0*   | If specified, degeneration is influenced by a unique value per-kerbal
+| modifier          | *empty* | Influence resource consumption and property degeneration using the environment (*read below*).
+| on_pod            | *0.0*   | The amount of resource to add to manned pods, per-kerbal
+| on_eva            | *0.0*   | The amount of resource to bring on EVA
+| on_resque         | *999.0* | The amount of resource gifted to resque missions
+| breakdown         | *false* | If true, a problematic event is generated instead of the Kerbal death
+| warning_threshold | *0.33*  | The degeneration threshold that turn the ui icon yellow and display a warning message
+| danger_threshold  | *0.66*  | The degeneration threshold that turn the ui icon red and display a danger message
+| fatal_threshold   | *1.0*   | The degeneration threshold that trigger Kerbal death, or a problematic event if breakdown is true
+| warning_message   | *empty* | If specified, the message to display when degeneration reach the *warning_threshold*. Can contain macros (*read below*).
+| danger_message    | *empty* | If specified, the message to display when degeneration reach the *danger_threshold*. Can contain macros (*read below*).
+| fatal_message     | *empty* | If specified, the message to display when degeneration reach the *fatal_threshold*. Can contain macros, *read below*
+| relax_message     | *empty* | If specified, the message to display when degeneration goes back up to *warning_threshold*. Can contain macros, *read below*
+| low_threshold     | *0.15*  |
+| low_message       | *empty* | If specified, the message to display when resource level reach the *low_threshold*. Can contain macros (*read below*).
+| empty_message     | *empty* | If specified, the message to display when resource level reach *zero*. Can contain macros (*read below*).
+| refill_message    | *empty* | If specified, the message to display when resource level goes back up to *low_threshold*. Can contain macros (*read below*).
+
+###Environment modifiers
+The resource consumption and property degeneration rate of a *rule* can be influenced by the environment by specifing a *modifier*. The rates are multiplied by the result of a specific formula.
+
+| MODIFIER          | FORMULA | DESCRIPTION
+| ------------------| ------- | ------------------------------ |
+| breathable        | `breathable(v) ? 0.0 : 1.0` | Only consume/degenerate outside breathable atmosphere
+| temperature       | `max(abs(ext_temperature - survival_temperature) - survival_range, 0.0)` | Influence consumption/degeneration using external temperature
+| radiation         | `env_radiation * (1.0 - shielding)` | Influence consumption/degeneration using environment radiation, after shielding is applied
+| qol               | `1.0 / max(living_space * entertainment * other_bonuses, 1.0)` | Influence consumption/degeneration using the quality-of-life factor
+
+###Message macros
+The messages specified in a *rule* can contain macros.
+
+| MACRO          | REPLACED BY
+| ---------------| ------------ 
+| $NEWLINE       | The new line character
+| $VESSEL        | The vessel name
+| $KERBAL        | The Kerbal name. Empty for the resource level messages
+| $ON_VESSEL     | Replaced by 'On $VESSEL' if the vessel is not the active one, or an empty string otherwise
+| $HIS_HER       | Replaced by 'his' or 'her' based on Kerbal gender
+
+###Profiles
+Profiles are just glorified .cfg files that contain a set of rules. These files can contain ConfigNode definitions and MM patches as well, of course. A few profiles are included in the profiles/ directory, including the default one that implement all the mechanics as this wiki describes.
+
+###Features
+Kerbalism features can be enabled or disabled, and some are disabled automatically if other mods that overlap in functionality are detected. The features need to be explicitly enabled in a profile (or any other .cfg file). The default profile enable all features.
+
+| FEATURE | HOW TO ENABLE | DISABLED AUTOMATICALLY
+| ------- | ------------- | ------------------------------
+| Signal  | `@Settings:FOR[EnableSignal] {}` | When AntennaRange or RemoteTech are detected
+| Malfunction | `@Settings:FOR[EnableMalfunction] {}` | When DangIt is detected
+| Scrubber | `@Settings:FOR[EnableScrubber] {}` |
+| Shielding | `@Settings:FOR[EnableShielding] {}` |
