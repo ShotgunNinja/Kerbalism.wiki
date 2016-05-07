@@ -20,8 +20,8 @@ In Settings.cfg you can tweak the environment simulation and other stuff.
 | ShieldingEfficiency | *0.95* | Proportion of radiation blocked by shielding, when amount equal capacity
 | MagnetosphereFalloff | *0.33* | Size of the area outside the magnetopause where the field strength fade off, proportional to magnetosphere radius
 | BeltFalloff | *0.1* | Size of the area around the belt center where the radiation strength fade off, proportional to belt distance from the body
-| StormMinTime | *2160000.0* | Minimum interval between storms in second, at a distance from the sun equal to the home body one
-| StormMaxTime | *8640000.0* | Maximum interval between storms in second, at a distance from the sun equal to the home body one
+| StormMinTime | *2160000.0* | Minimum interval between storms in second, at a distance of 1 AU
+| StormMaxTime | *8640000.0* | Maximum interval between storms in second, at a distance of 1 AU
 | StormDuration | *21600.0* | Duration in second of a storm, after it hit a planetary system. Set to 0 to disable storms.
 | StormEjectionSpeed | *1000000.0* | CME speed in m/s
 | MonoPropellantOnEVA | *5.0* | Amount of monopropellant to bring on EVA
