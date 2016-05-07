@@ -82,9 +82,6 @@ The messages specified in a *rule* can contain macros.
 | $ON_VESSEL     | Replaced by 'On $VESSEL' if the vessel is not the active one, or an empty string otherwise
 | $HIS_HER       | Replaced by 'his' or 'her' based on Kerbal gender
 
-###Profiles
-Profiles are just glorified .cfg files that contain a set of rules. These files can contain ConfigNode definitions and MM patches as well, of course. A few profiles are included in the profiles/ directory, including the default one that implement all the mechanics as this wiki describes.
-
 ###Features
 Kerbalism features can be enabled or disabled, and some are disabled automatically if other mods that overlap in functionality are detected. The features need to be explicitly enabled in a profile (or any other .cfg file). The default profile enable all features.
 
@@ -94,3 +91,6 @@ Kerbalism features can be enabled or disabled, and some are disabled automatical
 | Malfunction | `@Settings:FOR[EnableMalfunction] {}` | When DangIt is detected
 | Scrubber | `@Settings:FOR[EnableScrubber] {}` |
 | Shielding | `@Settings:FOR[EnableShielding] {}` |
+
+###Profiles
+Profiles are just glorified .cfg files that contain a set of rules. These files can contain ConfigNode definitions and MM patches as well, of course. A few profiles are included in the profiles/ directory, including the default one that implement all the mechanics as this wiki describes. Profiles are just a convention used by Kerbalism. Feel free to define the rules and features anywhere you like, as long as it is inside a .cfg file inside the GameData folder.
