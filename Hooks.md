@@ -22,7 +22,7 @@ This can be useful, for example, if a mod put Kerbals in some special state wher
 ###`InjectRadiation(string k_name, double rad_amount)`
 Expose the specified Kerbal to an arbitrary amount of radiation, in *rad*.
 Amount can be negative to remove radiation.
-You probably want to scale the amount by TimeWarp.FixedDeltaTime if you are calling this function at every simulation step.
+You probably want to scale the amount by _TimeWarp.FixedDeltaTime_ if you are calling this function at every simulation step.
 
 ###`InSunlight(Vessel v)`
 Return true if the vessel is in sunlight.
