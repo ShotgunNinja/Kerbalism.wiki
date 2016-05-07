@@ -13,5 +13,6 @@
 - [[Planner]]
 - [[Background Simulation]]
 - [[Science Tweaks]]
+- [[Customization]]
 - [[Modules]]
 - [[Hooks]]
