@@ -46,10 +46,10 @@ Return how badly the malfunction situation is on a vessel:
 - 2: at least a component had a serious malfunction
 
 ###`StormIncoming(Vessel v)`
-Return true if a CME is inbound toward the vessel main body.
+Return true if a CME is inbound toward the planetary system of the specified vessel.
 
 ###`StormInProgress(Vessel v)`
-Return true if a CME has recently hit the vessel main body.
+Return true if a solar storm is over the planetary system of the specified vessel.
 
 ###`InsideMagnetosphere(Vessel v)`
 Return true if the vessel is inside a magnetosphere.
