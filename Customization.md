@@ -79,7 +79,7 @@ The messages specified in a *rule* can contain macros.
 | $NEWLINE       | The new line character
 | $VESSEL        | The vessel name
 | $KERBAL        | The Kerbal name. Empty for the resource level messages
-| $ON_VESSEL     | Replaced by 'On $VESSEL' if the vessel is not the active one, or an empty string otherwise
+| $ON_VESSEL     | Replaced by 'On $VESSEL, ' if the vessel is not the active one, or an empty string otherwise
 | $HIS_HER       | Replaced by 'his' or 'her' based on Kerbal gender
 
 ###Features
