@@ -31,7 +31,7 @@ Return true if the vessel is in sunlight.
 Return true if the vessel is inside a breathable atmosphere.
 
 ###`RadiationLevel(Vessel v)`
-Return environment radiation at the vessel position, in rad/h.
+Return environment radiation at the vessel position, in rad/s.
 
 ###`LinkStatus(Vessel v)`
 Return the link state of a vessel:
