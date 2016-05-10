@@ -1,7 +1,20 @@
 If you are developing some parts and want to add support for Kerbalism, here you'll find a reference to all the modules provided.
 
+###Recycler [0.9.9.8]
+A *recycler* convert an arbitrary resource into another one, at the expense of *ElectricCharge*.
+
+| PROPERTY      | DEFAULT       | DESCRIPTION
+| ------------- |:-------------:| ---
+| resource_name |               | Name of the resource recycled
+| waste_name    |               | Name of the resource scrubbed
+| ec_rate       |               | ElectricCharge consumption per-second, when enabled
+| waste_rate    |               | Amount of waste consumed per-second, when enabled
+| waste_ratio   | *1.0*         | Proportion of waste recycled into resource
+| display_name  | *Recycler*    | A short description for the recycler
+| is_enabled    | *true*        | If the scrubber is enabled when this part is added to a vessel
+
 ###Scrubber
-Adding the *Scrubber* module to any part will embed a CO2 [[scrubber]] in it.
+A *scrubber* is very similar to a *recycler*, with special behavior inside breathable atmospheres.
 
 | PROPERTY      | DEFAULT       | DESCRIPTION
 | ------------- |:-------------:| ---
