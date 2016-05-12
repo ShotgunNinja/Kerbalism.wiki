@@ -48,7 +48,7 @@ A rule describe a mechanic that increment an accumulator per-kerbal based on the
 | on_pod            | *0.0*   | The amount of resource to add to manned pods, per-kerbal
 | on_eva            | *0.0*   | The amount of resource to bring on EVA
 | on_resque         | *999.0* | The amount of resource gifted to resque missions
-| waste_buffer      | *1.0*   | How many days worth of waste to add to manned pods
+| waste_buffer      | *1.0*   | How many days worth of waste capacity to add to manned pods
 | breakdown         | *false* | If true, a problematic event is generated instead of the Kerbal death
 | warning_threshold | *0.33*  | The degeneration threshold that turn the heart/brain icon yellow and display a warning message
 | danger_threshold  | *0.66*  | The degeneration threshold that turn the heart/brain icon red and display a danger message
