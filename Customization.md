@@ -50,6 +50,7 @@ A rule describe a mechanic that increment an accumulator per-kerbal based on the
 | on_resque         | *999.0* | The amount of resource gifted to resque missions
 | waste_buffer      | *1.0*   | How many days worth of waste to add to manned pods, per-kerbal
 | breakdown         | *false* | If true, a problematic event is generated instead of the Kerbal death
+| poisoning         | *false* | If true, degenerate at resource saturation instead of depletion
 | warning_threshold | *0.33*  | The degeneration threshold that turn the heart/brain icon yellow and display a warning message
 | danger_threshold  | *0.66*  | The degeneration threshold that turn the heart/brain icon red and display a danger message
 | fatal_threshold   | *1.0*   | The degeneration threshold that trigger Kerbal death, or a problematic event if breakdown is true
