@@ -56,3 +56,12 @@ Return true if the vessel is inside a magnetosphere.
 
 ###`InsideBelt(Vessel v)`
 Return true if the vessel is inside a radiation belt.
+
+###`LivingSpace(string k_name)`
+Return the living space factor for the internal space that contain the specified kerbal.
+
+###`Entertainment(string k_name)`
+Return the entertainment factor for the internal space that contain the specified kerbal.
+
+###`Shielding(string k_name)`
+Return the shielding factor for the internal space that contain the specified kerbal.
