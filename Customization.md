@@ -44,7 +44,7 @@ A rule describe a mechanic that increment an accumulator per-kerbal based on the
 | interval          | *0.0*   | Resource is consumed and property degenerated continuously if interval is 0, and every *interval* seconds if interval is more than 0
 | degeneration      | *0.0*   | Rate of degeneration for the Kerbal property per-second, or per-interval if interval is more than 0
 | variance          | *0.0*   | If specified, degeneration is influenced by a unique value per-kerbal
-| modifier          | *empty* | Influence resource consumption and property degeneration using the environment (*read below*).
+| modifier          | *empty* | Influence resource consumption and property degeneration using the environment (*read below*), accept a comma-separed list
 | on_pod            | *0.0*   | The amount of resource to add to manned pods, per-kerbal
 | on_eva            | *0.0*   | The amount of resource to bring on EVA
 | on_resque         | *999.0* | The amount of resource gifted to resque missions
