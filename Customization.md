@@ -94,5 +94,22 @@ Kerbalism features can be enabled or disabled, and some are disabled automatical
 | Scrubber | `@Settings:FOR[EnableScrubber] {}` |
 | Shielding | `@Settings:FOR[EnableShielding] {}` |
 
+###Antenna Scopes
+It is possible to define new _scopes_ for antenna ranges, as well as redefining the default one.
+
+```
+AntennaScope
+{
+  name = your_custom_scope // create a new scope
+  range = 1e12
+}
+
+AntennaScope
+{
+  name = orbit // re-define a default scope
+  range = 1e6
+}
+```
+
 ###Profiles
 Profiles are just glorified .cfg files that contain a set of rules. These files can contain ConfigNode definitions and MM patches as well, of course. A few profiles are included in the profiles/ directory, including the default one that implement all the mechanics as this wiki describes. Profiles are just a convention used by Kerbalism. Feel free to define the rules and features anywhere, as long as it is inside a .cfg file in the GameData folder.
