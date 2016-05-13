@@ -34,14 +34,16 @@ Add the *Greenhouse* module to, well, things that grow food.
 
 | PROPERTY       | DEFAULT       | DESCRIPTION
 | -------------- |:-------------:| ---
-| resource_name  | Food          | Name of the resource produced
-| waste_name     | Crap          | Name of the resource used for the waste bonus
+| resource_name  | *Food*        | Name of the resource produced
+| waste_name     | *Crap*        | Name of the resource used for the waste bonus
+| input_name     | *empty*       | Name of a resource required, optional
 | ec_rate        |               | ElectricCharge consumption per-second at max lamps intensity
-| waste_rate     |               | Amount of Waste required to activate the waste bonus
-| harvest_size   |               | Amount of Food produced at harvest time
+| waste_rate     |               | Amount of waste resource required per-second to activate the waste bonus
+| input_rate     | *0.0*         | Amount of input resource required per-second, optional
+| harvest_size   |               | Amount of resource produced at harvest time
 | growth_rate    |               | Grow rate per-second in average light conditions
-| waste_bonus    | 0.2           | bonus applied to growth if waste is available
-| soil_bonus     | 0.5           | bonus applied to growth if landed on a celestial body
+| waste_bonus    | *0.2*         | bonus applied to growth if waste is available
+| soil_bonus     | *0.5*         | bonus applied to growth if landed on a celestial body
 | animation_name |               | Animation used to open/close the shutters (optional)
 | emissive_object|               | Object with emissive texture used for the lamps (optional)
 
