@@ -1,6 +1,6 @@
 If you are developing some parts and want to add support for Kerbalism, here you'll find a reference to all the modules provided.
 
-###Recycler [0.9.9.8]
+###Recycler
 A *recycler* convert an arbitrary resource into another one, at the expense of *ElectricCharge*.
 
 | PROPERTY      | DEFAULT       | DESCRIPTION
