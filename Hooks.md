@@ -65,3 +65,9 @@ Return the entertainment factor for the internal space that contain the specifie
 
 ###`Shielding(string k_name)`
 Return the shielding factor for the internal space that contain the specified kerbal.
+
+###`Malfunctioned(Part part)`
+Return true if a part in a loaded vessel has one or more malfunctions.
+
+###`Repair(Part part)`
+Repair a malfunctioned part in a loaded vessel.
