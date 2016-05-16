@@ -16,7 +16,7 @@ The vast expanse of space seems to be filled with radiation coming from the gala
 We have the means to protect us from radiation. Well, not exactly, but at least we can delay their effects by shielding our vessels. All manned command pods can be loaded with a special resource, called *Shielding*, that weights a lot and reduce the radiation reaching the crew. 
 
 ###Geiger Counter
-A *Geiger Counter* part is available. Use it to gain an insight on the radiation level at a particular point.
+A *Geiger Counter* part is available. Use it to gain an insight on the radiation level at a particular point. The indicator reflect the environment radiation.
 
 <img src='https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/geiger_counter.png' width='50%' />
 
