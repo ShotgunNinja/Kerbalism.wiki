@@ -11,7 +11,7 @@ In the extreme environments of space, our components can't maintain their origin
 | Converter         | Output reduced by half
 | Drill             | Output reduced by half
 | Reaction Wheel    | Torque reduced by half
-| Antenna           | Range reduced by half
+| Antenna           | Range reduced by 30%
 
 ###Repairs
 Engineers can fix our malfunctioned components good as new. They need to EVA out and reach it. No resources are required for the repairs, as they usually involve a mix of kicking and duct taping.
