@@ -64,9 +64,9 @@ Add the *GravityRing* module to parts that implement rotating habitats.
 
 | PROPERTY        | DEFAULT       | DESCRIPTION
 | ---             | :-:           | ---
-| description     |               | A *(possibly funny)* description of how the part is providing relief to the Kerbals
+| description     |               | A description of how the part is providing relief to the Kerbals
 | entertainment_rate |            | Comfort rate at max rotation speed
-| ec_rate         |               | *ElectricCharge* per-second consumed at max rotation speed
+| ec_rate         |               | *EC/s* consumed at max rotation speed
 | open_animation  |               | An animation to inflate or otherwise 'prepare' the habitat
 | rotate_animation |              | An animation to rotate the habitat, will be played on loop
 
