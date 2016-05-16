@@ -6,7 +6,7 @@ Do not underestimate the consequences of living in extremely close quarters for 
 ###Comfort
 Kerbals work hard and ask only for modest entertainment. Some parts, like the *Cupola* or the *Hitchhiker*, provide *Entertainment* and will increase the quality of life for the crew. In addition, a *Gravity Ring Habitat* is provided that can offer some more comfort at the cost of *ElectricCharge*.
 
-<img src='https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/gravity_ring.png' width='66%' />
+<img src='https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/gravity_ring.png' />
 
 ###Company
 Nobody likes to be alone out there. Send out your Kerbals in groups and give their vessels an antenna so they can chat with mission control.
