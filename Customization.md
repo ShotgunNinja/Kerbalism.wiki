@@ -89,10 +89,10 @@ Kerbalism features can be enabled or disabled, and some are disabled automatical
 
 | FEATURE | HOW TO ENABLE | DISABLED AUTOMATICALLY
 | ------- | ------------- | ------------------------------
-| Signal  | `@Settings:FOR[EnableSignal] {}` | When AntennaRange or RemoteTech are detected
-| Malfunction | `@Settings:FOR[EnableMalfunction] {}` | When DangIt is detected
-| Scrubber | `@Settings:FOR[EnableScrubber] {}` |
-| Shielding | `@Settings:FOR[EnableShielding] {}` |
+| Signal  | `@Kerbalism:FOR[EnableSignal] {}` | When AntennaRange or RemoteTech are detected
+| Malfunction | `@Kerbalism:FOR[EnableMalfunction] {}` | When DangIt is detected
+| Scrubber | `@Kerbalism:FOR[EnableScrubber] {}` |
+| Shielding | `@Kerbalism:FOR[EnableShielding] {}` |
 
 ###Antenna Scopes
 It is possible to define new _scopes_ for antenna ranges, as well as redefining the default one.
