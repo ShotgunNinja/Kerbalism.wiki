@@ -3,8 +3,10 @@ Kerbals were susceptible to mental instability even on the surface of Kerbin, le
 ###Living Space
 Do not underestimate the consequences of living in extremely close quarters for extremely long times. Give your Kerbals some space to stretch the legs, by providing your vessels with more crew capacity than it would be strictly required.
 
-###Entertainment
+###Comfort
 Kerbals work hard and ask only for modest entertainment. Some parts, like the *Cupola* or the *Hitchhiker*, provide *Entertainment* and will increase the quality of life for the crew. In addition, a *Gravity Ring Habitat* is provided that can offer some more comfort at the cost of *ElectricCharge*.
+
+<img src='https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/gravity_ring.png' width='66%' />
 
 ###Company
 Nobody likes to be alone out there. Send out your Kerbals in groups and give their vessels an antenna so they can chat with mission control.
