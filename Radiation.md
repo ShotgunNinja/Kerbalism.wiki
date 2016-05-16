@@ -17,6 +17,7 @@ We have the means to protect us from radiation. Well, not exactly, but at least 
 
 ###Geiger Counter
 A *Geiger Counter* part is available. Use it to gain an insight on the radiation level at a particular point.
+
 <img src='https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/geiger_counter.png' width='50%' />
 
 ###Internal Areas
