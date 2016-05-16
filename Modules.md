@@ -13,7 +13,7 @@ A *recycler* convert an arbitrary resource into another one, at the expense of *
 | filter_name   |               | Name of an optional filter resource used by the recycler
 | filter_rate   |               | Amount of filter resource consumed per-second, if any
 | display_name  | *Recycler*    | A short description for the recycler
-| is_enabled    | *true*        | If the scrubber is enabled when this part is added to a vessel
+| is_enabled    | *true*        | If the recycler is enabled when this part is added to a vessel
 
 ###Scrubber
 A *scrubber* is very similar to a *recycler*, with special behavior inside breathable atmospheres.
