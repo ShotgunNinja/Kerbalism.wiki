@@ -5,8 +5,8 @@ A *recycler* convert an arbitrary resource into another one, at the expense of *
 
 | PROPERTY      | DEFAULT       | DESCRIPTION
 | ------------- |:-------------:| ---
-| resource_name |               | Name of the resource recycled
-| waste_name    |               | Name of the resource scrubbed
+| resource_name |               | Name of the resource produced
+| waste_name    |               | Name of the resource consumed
 | ec_rate       |               | ElectricCharge consumption per-second, when enabled
 | waste_rate    |               | Amount of waste consumed per-second, when enabled
 | waste_ratio   | *1.0*         | Proportion of waste recycled into resource
