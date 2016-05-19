@@ -24,6 +24,7 @@ In Settings.cfg you can tweak the environment simulation and other stuff.
 | StormMaxTime | *8640000.0* | Maximum interval between storms in second, at a distance of 1 AU
 | StormDuration | *21600.0* | Duration in second of a storm, after it hit a planetary system. Set to 0 to disable storms.
 | StormEjectionSpeed | *1000000.0* | CME speed in m/s
+| RemoteControlLink | *true* | If true, a link home is required to remotely control probes
 | MonoPropellantOnEVA | *5.0* | Amount of monopropellant to bring on EVA
 | MonoPropellantOnResque | *5.0* | Amount of monopropellant gifted to resque missions
 | HeadlightCost | *0.005* | EC/s consumed by the EVA helmet headlights
@@ -49,7 +50,7 @@ A rule describe a mechanic that increment an accumulator per-kerbal based on the
 | on_eva            | *0.0*   | The amount of resource to bring on EVA
 | on_resque         | *999.0* | The amount of resource gifted to resque missions
 | waste_buffer      | *1.0*   | How many days worth of waste capacity to add to manned pods
-| hide_waste        | *false* | If true, the waste resource in pods will be hidden. If false, the resource definition will determine visibility.
+| pseudo_waste      | *false* | If true, the waste resource in pods will be hidden and massless. If false, the resource definition will determine visibility and mass.
 | breakdown         | *false* | If true, a problematic event is generated instead of the Kerbal death
 | warning_threshold | *0.33*  | The degeneration threshold that turn the heart/brain icon yellow and display a warning message
 | danger_threshold  | *0.66*  | The degeneration threshold that turn the heart/brain icon red and display a danger message
