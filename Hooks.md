@@ -1,7 +1,7 @@
 In *Hooks.cs* you can find the class *Kerbalism_Hooks*, designed to permit interaction with Kerbalism from other mods  without compiling against it. Just copy its source somewhere in your code and call the functions.
 You can request a new hook by raising an *Issue*.
 
-All the functions works coherently if the vessel is loaded or unloaded, and are safe to call if Kerbalism isn't installed.
+All the functions works coherently if the vessel is loaded or unloaded unless otherwise noted, and are safe to call if Kerbalism isn't installed.
 
 ###`HasKerbalism()`
 Return true if Kerbalism is installed.
