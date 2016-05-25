@@ -7,7 +7,7 @@ Start with the thermometer, then unlock the barometer right at the beginning. On
 All experiments data amounts have been carefully rebalanced. In general, they have been reduced. Return rates have been set to 100%: get all the science the first time, instead of having to repeat experiments over and over to get the last 10% of data *(no more grind)*.
 
 ###Data is either transmissible completely or not at all
-Sensors data can be transmitted completely. Goos, MatLab and surface samples have to be returned.
+Sensors data can be transmitted completely. Goos, MatLab and surface samples need to be returned.
 
 ###Changed experiment situation and biome masks
 Eva reports are biome-dependent only on the surface *(no more 'orbit eva dance')* and are not possible in flight *(no more 'ladder eva dance')*. Other experiments masks have also been tweaked.
