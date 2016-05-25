@@ -13,7 +13,7 @@ Sensors data can be transmitted completely. Goos, MatLab and surface samples nee
 Eva reports are biome-dependent only on the surface *(no more 'orbit eva dance')* and are not possible in flight *(no more 'ladder eva dance')*. Other experiments masks have also been tweaked.
 
 ###Increased mass of Goo and MatLab
-Their mass was ridiculously low. Now these experiments are hard to carry around, especially during re-entry. You may want to ditch your MatLab before re-entry.
+Their mass was ridiculously low. Now these experiments are harder to carry around. You may want to ditch your MatLab before re-entry.
 
 ###Telemetry experiment
 Probe cores can perform a simple temeletry experiment, that can provide some extra science when manned missions aren't viable. Probe cores can also store data: this can be useful to return results of those experiments that can't be transmitted, and was necessary to implement data transmission for the [[Signals]] mechanic.
