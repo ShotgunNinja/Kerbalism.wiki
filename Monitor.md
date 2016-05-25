@@ -23,24 +23,24 @@ From left to right:
 | ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/health-red.png) | Kerbal is about to die
 | ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/brain-yellow.png) | Kerbal is stressed
 | ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/brain-red.png) | Kerbal is breaking down
-| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/recycle-yellow.png) | Scrubber is disabled
-| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/recycle-red.png) | Scrubber has not enough *ElectricCharge*
+| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/recycle-yellow.png) | Scrubber/Recycler is disabled
+| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/recycle-red.png) | Scrubber/Recycler has not enough *ElectricCharge*
 | ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/plant-yellow.png) | Greenhouse is growing slowly
 | ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/plant-red.png) | Greenhouse is not growing
 
 ###Battery icon
 |   |   |
 |---|---|
-| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/battery-white.png) | *ElectricCharge* above 15%
-| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/battery-yellow.png) | *ElectricCharge* below 15%
+| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/battery-white.png) | *ElectricCharge* above warning threshold
+| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/battery-yellow.png) | *ElectricCharge* below warning threshold
 | ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/battery-red.png) | No *ElectricCharge* left
 
 ###Supply icon
 |   |   |
 |---|---|
-| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/box-white.png) | *Food/Oxygen* above 15%
-| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/box-yellow.png) | *Food/Oxygen* below 15%
-| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/box-red.png) | No *Food/Oxygen* left
+| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/box-white.png) | *Supply resources* above warning threshold
+| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/box-yellow.png) | *Supply resources* below warning threshold
+| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/box-red.png) | No *Supply resources* left
 
 ###Malfunctions icon
 |   |   |
