@@ -40,7 +40,7 @@ Return the link state of a vessel:
 - 2: direct link
 
 ###`Malfunctions(Vessel v)`
-Return how badly the malfunction situation is on a vessel:
+Return how bad the malfunction situation is on a vessel:
 - 0: no malfunction
 - 1: at least a component had a malfunction
 - 2: at least a component had a serious malfunction
