@@ -10,10 +10,9 @@ In Settings.cfg you can tweak the environment simulation and other stuff.
 | ----------------|:--------:| ---
 | SurvivalTemperature| *295* | Ideal living temperature in Kelvin
 | SurvivalRange   | *0.0*    | Sweet spot around survival temperature
-| QoL_LivingSpace | *1.0*    | Scale the living space factor, for the quality-of-life mechanic
-| QoL_FirmGround  | *0.5*    | The bonus applied to quality-of-life when landed on a celestial body
+| QoL_FirmGround  | *1.0*    | The bonus applied to quality-of-life when landed on a celestial body
 | QoL_PhoneHome   | *0.5*    | The bonus applied to quality-of-life when the vessel has a link home
-| QoL_NotAlone    | *0.5*    | The bonus applied to quality-of-life when crew count is more than 1
+| QoL_NotAlone    | *1.5*    | The bonus applied to quality-of-life when crew count is more than 1
 | CosmicRadiation | *0.0000055555* | Radiation outside a magnetosphere in rad/s
 | StormRadiation  | *0.0005555555* | Radiation during a solar storm, if outside a magnetosphere and in sunlight
 | BeltRadiation   | *0055555555* | Radiation at the center of a radiation belt, relative to the home body magnetic strength
