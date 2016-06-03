@@ -51,9 +51,9 @@ Add the *Entertainment* module to a part that somehow should provide comfort to 
 | PROPERTY      | DEFAULT       | DESCRIPTION
 | ------------- |:-------------:| ---
 | description   |               | A *(possibly funny)* description of how the part is providing relief to the Kerbals
-| rate          |               | How much the part is improving the quality of life of the kerbals
+| rate          | *1.5*         | How much the part is improving the quality of life of the kerbals
 
-*Note thar entertainment rates of components are multiplied together, so you may want to use values greater than 1.0*
+*Note thar entertainment rates of components are multiplied together, so you may want to use values greater than 1.0.*
 
 ###GravityRing
 Add the *GravityRing* module to parts that implement rotating habitats.
