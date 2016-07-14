@@ -58,7 +58,7 @@ From left to right:
 | ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/signal-red.png) | No signal / Blackout
 
 ###Vessel Config & Notes
-Clicking on a vessel in the monitor will show the *vessel config* panel, where is possible to disable and re-enable warning messages per-category, if so desired. It is also possible to show and modify notes per-vessel, useful is some situations.
+Clicking on a vessel in the monitor will show the *vessel config* panel, where is possible to disable and re-enable warning messages per-category, if so desired. It is also possible to show and modify notes per-vessel, useful in some situations.
 
 ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/monitor_1.png)
 
