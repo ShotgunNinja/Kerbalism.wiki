@@ -9,7 +9,7 @@ Each packet is *1Mb* and it takes *1s* to transmit it. The *ElectricCharge* cost
 The cost is clamped to a minimum range, so that in terms of antennas *bigger is not always better*. Choose the right one for the job.
 
 ###Signal processing
-As you progress and discover new technologies, the [Error Correcting Code](https://en.wikipedia.org/wiki/Error_detection_and_correction#Error-correcting_code) used in your communications will improve. This will increase the effective range of your antennas, even after launch.
+As you progress and discover new technologies, the [Error Correcting Code](https://en.wikipedia.org/wiki/Error_Correcting_Code) used in your communications will improve. This will increase the effective range of your antennas, even after launch.
 
 | Technology             | ECC              | Range bonus
 |------------------------|------------------|--------------
