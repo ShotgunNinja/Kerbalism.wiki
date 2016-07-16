@@ -76,7 +76,7 @@ These are the settings for the Malfunction module:
 | PROPERTY      | DEFAULT        | DESCRIPTION
 | ------------- |:--------------:| ---
 | min_lifetime  | *432000.0*     | No malfunctions are guaranteed to happen before this time has elapsed, in seconds
-| max_lifetime  | *21600000.0*   | A malfunction is guaranteed to happen after this time has elapsed, in seconds
+| max_lifetime  | *86400000.0*   | A malfunction is guaranteed to happen after this time has elapsed, in seconds
 
 *Note that age accumulation is influenced by manufacturing quality and these value specify lifetime at basic quality level.*
 
