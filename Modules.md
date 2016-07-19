@@ -34,10 +34,8 @@ Add the *Greenhouse* module to, well, things that grow food.
 | -------------- |:-------------:| ---
 | resource_name  | *Food*        | Name of the resource produced
 | waste_name     | *Crap*        | Name of the resource used for the waste bonus
-| input_name     | *empty*       | Name of a resource required, optional
 | ec_rate        |               | ElectricCharge consumption per-second at max lamps intensity
 | waste_rate     |               | Amount of waste resource required per-second to activate the waste bonus
-| input_rate     | *0.0*         | Amount of input resource required per-second, optional
 | harvest_size   |               | Amount of resource produced at harvest time
 | growth_rate    |               | Grow rate per-second in average light conditions
 | waste_bonus    | *0.2*         | bonus applied to growth if waste is available
