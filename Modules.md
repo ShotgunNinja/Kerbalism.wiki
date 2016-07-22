@@ -12,8 +12,8 @@ A *recycler* convert an arbitrary resource into another one, at the expense of *
 | waste_ratio   | *1.0*         | Proportion of waste recycled into resource
 | filter_name   |               | Name of an optional filter resource used by the recycler
 | filter_rate   |               | Amount of filter resource consumed per-second, if any
-| use_efficiency| *false*       | If the recycler efficiency depend on technology progression
 | display_name  | *Recycler*    | A short description for the recycler
+| use_efficiency| *false*       | If the recycler efficiency depend on technology progression
 | is_enabled    | *true*        | If the recycler is enabled when this part is added to a vessel
 
 ###Scrubber
