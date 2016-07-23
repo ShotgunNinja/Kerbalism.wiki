@@ -24,7 +24,8 @@ A *scrubber* is very similar to a *recycler*, with special behavior inside breat
 | resource_name | Oxygen        | Name of the resource recycled
 | waste_name    | CO2           | Name of the resource scrubbed
 | ec_rate       |               | ElectricCharge consumption per-second, when enabled
-| co2_rate      |               | Amount of CO2 transformed into Oxygen per-second
+| co2_rate      |               | Amount of waste consumed per-second
+| co2_ratio     | 1.0           | Proportion of waste transformed into resource
 | intake_rate   | 1.0           | Amount of resource produced per-second when inside a breathable atmosphere
 | is_enabled    | *true*        | If the scrubber is enabled when this part is added to a vessel
 
