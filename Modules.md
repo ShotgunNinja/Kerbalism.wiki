@@ -97,7 +97,17 @@ The *Sensor* module can be used to add an environment reading to a part.
 
 | PROPERTY        | DEFAULT       | DESCRIPTION
 | ---             | :-:           | ---
-| type            |               | one of 'temperature', 'radiation'
+| type            |               | one of the environment values listed below
+
+**Environment readings**
+
+| TYPE | DESCRIPTION | UNIT
+| ---  | :--         | :-:
+| *temperature* | Display the temperature of the vessel | K
+| *radiation* | Display the total ionizing radiation at the vessel position | rad/s
+| *solar_flux* | Display the solar radiation flux at the vessel position | W/m²
+| *albedo_flux* | Display the albedo radiation flux at the vessel position | W/m²
+| *body_flux* | Display the radiative cooling flux from the celestial body | W/m²
 
 ###TankLight
 The *TankLight* module can be used to play an animation when resources in a part get below a threshold, and play it in reverse when the resource get back above that threshold.
