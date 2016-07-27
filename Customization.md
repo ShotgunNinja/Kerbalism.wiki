@@ -31,7 +31,6 @@ In Settings.cfg you can tweak the environment simulation and other stuff.
 | BreakdownReputationPenalty | *10.0* | Reputation penalty in case of breakdown
 | MessageLength | *6.66* | How long messages remain on screen, in seconds
 | AtmosphereDecay | *true* | Decay unloaded vessel orbits when inside an atmosphere
-| RTGDecay | *true* | Radioisotope thermoelectric generators output will decay over time
 | ShowFlux | *true* | Show data about solar, albedo and celestial body flux in vessel info window
 | RelativisticTime | *false* | Enable relativistic time dilation effects on resource consumption and production
 | LightSpeedScale | *1.0* | Scale light speed for the relativistic time dilation effect
