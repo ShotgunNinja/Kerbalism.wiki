@@ -31,7 +31,8 @@ In Settings.cfg you can tweak the environment simulation and other stuff.
 | BreakdownReputationPenalty | *10.0* | Reputation penalty in case of breakdown
 | MessageLength | *6.66* | How long messages remain on screen, in seconds
 | AtmosphereDecay | *true* | Decay unloaded vessel orbits when inside an atmosphere
-| ShowFlux | *true* | Show data about solar, albedo and celestial body flux in vessel info window
+| ShowFlux | *false* | Show data about solar, albedo and celestial body flux in vessel info window
+| ShowRates | *false* | Show consumption and production rates in vessel info window
 | RelativisticTime | *false* | Enable relativistic time dilation effects on resource consumption and production
 | LightSpeedScale | *1.0* | Scale light speed for the relativistic time dilation effect
 
