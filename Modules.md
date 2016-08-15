@@ -109,6 +109,16 @@ The *Sensor* module can be used to add an environment reading to a part.
 | *albedo_flux* | Display the albedo radiation flux at the vessel position | W/m²
 | *body_flux* | Display the radiative cooling flux from the celestial body | W/m²
 
+###Emitter
+An emitter produce or consume radiation in a vessel. Useful to implement radiation emission from a part, or to implement active shielding parts. If the EC rate is specified, a tweakable can be used to turn off/on and regulate the emitter. If specified, an animation is played when part is activated, and played in reverse when it is deactivated
+
+| PROPERTY        | DEFAULT       | DESCRIPTION
+| ---             | :-:           | ---
+| radiation       |               | radiation in rad/s, can be negative
+| ec_rate         | *0.0*         | rate of ElectricCharge consumed per-second at max tweakable
+| tooltip         | *""*          | a string to visualize on the part tooltip in the VAB
+| animation_name  |               | name of the animation to play
+
 ###TankLight
 The *TankLight* module can be used to play an animation when resources in a part get below a threshold, and play it in reverse when the resource get back above that threshold.
 
