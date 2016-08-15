@@ -13,12 +13,9 @@ In Settings.cfg you can tweak the environment simulation and other stuff.
 | QoL_FirmGround  | *1.0*    | The bonus applied to quality-of-life when landed on a celestial body
 | QoL_PhoneHome   | *0.5*    | The bonus applied to quality-of-life when the vessel has a link home
 | QoL_NotAlone    | *1.5*    | The bonus applied to quality-of-life when crew count is more than 1
-| CosmicRadiation | *0.0000055555* | Radiation outside a magnetosphere in rad/s
-| StormRadiation  | *0.0005555555* | Radiation during a solar storm, if outside a magnetosphere and in sunlight
-| BeltRadiation   | *0055555555* | Radiation at the center of a radiation belt, relative to the home body magnetic strength
-| ShieldingEfficiency | *0.95* | Proportion of radiation blocked by shielding, when amount equal capacity
-| MagnetosphereFalloff | *0.33* | Size of the area outside the magnetopause where the field strength fade off, proportional to magnetosphere radius
-| BeltFalloff | *0.1* | Size of the area around the belt center where the radiation strength fade off, proportional to belt distance from the body
+| ShieldingEfficiency | *0.9* | Proportion of radiation blocked by shielding, when amount equal capacity
+| StormRadiation  | *5.0* | Radiation during a solar storm, if outside a magnetosphere and in sunlight, in rad/h
+| ExternRadiation | *0.04* | Radiation outside all radiation environments in rad/h
 | StormMinTime | *2160000.0* | Minimum interval between storms in second, at a distance of 1 AU
 | StormMaxTime | *8640000.0* | Maximum interval between storms in second, at a distance of 1 AU
 | StormDuration | *21600.0* | Duration in second of a storm, after it hit a planetary system. Set to 0 to disable storms.
