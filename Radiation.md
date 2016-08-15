@@ -13,6 +13,9 @@ The sun also has a magnetopause. It is the zone that the solar wind dig out of t
 ###Storm Radiation
 [Coronal Mass Ejection](https://en.wikipedia.org/wiki/Coronal_mass_ejection) from the Sun will hit planetary systems from time to time, causing short but intense radiation to all vessels caught outside a magnetosphere and in direct line of sight with the Sun.
 
+###Emitters
+Some components may emit ionizing radiation. Such is the case for the NERV nuclear engine: caution advised.
+
 ###Shielding
 We have the means to protect us from radiation. Well, not exactly, but at least we can delay their effects by shielding our vessels. All manned command pods can be loaded with a special resource, called *Shielding*, that weights a lot and reduce the radiation reaching the crew. 
 
