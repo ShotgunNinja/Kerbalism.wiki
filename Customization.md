@@ -116,3 +116,31 @@ AntennaScope
 
 ###Profiles
 Profiles are just glorified .cfg files that contain a set of rules. These files can contain ConfigNode definitions and MM patches as well, of course. A few profiles are included in the profiles/ directory, including the default one that implement all the mechanics as this wiki describes. Profiles are just a convention used by Kerbalism. Feel free to define the rules and features anywhere, as long as it is inside a .cfg file in the GameData folder.
+
+
+###Radiation environments
+The radiation environments of celestial bodies are specified by defining 'models' and associating them to 'bodies'.
+
+```
+// some unknown mechanism is producing a very weak, irregular field
+RadiationModel
+{
+  name = irregular
+
+  has_pause = true
+  pause_radius = 1.25
+  pause_compression = 1.1
+  pause_extension = 0.75
+  pause_height_scale = 1.0
+  pause_deform = 0.1
+  pause_quality = 60
+}
+
+// define the body
+RadiationBody
+{
+  name = Duna
+  radiation_model = irregular
+  radiation_pause = -0.003
+}
+```
