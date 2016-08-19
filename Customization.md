@@ -122,7 +122,7 @@ Profiles are just glorified .cfg files that contain a set of rules. These files 
 The radiation environments of celestial bodies are specified by defining 'models' and associating them to 'bodies'.
 
 ```
-// some unknown mechanism is producing a very weak, irregular field
+// create a model
 RadiationModel
 {
   name = irregular
@@ -136,7 +136,7 @@ RadiationModel
   pause_quality = 60
 }
 
-// define the body
+// assign it to one or more bodies
 RadiationBody
 {
   name = Duna
