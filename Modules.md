@@ -116,7 +116,7 @@ An emitter produce or consume radiation in a vessel. Useful to implement radiati
 | ---             | :-:           | ---
 | radiation       |               | radiation in rad/s, can be negative
 | ec_rate         | *0.0*         | rate of ElectricCharge consumed per-second at max tweakable
-| tooltip         | *""*          | a string to visualize on the part tooltip in the VAB
+| tooltip         |               | a string to visualize on the part tooltip in the VAB
 | animation_name  |               | name of the animation to play
 
 ###TankLight
