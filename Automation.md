@@ -81,8 +81,8 @@ Some specific text files are executed as scripts when a condition is met, if the
 | auto/eva_out            | A crew member goes out in EVA
 | auto/eva_in             | A crew member re-enter from EVA
 
-###Network
-Files can be transfered to other machines in the network, defined as the set of computers linked with mission control. All computers in the network are exposed as _device files_ inside the net/ directory.
+###Networking
+Networks are defined between interconnected vessels. All computers in the network are exposed as _device files_ inside the net/ directory. Files can be transfered to other machines in the network.
 
-###Crew
+###Crew devices
 All crew members are exposed as _device files_ inside the crew/ directory, so that the health of each one of them can be queried as a status string like for other devices.
