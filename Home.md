@@ -11,6 +11,7 @@
 - [[Space Weather]]
 - [[Monitor]]
 - [[Planner]]
+- [[Automation]]
 - [[Background Simulation]]
 - [[Science Tweaks]]
 - [[Customization]]
