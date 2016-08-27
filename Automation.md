@@ -72,8 +72,8 @@ Some specific text files are executed as scripts when a condition is met, if the
 | auto/situation_space    | The vessel has reached space
 | auto/sun_visible        | The vessel is in sunlight, and it was in shadow before
 | auto/sun_occluded       | The vessel is in shadow, and it was in sunlight before
-| auto/power_nominal      | ElectricCharge level goes above 10%
-| auto/power_low          | ElectricCharge level goes below 10%
+| auto/power_nominal      | ElectricCharge level goes above 15%
+| auto/power_low          | ElectricCharge level goes below 15%
 | auto/radiation_nominal  | Environment radiation goes below 0.05 rad/h
 | auto/radiation_high     | Environment radiation goes above 0.05 rad/h
 | auto/signal_linked      | Link with mission control is obtained
