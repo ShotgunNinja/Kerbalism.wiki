@@ -144,12 +144,14 @@ RadiationBody
   radiation_pause = -0.003
 }
 ```
-###Radiation model
+###RadiationModel
 A radiation model define the signed distance functions that determine the shapes of the inner belt, outer belt and magnetopause. The model can then be assigned to one or more celestial bodies using _RadiationBody_.
 
 The inner belt is a torus. The 'a' radius define the distance from the section center to the origin. The 'b' radius define the radius of the section.
 
 The outer belt is the boolean subtraction of a torus with another one. The second torus is equal to the first, except for the fact that the 'b' radius is reduced by a border factor. This in turn is not constant everywhere but fade from 'outer_border_start' at the origin to 'outer_border_end' at the domain boundary.
+
+The magnetopause is simply a sphere. Deform it along the body->sun vector to define a magnetotail.
 
 All values are in body radii.
 
@@ -180,3 +182,17 @@ All values are in body radii.
 | pause_deform | *0.0* | Deform the surface using a sum of sine waves
 | pause_quality | *20.0* | Quality of border for rendering purposes, only influence precomputation time
 
+###RadiationBody
+Assign a _RadiationModel_ to a celestial body, and define the strength of the radiation inside the zones delimited by the signed distance functions.
+
+The final environment radiation at a point is determined by walking the 'body chain' and summing all contributions for that point. When the top of the chain is reached the radiation value from Settings.ExternRadiation is added.
+
+Radiation values in a zone can be negative.
+
+| PROPERTY                 | DEFAULT  | DESCRIPTION
+| ----------------|:--------:| ---
+| name| | Name of the celestial body
+| model | | Name of the _RadiationModel_
+| radiation_inner | | Radiation contribution inside the inner belt, in rad/h
+| radiation_outer | | Radiation contribution inside the outer belt, in rad/h
+| radiation_pause | | Radiation contribution inside the magnetopause, in rad/h
