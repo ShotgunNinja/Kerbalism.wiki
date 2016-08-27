@@ -144,3 +144,39 @@ RadiationBody
   radiation_pause = -0.003
 }
 ```
+###Radiation model
+A radiation model define the signed distance functions that determine the shapes of the inner belt, outer belt and magnetopause. The model can then be assigned to one or more celestial bodies using _RadiationBody_.
+
+The inner belt is a torus. The 'a' radius define the distance from the section center to the origin. The 'b' radius define the radius of the section.
+
+The outer belt is the boolean subtraction of a torus with another one. The second torus is equal to the first, except for the fact that the 'b' radius is reduced by a border factor. This in turn is not constant everywhere but fade from 'outer_border_start' at the origin to 'outer_border_end' at the domain boundary.
+
+All values are in body radii.
+
+| PROPERTY                 | DEFAULT  | DESCRIPTION
+| ----------------|:--------:| ---
+| name| | Unique name for the radiation model
+| has_inner | *false* | True if the model has an inner radiation belt
+| inner_dist | | Inner belt torus 'a' radius
+| inner_radius | | Inner belt torus 'b' radius
+| inner_compression | *1.0* | Deform space along the body->sun vector, in direction of the sun
+| inner_extension | *1.0* | Deform space along the body->sun vector, in opposite direction of the sun
+| inner_quality | *30.0* | Quality of border for rendering purposes, only influence precomputation time
+| inner_deform | *0.0* | Deform the surface using a sum of sine waves
+| has_outer | *false* | True if the model has an outer radiation belt
+| outer_dist | | Outer belt torus 'a' radius
+| outer_radius | | Outer belt torus 'b' radius
+| outer_compression | *1.0* | Deform space along the body->sun vector, in direction of the sun
+| outer_extension | *1.0* | Deform space along the body->sun vector, in opposite direction of the sun
+| outer_border_start | *0.1* | Outer belt border extension at the origin
+| outer_border_end | *1.0* | Outer belt border extension at the domain boundary
+| outer_deform | *0.0* | Deform the surface using a sum of sine waves
+| outer_quality | *40.0* | Quality of border for rendering purposes, only influence precomputation time
+| has_pause | *false* | True if the model has a magnetopause
+| pause_radius | | Magnetopause radius
+| pause_compression | *1.0* | Deform space along the body->sun vector, in direction of the sun
+| pause_extension | *1.0* | Deform space along the body->sun vector, in opposite direction of the sun
+| pause_height_scale | *1.0* | Deform space along the magnetic axis vector
+| pause_deform | *0.0* | Deform the surface using a sum of sine waves
+| pause_quality | *20.0* | Quality of border for rendering purposes, only influence precomputation time
+
