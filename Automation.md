@@ -2,7 +2,7 @@
 All vessels have a computer that store files and accept commands.
 
 ###Console
-The console is used to send commands to a computer. It can be opened by clicking on the respective icon in the vessel monitor.
+The console is used to send commands to a computer. It can be opened by clicking on the respective icon or by middle-clicking the vessel name in the [[monitor]].
 
 ![](https://github.com/ShotgunNinja/Kerbalism/blob/master/misc/console.png)
 
@@ -47,6 +47,20 @@ Supported components in the vessel are exposed as _device files_ in the filesyst
 ###Scripts
 Computers store text files that can be modified with the text editor provided and executed as a script. There is no scripting language, instead the files contain console commands similar to bash scripts on Linux or batch files on Windows.
 
+```
+// turn off all lights
+ctrl light off
+
+// extend panel 2
+ctrl panel/2 on
+
+// extend drill, start mining and converting
+ctrl drill/0 on
+ctrl converter/0 on
+
+// set artificial lighting to 20% in all greenhouses
+ctrl greenhouse 0.2
+```
 
 ###Automation
 Some specific text files are executed as scripts when a condition is met, if they exist.
