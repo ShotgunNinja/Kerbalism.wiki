@@ -1,0 +1,46 @@
+<img src='https://github.com/ShotgunNinja/Kerbalism/blob/master/misc/console.png' align=right />
+###Computer
+All vessels have a computer that store files and accept commands.
+
+###Console
+The console is used to send commands to a computer. It can be opened by clicking on the respective icon in the vessel monitor.
+
+###Devices
+Supported components in the vessel are exposed as _device files_ in the filesystem. This is similar, to some extent, to how Linux manage its /dev directory. It is possible to query the status of the devices and to control them using commands.
+
+| Device | Interaction
+|---|---
+| Scrubber | Enable and disable
+| Recycler | Enable and disable
+| Greenhouse | Tweak artificial lighting
+| GravityRing | Deploy, tweak rotation speed
+| Emitter | Tweak intensity
+| Solar panel | Extend and retract
+| Generator | Enable and disable
+| Converter | Enable and disable
+| Drill | Deploy, enable and disable
+| Light | Turn on and off
+
+
+###Scripts
+Computers store text files that can be modified with the text editor provided and executed as a script. There is no scripting language, instead the files contain console commands similar to bash scripts on Linux or batch files on Windows.
+
+
+###Automation
+Some specific text files are executed as scripts when a condition is met, if they exist.
+
+| Filename | Condition |
+|---|---|
+| auto/situation_landed   | The vessel has landed
+| auto/situation_atmo     | The vessel has entered atmospheric flight
+| auto/situation_space    | The vessel has reached space
+| auto/sun_visible        | The vessel is in sunlight, and it was in shadow before
+| auto/sun_occluded       | The vessel is in shadow, and it was in sunlight before
+| auto/power_nominal      | ElectricCharge level goes above 10%
+| auto/power_low          | ElectricCharge level goes below 10%
+| auto/radiation_nominal  | Environment radiation goes below 0.05 rad/h
+| auto/radiation_high     | Environment radiation goes above 0.05 rad/h
+| auto/signal_linked      | Link with mission control is obtained
+| auto/signal_unlinked    | Link with mission control is lost
+| auto/eva_out            | A crew member goes out in EVA
+| auto/eva_in             | A crew member re-enter from EVA
