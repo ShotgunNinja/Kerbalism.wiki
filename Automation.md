@@ -45,7 +45,7 @@ Supported components in the vessel are exposed as _device files_ in the filesyst
 
 
 ###Scripts
-Computers store text files that can be modified with the text editor provided and executed as a script. There is no scripting language, instead the files contain console commands similar to bash scripts on Linux or batch files on Windows. Everything in a line after _'//'_ is considered a comment and ignored.
+Computers store text files that can be modified with the text editor provided and executed as a script. There is no scripting language, instead these are just console scripts where each line execute a command. Everything in a line after _'//'_ is considered a comment and ignored.
 
 ```
 // turn off all lights
