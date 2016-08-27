@@ -1,9 +1,31 @@
-<img src='https://github.com/ShotgunNinja/Kerbalism/blob/master/misc/console.png' align=right />
 ###Computer
 All vessels have a computer that store files and accept commands.
 
 ###Console
 The console is used to send commands to a computer. It can be opened by clicking on the respective icon in the vessel monitor.
+
+![](https://github.com/ShotgunNinja/Kerbalism/blob/master/misc/console.png)
+
+###Commands
+This is a list of the available commands. An argument inside [...] represent a mandatory one, while an argument inside {...} represent a facultative one. Arguments named '_file_' require a filename to be specified. Arguments named '_dir_' require a directory instead, and it usually mean the command is applied to all files in that directory. Arguments named '_file/dir_' can accept both a filename or a directory. Arguments containing spaces must be specified inside "" or ''.
+
+| Command | Arguments | Description
+|---|---|---|
+| list   | {dir}                 | Show a list of files or directories
+| info   | [file/dir]            | Get a status string from device(s)
+| ctrl   | [file/dir] [value]    | Interact with device(s), value is a number or the shortcuts 'on'/'off' for '1.0'/'0.0'
+| run    | [file]                | Execute the file as a script
+| send   | [file/dir] {target}   | Flag the file(s) for transmission to specified target
+| copy   | [file/dir] [file/dir] | Copy files(s)
+| move   | [file/dir] [file/dir] | Move or rename file(s)
+| del    | [file/dir]            | Delete file(s)
+| switch | [target]              | Move the console to another computer
+| edit   | [file]                | Edit the text file specified, creating it if necessary
+| log    | [text]                | Append a text line to _doc/log_
+| msg    | [text] {subtext}      | Show a message on screen
+| help   | {command}             | Show a list of available commands, or help for a specific one
+| clear  |                       | Clear the console text buffer
+| exit   |                       | Close the console
 
 ###Devices
 Supported components in the vessel are exposed as _device files_ in the filesystem. This is similar, to some extent, to how Linux manage its /dev directory. It is possible to query the status of the devices and to control them using commands.
