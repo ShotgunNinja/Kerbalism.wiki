@@ -118,32 +118,6 @@ AntennaScope
 Profiles are just glorified .cfg files that contain a set of rules. These files can contain ConfigNode definitions and MM patches as well, of course. A few profiles are included in the profiles/ directory, including the default one that implement all the mechanics as this wiki describes. Profiles are just a convention used by Kerbalism. Feel free to define the rules and features anywhere, as long as it is inside a .cfg file in the GameData folder.
 
 
-###Radiation environments
-The radiation environments of celestial bodies are specified by defining 'models' and associating them to 'bodies'.
-
-```
-// create a model
-RadiationModel
-{
-  name = irregular
-
-  has_pause = true
-  pause_radius = 1.25
-  pause_compression = 1.1
-  pause_extension = 0.75
-  pause_height_scale = 1.0
-  pause_deform = 0.1
-  pause_quality = 60
-}
-
-// assign it to one or more bodies
-RadiationBody
-{
-  name = Duna
-  radiation_model = irregular
-  radiation_pause = -0.003
-}
-```
 ###RadiationModel
 A radiation model define the signed distance functions that determine the shapes of the inner belt, outer belt and magnetopause. The model can then be assigned to one or more celestial bodies using _RadiationBody_.
 
@@ -183,11 +157,11 @@ All values are in body radii.
 | pause_quality | *20.0* | Quality of border for rendering purposes, only influence precomputation time
 
 ###RadiationBody
-Assign a _RadiationModel_ to a celestial body, and define the strength of the radiation inside the zones delimited by the signed distance functions.
+Associate a _RadiationModel_ to a celestial body, and define the radiation contribution inside the zones delimited by the signed distance functions.
 
-The final environment radiation at a point is determined by walking the 'body chain' and summing all contributions for that point. When the top of the chain is reached the radiation value from Settings.ExternRadiation is added.
+The final environment radiation at a point is determined by walking the 'body chain' and summing all contributions for that point. When the top of the chain is reached the radiation value from _Settings.ExternRadiation_ is added.
 
-Radiation values in a zone can be negative.
+Radiation values in a zone can be negative. That is usually the case for magnetopauses contribution.
 
 | PROPERTY                 | DEFAULT  | DESCRIPTION
 | ----------------|:--------:| ---
