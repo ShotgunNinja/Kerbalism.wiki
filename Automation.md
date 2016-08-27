@@ -7,10 +7,10 @@ The console is used to send commands to a computer. It can be opened by clicking
 ![](https://github.com/ShotgunNinja/Kerbalism/blob/master/misc/console.png)
 
 ###Commands
-This is a list of the available commands. An argument inside [...] represent a mandatory one, while an argument inside {...} represent a facultative one. Arguments named '_file_' require a filename to be specified. Arguments named '_dir_' require a directory instead, and it usually mean the command is applied to all files in that directory. Arguments named '_file/dir_' can accept both a filename or a directory. Arguments containing spaces must be specified inside "" or ''.
+This is a list of the available commands. An argument inside [...] represent a mandatory one, while an argument inside {...} represent a facultative one. Arguments named '_file_' accept a filename to be specified. Arguments named '_dir_' accept a directory, and it usually mean the command is applied to all files in that directory. Arguments named '_file/dir_' can accept both a filename or a directory. Arguments containing spaces must be specified inside "" or ''.
 
 | Command | Arguments | Description
-|---|---|---|
+|---     |---                    |---
 | list   | {dir}                 | Show a list of files or directories
 | info   | [file/dir]            | Get a status string from device(s)
 | ctrl   | [file/dir] [value]    | Interact with device(s), value is a number or the shortcuts 'on'/'off' for '1.0'/'0.0'
@@ -66,3 +66,9 @@ Some specific text files are executed as scripts when a condition is met, if the
 | auto/signal_unlinked    | Link with mission control is lost
 | auto/eva_out            | A crew member goes out in EVA
 | auto/eva_in             | A crew member re-enter from EVA
+
+###Network
+Files can be transfered to other machines in the network, defined as the set of computers linked with mission control. All computers in the network are exposed as _device files_ inside the net/ directory.
+
+###Crew
+All crew members are exposed as _device files_ inside the crew/ directory, so that the health of each one of them can be queried as a status string like for other devices.
