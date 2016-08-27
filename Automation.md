@@ -7,7 +7,7 @@ The console is used to send commands to a computer. It can be opened by clicking
 ![](https://github.com/ShotgunNinja/Kerbalism/blob/master/misc/console.png)
 
 ###Commands
-This is a list of the available commands. An argument inside [...] is mandatory, while an argument inside {...} is facultative one. Arguments named '_file_' accept a filename while those named '_dir_' accept a directory, and it usually mean the command is applied to all files in that directory. Arguments named '_file/dir_' can accept both a filename or a directory. Arguments containing spaces can be specified inside "" or ''.
+This is a list of the available commands. An argument inside [...] is mandatory, while one inside {...} is facultative. Arguments named '_file_' accept a filename while those named '_dir_' accept a directory, and it usually mean the command is applied to all files in that directory. Arguments named '_file/dir_' can accept both a filename or a directory. Arguments containing spaces can be specified inside "" or ''.
 
 | Command | Arguments | Description
 |---     |---                    |---
