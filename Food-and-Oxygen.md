@@ -1,7 +1,7 @@
-Kerbals require a constant supply of *Food* and *Oxygen* to survive. These resources are considerably different.
+Kerbals require a constant supply of *Food* and *Oxygen* to survive.
 
 ###Food
-*Food* is heavy, and in long voyages the player has little choice but to carry more of it. This greatly increase the mass of the vessel. Some *Food* is included in all manned pods and 1.25m/2.5m inline containers are available.
+*Food* is heavy, and in long voyages the player has little choice but to carry more of it. This greatly increase the mass of the vessel. Some *Food* is included in all manned pods and some containers are available.
 
 It can be grown in a [[Greenhouse]], later in the game, but that also has some drawbacks: long growing times and artificial lighting. Be advised that some Kerbals has been found growing recreational plants, without a proper authorization.
 
