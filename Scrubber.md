@@ -1,6 +1,4 @@
-Ah, the *Scrubber*. That wonderful piece of technology that our engineers managed to put together, somehow not distracted by spherical cows for once.
-
-Embedded in all manned pods, it will reclaim back some of the used *Oxygen* at the expense of *ElectricCharge*, when enabled.
+Embedded in all manned pods, the *Scrubber* will first sequester *CO2* from the cabin atmosphere and then convert some of it into *Oxygen* using [solid oxide electrolysis](http://www.lpi.usra.edu/meetings/isru97/PDF/SRIDHAR), at the expense of *ElectricCharge*.
 
 ###State
 Right click on any pod that has an embedded scrubber to see its current state and to enable or disable it.
