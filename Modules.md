@@ -52,6 +52,7 @@ Add the *Entertainment* module to a part that somehow should provide comfort to 
 | ------------- |:-------------:| ---
 | description   |               | A *(possibly funny)* description of how the part is providing relief to the Kerbals
 | rate          | *1.5*         | How much the part is improving the quality of life of the kerbals
+| vessel_wide   | *false*       | If true, the component provide entertainment to the whole vessel, irregardless of the internal space that include it. This option is meaningless if CLS is not used to determine the internal spaces.
 
 *Note thar entertainment rates of components are multiplied together, so you may want to use values greater than 1.0.*
 
@@ -66,7 +67,7 @@ Add the *GravityRing* module to parts that implement rotating habitats.
 | open_animation  |               | An animation to inflate or otherwise 'prepare' the habitat
 | rotate_animation |              | An animation to rotate the habitat, will be played on loop
 
-###Malfunction
+###Malfunction [*OBSOLETE*]
 The *Malfunction* module enable the [[Malfunctions]] mechanic for a part. Kerbalism add this module to all supported parts it can find automatically, so you don't need to. If you want your own module to be supported raise an *Issue*.
 
 Currently it support parts containing one or more of the following modules: *ModuleEngines*, *ModuleEnginesFX*, *ModuleDeployableSolarPanel*, *ModuleGenerator*, *ModuleResourceConverter*, *ModuleResourceHarvester*, *ModuleReactionWheel*, *Antenna*, *FissionReactor* and *KPBSConverter*.
