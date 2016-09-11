@@ -5,7 +5,7 @@
 - [[Scrubber]]
 - [[Greenhouse]]
 - [[Quality of Life]]
-- [[Malfunctions]]
+- [[Reliability]]
 - [[Signals]]
 - [[Radiation]]
 - [[Space Weather]]
