@@ -67,19 +67,33 @@ Add the *GravityRing* module to parts that implement rotating habitats.
 | open_animation  |               | An animation to inflate or otherwise 'prepare' the habitat
 | rotate_animation |              | An animation to rotate the habitat, will be played on loop
 
-###Malfunction [*OBSOLETE*]
-The *Malfunction* module enable the [[Malfunctions]] mechanic for a part. Kerbalism add this module to all supported parts it can find automatically, so you don't need to. If you want your own module to be supported raise an *Issue*.
-
-Currently it support parts containing one or more of the following modules: *ModuleEngines*, *ModuleEnginesFX*, *ModuleDeployableSolarPanel*, *ModuleGenerator*, *ModuleResourceConverter*, *ModuleResourceHarvester*, *ModuleReactionWheel*, *Antenna*, *FissionReactor* and *KPBSConverter*.
-
-These are the settings for the Malfunction module:
+###Reliability
+This module allow a component in the part to malfunction, be repaired and inspected.
 
 | PROPERTY      | DEFAULT        | DESCRIPTION
 | ------------- |:--------------:| ---
-| min_lifetime  | *432000.0*     | No malfunctions are guaranteed to happen before this time has elapsed, in seconds
-| max_lifetime  | *86400000.0*   | A malfunction is guaranteed to happen after this time has elapsed, in seconds
+| type          |                | Type of component
+| mtbf          | *21600000.0*   | Mean time between failures, in seconds
+| trait         |                | Trait required to repair
+| level         |                | Experience level required to repair
+| desc          |                | Short description of malfunction effect
 
-*Note that age accumulation is influenced by manufacturing quality and these value specify lifetime at basic quality level.*
+**Supported type of components:**
+
+| TYPE          | MALFUNCTION EFFECT
+| ------------- |-------------------
+| Engine        | Overheat faster   
+| Panel         | Reduced output    
+| Generator     | Reduced output    
+| Converter     | Reduced output    
+| Harvester     | Reduced output    
+| ReactionWheel | Reduced torque    
+| RCS           | Increased fuel consumption 
+| Greenhouse    | Increased EC consumption 
+| GravityRing   | Increased EC consumption 
+| Emitter       | Increased EC consumption 
+
+*Note: The MTBF specified refer to basic manufacturing quality, and will improve with technology.*
 
 ###Antenna
 Add the *Antenna* module to parts that can transmit data in some way or another.
