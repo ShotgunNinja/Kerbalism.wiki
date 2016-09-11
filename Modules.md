@@ -158,5 +158,5 @@ To give users the choice of disabling individual mechanics, Kerbalism abuse the 
 | MODULE          | FEATURE-TAG         | EXAMPLE
 | :-:             | :-:                 | ---
 | Scrubber        | *EnableScrubber*    | `@PART[myPart]:NEEDS[Kerbalism,EnableScrubber]`
-| Malfunction     | *EnableMalfunction* | `@PART[myPart]:NEEDS[Kerbalism,EnableMalfunction]`
+| Reliability     | *EnableReliability* | `@PART[myPart]:NEEDS[Kerbalism,EnableReliability]`
 | Antenna         | *EnableSignal*      | `@PART[myPart]:NEEDS[Kerbalism,EnableSignal]`
