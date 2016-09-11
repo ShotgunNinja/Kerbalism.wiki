@@ -134,6 +134,15 @@ An emitter produce or consume radiation in a vessel. Useful to implement radiati
 | tooltip         |               | a string to visualize on the part tooltip in the VAB
 | animation_name  |               | name of the animation to play
 
+###PlannerController
+This module can be added to a part to allow the user to include and exclude it from the [[planner]] estimation calculations by using the RMB UI. The initial state can be specified, and the RMB UI button can be hidden.
+
+| PROPERTY        | DEFAULT       | DESCRIPTION
+| ---             | :-:           | ---
+| considered      | *false*       | Initial state, indicate if the part is considered or ignored
+| toggle          | *false*       | Show or hide the RMB UI button to change the state
+
+
 ###TankLight
 The *TankLight* module can be used to play an animation when resources in a part get below a threshold, and play it in reverse when the resource get back above that threshold.
 
