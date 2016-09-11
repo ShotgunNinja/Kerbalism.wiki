@@ -90,12 +90,12 @@ The messages specified in a *rule* can contain macros.
 ###Features
 Kerbalism features can be enabled or disabled, and some are disabled automatically if other mods that overlap in functionality are detected. The features need to be explicitly enabled in a profile (or any other .cfg file). The default profile enable all features.
 
-| FEATURE | HOW TO ENABLE | DISABLED AUTOMATICALLY
-| ------- | ------------- | ------------------------------
-| Signal  | `@Kerbalism:FOR[EnableSignal] {}` | When AntennaRange or RemoteTech are detected
-| Malfunction | `@Kerbalism:FOR[EnableMalfunction] {}` | When DangIt is detected
-| Scrubber | `@Kerbalism:FOR[EnableScrubber] {}` |
-| Shielding | `@Kerbalism:FOR[EnableShielding] {}` |
+| FEATURE     | HOW TO ENABLE | DISABLED AUTOMATICALLY
+| ----------- | ------------- | ------------------------------
+| Signal      | `@Kerbalism:FOR[EnableSignal] {}` | When AntennaRange or RemoteTech are detected
+| Reliability | `@Kerbalism:FOR[EnableReliability] {}` | When DangIt or TestFlight are detected
+| Scrubber    | `@Kerbalism:FOR[EnableScrubber] {}` |
+| Shielding   | `@Kerbalism:FOR[EnableShielding] {}` |
 
 ###Antenna Scopes
 It is possible to define new _scopes_ for antenna ranges, as well as redefining the default one.
