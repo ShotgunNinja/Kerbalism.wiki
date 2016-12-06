@@ -1,6 +1,6 @@
 - Introduction
 - Simulation
-    - Temperature
+    - [[Temperature|Simulation/Temperature]]
         - _Solar flux_
         - _Albedo flux_
         - _Body flux_
