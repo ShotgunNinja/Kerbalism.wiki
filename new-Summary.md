@@ -1,61 +1,60 @@
 - Introduction
-- Simulation
-    - Environment
-        - Temperature
-            - Solar flux
-            - Albedo flux
-            - Body flux
-        - Radiation
-            - Magnetopause
-            - Radiation belts
-            - Cosmic radiation
-        - Space weather
-            - Coronal mass ejections
-    - Vessel
-        - Habitat
-            - Volume
-            - Surface
-            - Enable/disable
-        - Pressure
-        - CO2 level
-        - Living space
-        - Comforts
-        - Shielding
-    - Resources
-        - Background simulation
-            - Solar panels orientation
-        - Algorithm details
-            - Order-less chains
-            - Timestep independence
-            - Storage size independence
-            - Depletion estimates
-- Subsystems
-    - Reliability
-        - MTBF
-        - Malfunctions
-        - Critical failures
-        - Safemode
-        - Quality
-        - Inspections
-        - Repairs
-        - Supported components
-    - Signal
-        - Low-Gain antennas
-        - High-Gain antennas
-        - Data rate attenuation
-        - Inter-vessel communications
-        - Transmission cost
-    - Science
-        - Data storage
-        - Data transmission
-        - Laboratory analysis
-        - Transfering data between parts
-        - Stock experiment support
-        - Tweaks
-    - Automation
-        - Direct control
-        - Scripts
-        - Supported components
+- Environment simulation
+    - Temperature
+        - _Solar flux_
+        - _Albedo flux_
+        - _Body flux_
+    - Radiation
+        - _Magnetopause_
+        - _Radiation belts_
+        - _Cosmic radiation_
+        - _Radiation definitions_
+    - Space weather
+        - _Coronal mass ejections_
+- Vessel simulation
+    - Habitat
+        - _Volume_
+        - _Surface_
+        - _Enable/disable_
+    - Pressure
+    - CO2 level
+    - Living space
+    - Comforts
+    - Shielding
+- Resource simulation
+    - Background simulation
+    - Solar panels orientation
+    - Algorithm details
+        - _Order-less chains_
+        - _Timestep independence_
+        - _Storage size independence_
+        - _Depletion estimates_
+- Reliability
+    - MTBF
+    - Malfunctions
+    - Critical failures
+    - Safemode
+    - Quality
+    - Inspections
+    - Repairs
+    - Supported components
+- Signal
+    - Low-Gain antennas
+    - High-Gain antennas
+    - Data rate attenuation
+    - Inter-vessel communications
+    - Transmission cost
+- Science
+    - Data storage
+    - Data transmission
+    - Laboratory analysis
+    - Transfering data between parts
+    - Stock experiment support
+    - Tweaks
+- Automation
+    - Direct control
+    - Scripts
+    - Supported components
 - Rule framework
     - Profiles
     - Rules
@@ -106,10 +105,10 @@
         - Pressure control
         - Water Recycler
         - Waste Processor
-    - Supply containers
-    - Pressurized containers
-    - Resource harvesters
-        - Crustal
-        - Atmospheric
-    - Chemical plants
-    - Fuel cells
+    - Containers
+        - Supply containers
+        - Pressurized containers
+    - ISRU
+        - Crustal harvesters
+        - Atmospheric harvesters
+        - Chemical plants and fuel cells
