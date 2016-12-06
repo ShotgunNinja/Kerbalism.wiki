@@ -1,0 +1,13 @@
+...
+
+### Solar flux
+
+...
+
+### Albedo flux
+
+...
+
+### Body flux
+
+...
