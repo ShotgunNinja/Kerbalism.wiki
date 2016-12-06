@@ -1,5 +1,5 @@
 - Introduction
-- Environment simulation
+- Simulation
     - Temperature
         - _Solar flux_
         - _Albedo flux_
@@ -11,50 +11,49 @@
         - _Radiation definitions_
     - Space weather
         - _Coronal mass ejections_
-- Vessel simulation
     - Habitat
         - _Volume_
         - _Surface_
+        - _Pressure_
+        - _CO2 level_
+        - _Living space_
+        - _Comforts_
+        - _Shielding_
         - _Enable/disable_
-    - Pressure
-    - CO2 level
-    - Living space
-    - Comforts
-    - Shielding
-- Resource simulation
-    - Background simulation
-    - Solar panels orientation
-    - Algorithm details
-        - _Order-less chains_
-        - _Timestep independence_
-        - _Storage size independence_
-        - _Depletion estimates_
-- Reliability
-    - MTBF
-    - Malfunctions
-    - Critical failures
-    - Safemode
-    - Quality
-    - Inspections
-    - Repairs
-    - Supported components
-- Signal
-    - Low-Gain antennas
-    - High-Gain antennas
-    - Data rate attenuation
-    - Inter-vessel communications
-    - Transmission cost
-- Science
-    - Data storage
-    - Data transmission
-    - Laboratory analysis
-    - Transfering data between parts
-    - Stock experiment support
-    - Tweaks
-- Automation
-    - Direct control
-    - Scripts
-    - Supported components
+    - Resources
+        - _Background simulation_
+        - _Solar panels orientation_
+        - _Algorithm details_
+            - _Order-less chains_
+            - _Timestep independence_
+            - _Storage size independence_
+            - _Depletion estimates_
+    - Reliability
+        - _MTBF_
+        - _Malfunctions_
+        - _Critical failures_
+        - _Safemode_
+        - _Quality_
+        - _Inspections_
+        - _Repairs_
+        - _Supported components_
+    - Signal
+        - _Low-Gain antennas_
+        - _High-Gain antennas_
+        - _Data rate attenuation_
+        - _Inter-vessel communications_
+        - _Transmission cost_
+    - Science
+        - _Data storage_
+        - _Data transmission_
+        - _Laboratory analysis_
+        - _Transfering data between parts_
+        - _Stock experiment support_
+        - _Tweaks_
+    - Automation
+        - _Direct control_
+        - _Scripts_
+        - _Supported components_
 - Rule framework
     - Profiles
     - Rules
@@ -81,34 +80,34 @@
 - Default profile
     - Introduction
     - Life support
-        - Climatization
-        - Food, Water and Oxygen
-        - CO2 poisoning
+        - _Climatization_
+        - _Food, Water and Oxygen_
+        - _CO2 poisoning_
     - Quality of Life
-        - Living space
-        - Comforts
-        - Pressurization
-            - Nitrogen
-            - Leaks
+        - _Living space_
+        - _Comforts_
+        - _Pressurization_
+            - _Nitrogen_
+            - _Leaks_
     - Radiation
-        - Environment radiation
-        - Shielding
+        - _Environment radiation_
+        - _Shielding_
     - Greenhouse
-        - Required resources
-        - By-product resources
-        - Pressure and radiation thresholds
-    - Chemical processes
-        - ...
+        - _Required resources_
+        - _By-product resources_
+        - _Pressure and radiation thresholds_
     - Pod ECLSS
-        - Introduction
-        - Scrubber
-        - Pressure control
-        - Water Recycler
-        - Waste Processor
+        - _Introduction_
+        - _Scrubber_
+        - _Pressure control_
+        - _Water Recycler_
+        - _Waste Processor_
     - Containers
-        - Supply containers
-        - Pressurized containers
+        - _Supply containers_
+        - _Pressurized containers_
     - ISRU
-        - Crustal harvesters
-        - Atmospheric harvesters
-        - Chemical plants and fuel cells
+        - _Crustal harvesters_
+        - _Atmospheric harvesters_
+        - _Chemical plants_
+            - _...processes..._
+        - _Fuel cells_
