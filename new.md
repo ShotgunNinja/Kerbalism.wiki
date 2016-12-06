@@ -1,17 +1,18 @@
-- Introduction
+- [[Introduction]]
+- [[Settings]]
 - Simulation
     - [[Temperature|Simulation/Temperature]]
         - _Solar flux_
         - _Albedo flux_
         - _Body flux_
-    - Radiation
+    - [[Radiation|Simulation/Radiation]]
         - _Magnetopause_
         - _Radiation belts_
         - _Cosmic radiation_
         - _Radiation definitions_
-    - Space weather
+    - [[Space weather|Simulation/SpaceWeather]]
         - _Coronal mass ejections_
-    - Habitat
+    - [[Habitat|Simulation/Habitat]]
         - _Volume_
         - _Surface_
         - _Pressure_
@@ -20,7 +21,7 @@
         - _Comforts_
         - _Shielding_
         - _Enable/disable_
-    - Resources
+    - [[Resources|Simulation/Resources]]
         - _Background simulation_
         - _Solar panels orientation_
         - _Algorithm details_
@@ -28,7 +29,7 @@
             - _Timestep independence_
             - _Storage size independence_
             - _Depletion estimates_
-    - Reliability
+    - [[Reliability|Simulation/Reliability]]
         - _MTBF_
         - _Malfunctions_
         - _Critical failures_
@@ -37,75 +38,93 @@
         - _Inspections_
         - _Repairs_
         - _Supported components_
-    - Signal
+    - [[Signal|Simulation/Signal]]
         - _Low-Gain antennas_
         - _High-Gain antennas_
         - _Data rate attenuation_
         - _Inter-vessel communications_
         - _Transmission cost_
-    - Science
+    - [[Science|Simulation/Science]]
         - _Data storage_
         - _Data transmission_
         - _Laboratory analysis_
         - _Transfering data between parts_
         - _Stock experiment support_
         - _Tweaks_
-    - Automation
+    - [[Automation|Simulation/Automation]]
         - _Direct control_
         - _Scripts_
         - _Supported components_
-- Rule framework
-    - Profiles
-    - Rules
-    - Supplies
-    - Processes
-    - Modifiers
-    - Features detection
-- Settings
-    - ...
+- Rules framework
+    - [[Profiles|Framework/Profiles]]
+    - [[Rules|Framework/Rules]]
+    - [[Supplies|Framework/Supplies]]
+    - [[Processes|Framework/Processes]]
+    - [[Modifiers|Framework/Modifiers]]
+    - [[Features detection|Framework/FeaturesDetection]]
 - Modules
-    - ...
+    - [[Antenna|Modules/Antenna]]
+    - [[Comfort|Modules/Comfort]]
+    - [[Configure|Modules/Configure]]
+    - [[Emitter|Modules/Emitter]]
+    - [[GravityRing|Modules/GravityRing]]
+    - [[Greenhouse|Modules/Greenhouse]]
+    - [[Habitat|Modules/Habitat]]
+    - [[HardDrive|Modules/HardDrive]]
+    - [[Harvester|Modules/Harvester]]
+    - [[Laboratory|Modules/Laboratory]]
+    - [[PlannerController|Modules/PlannerController]]
+    - [[ProcessController|Modules/ProcessController]]
+    - [[Reliability|Modules/Reliability]]
+    - [[Sensor|Modules/Sensor]]
 - Parts
-    - ...
+    - [[Active Shield|Parts/ActiveShield]]
+    - [[Chemical Plant|Parts/ChemicalPlant]]
+    - [[Geiger Counter|Parts/GeigerCounter]]
+    - [[Gravity Ring|Parts/GravityRing]]
+    - [[Greenhouse|Parts/Greenhouse]]
+    - [[Inline Containers|Parts/InlineContainers]]
+    - [[Radial Containers|Parts/RadialContainers]]
+    - [[Short Antenna|Parts/ShortAntenna]]
 - API
     - ...
 - UI
-    - Planner
-    - Monitor
-    - Vessel info
-    - Body info
-    - Notepad
-    - Script editor
-    - File manager
+    - [[Planner|UI/Planner]]
+    - [[Monitor|UI/Monitor]]
+    - [[Vessel info|UI/VesselInfo]]
+    - [[Body info|UI/BodyInfo]]
+    - [[Notepad|UI/Notepad]]
+    - [[Device manager|UI/DevManager]]
+    - [[File manager|UI/FileManager]]
 - Default profile
-    - Introduction
-    - Life support
-        - _Climatization_
-        - _Food, Water and Oxygen_
-        - _CO2 poisoning_
-    - Quality of Life
+    - [[Introduction|Default/Introduction]]
+    - [[Climatization|Default/Climatization]]
+    - [[Eating|Default/Eating]]
+    - [[Drinking|Default/Drinking]]
+    - [[Breathing|Default/Breathing]]
+    - [[CO2 poisoning|Default/CO2Poisoning]]
+    - [[Stress|Default/Stress]]
         - _Living space_
         - _Comforts_
         - _Pressurization_
             - _Nitrogen_
             - _Leaks_
-    - Radiation
-        - _Environment radiation_
+    - [[Radiation|Default/Radiation]]
         - _Shielding_
-    - Greenhouse
+    - [[Greenhouse|Default/Greenhouse]]
         - _Required resources_
         - _By-product resources_
         - _Pressure and radiation thresholds_
-    - Pod ECLSS
+    - [[ECLSS|Default/ECLSS]]
         - _Introduction_
         - _Scrubber_
         - _Pressure control_
         - _Water Recycler_
         - _Waste Processor_
-    - Containers
+    - [[Containers|Default/Containers]]
         - _Supply containers_
         - _Pressurized containers_
-    - ISRU
+    - [[ISRU|Default/ISRU]]
         - _Crustal harvesters_
         - _Atmospheric harvesters_
         - _Chemical plants_
