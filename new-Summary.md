@@ -1,0 +1,115 @@
+- Introduction
+- Simulation
+    - Environment
+        - Temperature
+            - Solar flux
+            - Albedo flux
+            - Body flux
+        - Radiation
+            - Magnetopause
+            - Radiation belts
+            - Cosmic radiation
+        - Space weather
+            - Coronal mass ejections
+    - Vessel
+        - Habitat
+            - Volume
+            - Surface
+            - Enable/disable
+        - Pressure
+        - CO2 level
+        - Living space
+        - Comforts
+        - Shielding
+    - Resources
+        - Background simulation
+            - Solar panels orientation
+        - Algorithm details
+            - Order-less chains
+            - Timestep independence
+            - Storage size independence
+            - Depletion estimates
+- Subsystems
+    - Reliability
+        - MTBF
+        - Malfunctions
+        - Critical failures
+        - Safemode
+        - Quality
+        - Inspections
+        - Repairs
+        - Supported components
+    - Signal
+        - Low-Gain antennas
+        - High-Gain antennas
+        - Data rate attenuation
+        - Inter-vessel communications
+        - Transmission cost
+    - Science
+        - Data storage
+        - Data transmission
+        - Laboratory analysis
+        - Transfering data between parts
+        - Stock experiment support
+        - Tweaks
+    - Automation
+        - Direct control
+        - Scripts
+        - Supported components
+- Rule framework
+    - Profiles
+    - Rules
+    - Supplies
+    - Processes
+    - Modifiers
+    - Features detection
+- Settings
+    - ...
+- Modules
+    - ...
+- Parts
+    - ...
+- API
+    - ...
+- UI
+    - Planner
+    - Monitor
+    - Vessel info
+    - Body info
+    - Notepad
+    - Script editor
+    - File manager
+- Default profile
+    - Introduction
+    - Life support
+        - Climatization
+        - Food, Water and Oxygen
+        - CO2 poisoning
+    - Quality of Life
+        - Living space
+        - Comforts
+        - Pressurization
+            - Nitrogen
+            - Leaks
+    - Radiation
+        - Environment radiation
+        - Shielding
+    - Greenhouse
+        - Required resources
+        - By-product resources
+        - Pressure and radiation thresholds
+    - Chemical processes
+        - ...
+    - Pod ECLSS
+        - Introduction
+        - Scrubber
+        - Pressure control
+        - Water Recycler
+        - Waste Processor
+    - Supply containers
+    - Pressurized containers
+    - Resource harvesters
+        - Crustal
+        - Atmospheric
+    - Chemical plants
+    - Fuel cells
