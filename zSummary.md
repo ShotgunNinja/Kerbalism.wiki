@@ -39,10 +39,6 @@
     - _Background simulation_
     - _Solar panels orientation_
     - _Algorithm details_
-- [[zAutomation]]
-    - _Direct control_
-    - _Scripts_
-    - _Supported components_
 - [[Rule Framework]]
     - _Profiles_
     - _Rules_
@@ -50,6 +46,10 @@
     - _Processes_
     - _Modifiers_
     - _Features Detection_
+- [[zAutomation]]
+    - _Direct control_
+    - _Scripts_
+    - _Supported components_
 - [[Modules]]
     - _Antenna_
     - _Comfort_
