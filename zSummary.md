@@ -1,5 +1,4 @@
 - [[zIntroduction]]
-- [[zSettings]]
 - [[zEnvironment]]
     - _Temperature_
     - _Radiation_
@@ -39,7 +38,7 @@
     - _Background simulation_
     - _Solar panels orientation_
     - _Algorithm details_
-- [[Rule Framework]]
+- [[zRule Framework]]
     - _Profiles_
     - _Rules_
     - _Supplies_
@@ -50,7 +49,7 @@
     - _Direct control_
     - _Scripts_
     - _Supported components_
-- [[Modules]]
+- [[zModules]]
     - _Antenna_
     - _Comfort_
     - _Configure_
@@ -65,7 +64,7 @@
     - _ProcessController_
     - _Reliability_
     - _Sensor_
-- [[Parts]]
+- [[zParts]]
     - _Active Shield_
     - _Chemical Plant_
     - _Geiger Counter_
@@ -74,7 +73,7 @@
     - _Inline Containers_
     - _Radial Containers_
     - _Short Antenna_
-- [[GUI]]
+- [[zGUI]]
     - _Planner_
     - _Monitor_
     - _Vessel Info_
@@ -82,37 +81,13 @@
     - _Device Manager_
     - _File Manager_
     - _Notepad_
-- [[Default Profile]]
+- [[zDefault Profile|]]
     - _Introduction_
-    - _Climatization_
-    - _Eating_
-    - _Drinking_
-    - _Breathing_
-    - _CO2 Poisoning_
-    - _Stress_
-        - _Living space_
-        - _Comforts_
-        - _Pressurization_
-            - _Nitrogen_
-            - _Leaks_
-    - _Radiation_
-        - _Shielding_
-    - _Greenhouse_
-        - _Required resources_
-        - _By-product resources_
-        - _Pressure and radiation thresholds_
-    - _ECLSS_
-        - _Introduction_
-        - _Scrubber_
-        - _Pressure control_
-        - _Water Recycler_
-        - _Waste Processor_
+    - _Biological Needs_
+    - _Psychological Needs_
+    - _Environmental Hazards_
     - _Containers_
-        - _Supply containers_
-        - _Pressurized containers_
+    - _Greenhouse_
+    - _ECLSS_
     - _ISRU_
-        - _Crustal harvesters_
-        - _Atmospheric harvesters_
-        - _Chemical plants_
-            - _...processes..._
-        - _Fuel cells_
+- [[zSettings]]
