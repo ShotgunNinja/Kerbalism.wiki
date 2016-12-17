@@ -1,6 +1,6 @@
-Kerbalism extend Kerbal Space Program by simulating additional aspects of space missions. Anything will happen coherently to loaded and unloaded vessels alike, without exceptions. All mechanics can be enabled, disabled and utterly configured.
+**Kerbalism** is a gameplay mod for _Kerbal Space Program_ that try to represent some of the problems a real space program must overcome. Anything will happen coherently to loaded and unloaded vessels alike, without exceptions. All mechanics can be enabled, disabled and utterly configured.
 
-All of these mechanics are simulated to some degree:
+These are the mechanics that can be simulated:
   - environment: temperature, radiation, space weather
   - habitat: living space, comforts, pressure, co2 levels
   - reliability: malfunctions, critical failures, manufacturing quality
