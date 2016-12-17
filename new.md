@@ -1,6 +1,21 @@
 - [[Introduction]]
 - [[Settings]]
 - Simulation
+    - [[Environment|Environment Simulation]]
+    - [[Habitat|Habitat Simulation]]
+    - [[Kerbals|Kerbals Simulation]]
+    - [[Components|Components Simulation]]
+    - [[Data|Data Simulation]]
+    - [[Resources|Resources Simulation]]
+- Framework
+    - [[Profiles|Framework: Profiles]]
+    - [[Rules|Framework: Rules]]
+    - [[Supplies|Framework: Supplies]]
+    - [[Processes|Framework: Processes]]
+    - [[Modifiers|Framework: Modifiers]]
+    - [[Features detection|Framework: Features Detection]]
+
+- Simulation
     - [[Temperature|Simulation/Temperature]]
     - [[Radiation|Simulation/Radiation]]
     - [[Space weather|Simulation/SpaceWeather]]
