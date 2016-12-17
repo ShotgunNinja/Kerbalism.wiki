@@ -1,8 +1,7 @@
+### Introduction
 > Components fail and usually they do it just when you need them.
 
-***
-
-Components don't last forever in the real world. This is modelled in Kerbalism by a system that can trigger failures on arbitrary modules. 
+Components don't last forever in the real world. This is modelled by a system that can trigger failures on arbitrary components. 
 
 ### MTBF
 The [mean time between failures](https://en.wikipedia.org/wiki/Mean_time_between_failures) is specified per-component and indicate how often it will experience a failure on average.
@@ -11,7 +10,7 @@ The [mean time between failures](https://en.wikipedia.org/wiki/Mean_time_between
 Failures comes in two variants: _malfunctions_ and _critical failures_. The former can be repaired, the latter can't but are less frequent. Both types of failure disable the associated module: that is, the module will stop working.
 
 ### Safemode
-Every time a component fail on an unmanned vessel, there is a chance that the problem will be fixed remotely by mission control engineers.
+Every time a component fail on an unmanned vessel, there is a chance that it will be fixed remotely by mission control engineers.
 
 ### Quality
 Manufacturing quality can be specified per-component, in the VAB. An high quality will increase the MTBF, but also require more money and mass. Thus there is a tradeoff between high reliability and cost/mass of components.
