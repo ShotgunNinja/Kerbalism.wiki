@@ -1,10 +1,10 @@
-- [[Introduction]]
-- [[Settings]]
-- [[Environment|Simulation: Environment]]
+- [[zIntroduction]]
+- [[zSettings]]
+- [[zEnvironment]]
     - _Temperature_
     - _Radiation_
     - _Space Weather_
-- [[Habitat|Simulation: Habitat]]
+- [[zHabitat]]
     - _Volume_
     - _Surface_
     - _Pressure_
@@ -13,7 +13,7 @@
     - _Comforts_
     - _Shielding_
     - _Enable/disable_
-- [[Reliability|Simulation: Reliability]]
+- [[zReliability]]
     - _MTBF_
     - _Malfunctions_
     - _Critical failures_
@@ -22,24 +22,24 @@
     - _Inspections_
     - _Repairs_
     - _Supported components_
-- [[Signal|Simulation: Signal]]
+- [[zSignal]]
     - _Low-Gain antennas_
     - _High-Gain antennas_
     - _Data rate attenuation_
     - _Inter-vessel communications_
     - _Transmission cost_
-- [[Science|Simulation: Science]]
+- [[zScience]]
     - _Data storage_
     - _Data transmission_
     - _Laboratory analysis_
     - _Transfering data between parts_
     - _Stock experiment support_
     - _Tweaks_
-- [[Resources|Simulation: Resources]]
+- [[zResources]]
     - _Background simulation_
     - _Solar panels orientation_
     - _Algorithm details_
-- [[Automation|Simulation: Automation]]
+- [[zAutomation]]
     - _Direct control_
     - _Scripts_
     - _Supported components_
