@@ -1,12 +1,14 @@
 - [[Introduction]]
 - [[Settings]]
 - Simulation
-    - [[Environment|Environment Simulation]]
-    - [[Habitat|Habitat Simulation]]
-    - [[Kerbals|Kerbals Simulation]]
-    - [[Components|Components Simulation]]
-    - [[Data|Data Simulation]]
-    - [[Resources|Resources Simulation]]
+    - [[Environment|Simulation: Environment]]
+    - [[Habitat|Simulation: Habitat]]
+    - [[Kerbals|Simulation: Kerbals]]
+    - [[Reliability|Simulation: Reliability]]
+    - [[Communications|Simulation: Communications]]
+    - [[Data|Simulation: Data]]
+    - [[Resources|Simulation: Resources]]
+    - [[Automation|Simulation: Automation]]
 - Framework
     - [[Profiles|Framework: Profiles]]
     - [[Rules|Framework: Rules]]
@@ -14,6 +16,75 @@
     - [[Processes|Framework: Processes]]
     - [[Modifiers|Framework: Modifiers]]
     - [[Features detection|Framework: Features Detection]]
+- Modules
+    - [[Antenna|Modules/Antenna]]
+    - [[Comfort|Modules/Comfort]]
+    - [[Configure|Modules/Configure]]
+    - [[Emitter|Modules/Emitter]]
+    - [[GravityRing|Modules/GravityRing]]
+    - [[Greenhouse|Modules/Greenhouse]]
+    - [[Habitat|Modules/Habitat]]
+    - [[HardDrive|Modules/HardDrive]]
+    - [[Harvester|Modules/Harvester]]
+    - [[Laboratory|Modules/Laboratory]]
+    - [[PlannerController|Modules/PlannerController]]
+    - [[ProcessController|Modules/ProcessController]]
+    - [[Reliability|Modules/Reliability]]
+    - [[Sensor|Modules/Sensor]]
+- Parts
+    - [[Active Shield|Parts/ActiveShield]]
+    - [[Chemical Plant|Parts/ChemicalPlant]]
+    - [[Geiger Counter|Parts/GeigerCounter]]
+    - [[Gravity Ring|Parts/GravityRing]]
+    - [[Greenhouse|Parts/Greenhouse]]
+    - [[Inline Containers|Parts/InlineContainers]]
+    - [[Radial Containers|Parts/RadialContainers]]
+    - [[Short Antenna|Parts/ShortAntenna]]
+- API
+    - ...
+- GUI
+    - [[Planner|GUI/Planner]]
+    - [[Monitor|GUI/Monitor]]
+    - [[Vessel info|GUI/VesselInfo]]
+    - [[Body info|GUI/BodyInfo]]
+    - [[Device manager|GUI/DevManager]]
+    - [[File manager|GUI/FileManager]]
+    - [[Notepad|GUI/Notepad]]
+- Default profile
+    - [[Introduction|Default/Introduction]]
+    - [[Climatization|Default/Climatization]]
+    - [[Eating|Default/Eating]]
+    - [[Drinking|Default/Drinking]]
+    - [[Breathing|Default/Breathing]]
+    - [[CO2 poisoning|Default/CO2Poisoning]]
+    - [[Stress|Default/Stress]]
+        - _Living space_
+        - _Comforts_
+        - _Pressurization_
+            - _Nitrogen_
+            - _Leaks_
+    - [[Radiation|Default/Radiation]]
+        - _Shielding_
+    - [[Greenhouse|Default/Greenhouse]]
+        - _Required resources_
+        - _By-product resources_
+        - _Pressure and radiation thresholds_
+    - [[ECLSS|Default/ECLSS]]
+        - _Introduction_
+        - _Scrubber_
+        - _Pressure control_
+        - _Water Recycler_
+        - _Waste Processor_
+    - [[Containers|Default/Containers]]
+        - _Supply containers_
+        - _Pressurized containers_
+    - [[ISRU|Default/ISRU]]
+        - _Crustal harvesters_
+        - _Atmospheric harvesters_
+        - _Chemical plants_
+            - _...processes..._
+        - _Fuel cells_
+
 
 - Simulation
     - [[Temperature|Simulation/Temperature]]
@@ -62,78 +133,3 @@
         - _Direct control_
         - _Scripts_
         - _Supported components_
-- Rules framework
-    - [[Profiles|Framework/Profiles]]
-    - [[Rules|Framework/Rules]]
-    - [[Supplies|Framework/Supplies]]
-    - [[Processes|Framework/Processes]]
-    - [[Modifiers|Framework/Modifiers]]
-    - [[Features detection|Framework/FeaturesDetection]]
-- Modules
-    - [[Antenna|Modules/Antenna]]
-    - [[Comfort|Modules/Comfort]]
-    - [[Configure|Modules/Configure]]
-    - [[Emitter|Modules/Emitter]]
-    - [[GravityRing|Modules/GravityRing]]
-    - [[Greenhouse|Modules/Greenhouse]]
-    - [[Habitat|Modules/Habitat]]
-    - [[HardDrive|Modules/HardDrive]]
-    - [[Harvester|Modules/Harvester]]
-    - [[Laboratory|Modules/Laboratory]]
-    - [[PlannerController|Modules/PlannerController]]
-    - [[ProcessController|Modules/ProcessController]]
-    - [[Reliability|Modules/Reliability]]
-    - [[Sensor|Modules/Sensor]]
-- Parts
-    - [[Active Shield|Parts/ActiveShield]]
-    - [[Chemical Plant|Parts/ChemicalPlant]]
-    - [[Geiger Counter|Parts/GeigerCounter]]
-    - [[Gravity Ring|Parts/GravityRing]]
-    - [[Greenhouse|Parts/Greenhouse]]
-    - [[Inline Containers|Parts/InlineContainers]]
-    - [[Radial Containers|Parts/RadialContainers]]
-    - [[Short Antenna|Parts/ShortAntenna]]
-- API
-    - ...
-- UI
-    - [[Planner|UI/Planner]]
-    - [[Monitor|UI/Monitor]]
-    - [[Vessel info|UI/VesselInfo]]
-    - [[Body info|UI/BodyInfo]]
-    - [[Notepad|UI/Notepad]]
-    - [[Device manager|UI/DevManager]]
-    - [[File manager|UI/FileManager]]
-- Default profile
-    - [[Introduction|Default/Introduction]]
-    - [[Climatization|Default/Climatization]]
-    - [[Eating|Default/Eating]]
-    - [[Drinking|Default/Drinking]]
-    - [[Breathing|Default/Breathing]]
-    - [[CO2 poisoning|Default/CO2Poisoning]]
-    - [[Stress|Default/Stress]]
-        - _Living space_
-        - _Comforts_
-        - _Pressurization_
-            - _Nitrogen_
-            - _Leaks_
-    - [[Radiation|Default/Radiation]]
-        - _Shielding_
-    - [[Greenhouse|Default/Greenhouse]]
-        - _Required resources_
-        - _By-product resources_
-        - _Pressure and radiation thresholds_
-    - [[ECLSS|Default/ECLSS]]
-        - _Introduction_
-        - _Scrubber_
-        - _Pressure control_
-        - _Water Recycler_
-        - _Waste Processor_
-    - [[Containers|Default/Containers]]
-        - _Supply containers_
-        - _Pressurized containers_
-    - [[ISRU|Default/ISRU]]
-        - _Crustal harvesters_
-        - _Atmospheric harvesters_
-        - _Chemical plants_
-            - _...processes..._
-        - _Fuel cells_
