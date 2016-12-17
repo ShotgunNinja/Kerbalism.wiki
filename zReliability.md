@@ -1,4 +1,4 @@
-![](https://img.shields.io/badge/Status-Ready-green.svg)
+![](https://img.shields.io/badge/Kerbalism-1.1.5-green.svg)
 
 > Components fail and usually they do it just when you need them. Plan for redundancy.
 
