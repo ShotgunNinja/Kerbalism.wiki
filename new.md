@@ -2,95 +2,10 @@
 - [[Settings]]
 - Simulation
     - [[Environment|Simulation: Environment]]
+        - _Temperature_
+        - _Radiation_
+        - _Space Weather_
     - [[Habitat|Simulation: Habitat]]
-    - [[Kerbals|Simulation: Kerbals]]
-    - [[Reliability|Simulation: Reliability]]
-    - [[Communications|Simulation: Communications]]
-    - [[Data|Simulation: Data]]
-    - [[Resources|Simulation: Resources]]
-    - [[Automation|Simulation: Automation]]
-- Framework
-    - [[Profiles|Framework: Profiles]]
-    - [[Rules|Framework: Rules]]
-    - [[Supplies|Framework: Supplies]]
-    - [[Processes|Framework: Processes]]
-    - [[Modifiers|Framework: Modifiers]]
-    - [[Features detection|Framework: Features Detection]]
-- Modules
-    - [[Antenna|Modules/Antenna]]
-    - [[Comfort|Modules/Comfort]]
-    - [[Configure|Modules/Configure]]
-    - [[Emitter|Modules/Emitter]]
-    - [[GravityRing|Modules/GravityRing]]
-    - [[Greenhouse|Modules/Greenhouse]]
-    - [[Habitat|Modules/Habitat]]
-    - [[HardDrive|Modules/HardDrive]]
-    - [[Harvester|Modules/Harvester]]
-    - [[Laboratory|Modules/Laboratory]]
-    - [[PlannerController|Modules/PlannerController]]
-    - [[ProcessController|Modules/ProcessController]]
-    - [[Reliability|Modules/Reliability]]
-    - [[Sensor|Modules/Sensor]]
-- Parts
-    - [[Active Shield|Parts/ActiveShield]]
-    - [[Chemical Plant|Parts/ChemicalPlant]]
-    - [[Geiger Counter|Parts/GeigerCounter]]
-    - [[Gravity Ring|Parts/GravityRing]]
-    - [[Greenhouse|Parts/Greenhouse]]
-    - [[Inline Containers|Parts/InlineContainers]]
-    - [[Radial Containers|Parts/RadialContainers]]
-    - [[Short Antenna|Parts/ShortAntenna]]
-- API
-    - ...
-- GUI
-    - [[Planner|GUI/Planner]]
-    - [[Monitor|GUI/Monitor]]
-    - [[Vessel info|GUI/VesselInfo]]
-    - [[Body info|GUI/BodyInfo]]
-    - [[Device manager|GUI/DevManager]]
-    - [[File manager|GUI/FileManager]]
-    - [[Notepad|GUI/Notepad]]
-- Default profile
-    - [[Introduction|Default/Introduction]]
-    - [[Climatization|Default/Climatization]]
-    - [[Eating|Default/Eating]]
-    - [[Drinking|Default/Drinking]]
-    - [[Breathing|Default/Breathing]]
-    - [[CO2 poisoning|Default/CO2Poisoning]]
-    - [[Stress|Default/Stress]]
-        - _Living space_
-        - _Comforts_
-        - _Pressurization_
-            - _Nitrogen_
-            - _Leaks_
-    - [[Radiation|Default/Radiation]]
-        - _Shielding_
-    - [[Greenhouse|Default/Greenhouse]]
-        - _Required resources_
-        - _By-product resources_
-        - _Pressure and radiation thresholds_
-    - [[ECLSS|Default/ECLSS]]
-        - _Introduction_
-        - _Scrubber_
-        - _Pressure control_
-        - _Water Recycler_
-        - _Waste Processor_
-    - [[Containers|Default/Containers]]
-        - _Supply containers_
-        - _Pressurized containers_
-    - [[ISRU|Default/ISRU]]
-        - _Crustal harvesters_
-        - _Atmospheric harvesters_
-        - _Chemical plants_
-            - _...processes..._
-        - _Fuel cells_
-
-
-- Simulation
-    - [[Temperature|Simulation/Temperature]]
-    - [[Radiation|Simulation/Radiation]]
-    - [[Space weather|Simulation/SpaceWeather]]
-    - [[Habitat|Simulation/Habitat]]
         - _Volume_
         - _Surface_
         - _Pressure_
@@ -99,15 +14,7 @@
         - _Comforts_
         - _Shielding_
         - _Enable/disable_
-    - [[Resources|Simulation/Resources]]
-        - _Background simulation_
-        - _Solar panels orientation_
-        - _Algorithm details_
-            - _Order-less chains_
-            - _Timestep independence_
-            - _Storage size independence_
-            - _Depletion estimates_
-    - [[Reliability|Simulation/Reliability]]
+    - [[Reliability|Simulation: Reliability]]
         - _MTBF_
         - _Malfunctions_
         - _Critical failures_
@@ -116,20 +23,98 @@
         - _Inspections_
         - _Repairs_
         - _Supported components_
-    - [[Signal|Simulation/Signal]]
+    - [[Signal|Simulation: Signal]]
         - _Low-Gain antennas_
         - _High-Gain antennas_
         - _Data rate attenuation_
         - _Inter-vessel communications_
         - _Transmission cost_
-    - [[Science|Simulation/Science]]
+    - [[Science|Simulation: Science]]
         - _Data storage_
         - _Data transmission_
         - _Laboratory analysis_
         - _Transfering data between parts_
         - _Stock experiment support_
         - _Tweaks_
-    - [[Automation|Simulation/Automation]]
+    - [[Resources|Simulation: Resources]]
+        - _Background simulation_
+        - _Solar panels orientation_
+        - _Algorithm details_
+    - [[Automation|Simulation: Automation]]
         - _Direct control_
         - _Scripts_
         - _Supported components_
+
+- [[Rule Framework]]
+    - _Profiles_
+    - _Rules_
+    - _Supplies_
+    - _Processes_
+    - _Modifiers_
+    - _Features Detection_
+- [[Modules]]
+    - _Antenna_
+    - _Comfort_
+    - _Configure_
+    - _Emitter_
+    - _GravityRing_
+    - _Greenhouse_
+    - _Habitat_
+    - _HardDrive_
+    - _Harvester_
+    - _Laboratory_
+    - _PlannerController_
+    - _ProcessController_
+    - _Reliability_
+    - _Sensor_
+- [[Parts]]
+    - _Active Shield_
+    - _Chemical Plant_
+    - _Geiger Counter_
+    - _Gravity Ring_
+    - _Greenhouse_
+    - _Inline Containers_
+    - _Radial Containers_
+    - _Short Antenna_
+- [[GUI]]
+    - _Planner_
+    - _Monitor_
+    - _Vessel Info_
+    - _Body Info_
+    - _Device Manager_
+    - _File Manager_
+    - _Notepad_
+- [[Default Profile]]
+    - _Introduction_
+    - _Climatization_
+    - _Eating_
+    - _Drinking_
+    - _Breathing_
+    - _CO2 Poisoning_
+    - _Stress_
+        - _Living space_
+        - _Comforts_
+        - _Pressurization_
+            - _Nitrogen_
+            - _Leaks_
+    - _Radiation_
+        - _Shielding_
+    - _Greenhouse_
+        - _Required resources_
+        - _By-product resources_
+        - _Pressure and radiation thresholds_
+    - _ECLSS_
+        - _Introduction_
+        - _Scrubber_
+        - _Pressure control_
+        - _Water Recycler_
+        - _Waste Processor_
+    - _Containers_
+        - _Supply containers_
+        - _Pressurized containers_
+    - _ISRU_
+        - _Crustal harvesters_
+        - _Atmospheric harvesters_
+        - _Chemical plants_
+            - _...processes..._
+        - _Fuel cells_
