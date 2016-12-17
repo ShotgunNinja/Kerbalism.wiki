@@ -13,7 +13,7 @@ These fields are rendered in map view or the tracking station, and you can toggl
 
 <img src='https://github.com/ShotgunNinja/Kerbalism/raw/master/misc/magnetic_fields0.png' />
 
-### Coronal Mass Ejections
+### Space Weather
 > The Sun is not stable as it seem from afar.
 
-Instabilities in the Sun corona can eject immense amount of particles in random directions, sometimes hitting planetary systems. A warning will be issued as soon as the CME is ejected toward a body of interest. When the CME hit a planetary system, all vessels outside a magnetopause will receive extra radiation, and all vessels inside a magnetopause will instead lose communications. The effects last for some time, then the situation return to normality.
+Instabilities in the Sun corona can eject immense amount of charged particles in random directions, sometimes hitting planetary systems. A warning will be issued as soon as the CME is ejected toward a body of interest. When the CME hit a planetary system, all vessels outside a magnetopause will receive extra radiation, and all vessels inside a magnetopause will instead suffer a communications blackout. The effects last for some time, then the situation return to normality.
