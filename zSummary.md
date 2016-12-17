@@ -1,22 +1,22 @@
-- [[zIntroduction]]
-- [[zEnvironment]]
-- [[zHabitat]]
-- [[zReliability]] **ok**
-- [[zSignal]]
-- [[zScience]]
-- [[zResources]]
-- [[zRule Framework]]
+- [[zIntroduction]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
+- [[zEnvironment]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
+- [[zHabitat]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
+- [[zReliability]] ![](https://img.shields.io/badge/Status-1.1.5-green.svg?style=plastic)
+- [[zSignal]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
+- [[zScience]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
+- [[zResources]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
+- [[zRule Framework]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
     - _Profiles_
     - _Rules_
     - _Supplies_
     - _Processes_
     - _Modifiers_
     - _Features Detection_
-- [[zAutomation]]
+- [[zAutomation]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
     - _Direct control_
     - _Scripts_
     - _Supported components_
-- [[zModules]]
+- [[zModules]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
     - _Antenna_
     - _Comfort_
     - _Configure_
@@ -31,7 +31,7 @@
     - _ProcessController_
     - _Reliability_
     - _Sensor_
-- [[zParts]]
+- [[zParts]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
     - _Active Shield_
     - _Chemical Plant_
     - _Geiger Counter_
@@ -40,7 +40,7 @@
     - _Inline Containers_
     - _Radial Containers_
     - _Short Antenna_
-- [[zGUI]]
+- [[zGUI]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
     - _Planner_
     - _Monitor_
     - _Vessel Info_
@@ -48,7 +48,7 @@
     - _Device Manager_
     - _File Manager_
     - _Notepad_
-- [[zDefault Profile|]]
+- [[zDefault Profile|]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
     - _Introduction_
     - _Biological Needs_
     - _Psychological Needs_
@@ -57,4 +57,4 @@
     - _Greenhouse_
     - _ECLSS_
     - _ISRU_
-- [[zSettings]]
+- [[zSettings]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
