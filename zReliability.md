@@ -1,6 +1,6 @@
-![](https://img.shields.io/badge/Kerbalism-1.1.5-green.svg)
+> Components fail and usually they do it just when you need them.
 
-> Components fail and usually they do it just when you need them. Plan for redundancy.
+***
 
 Components don't last forever in the real world. This is modelled in Kerbalism by a system that can trigger failures on arbitrary modules. 
 
