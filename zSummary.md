@@ -1,11 +1,47 @@
 - [[zIntroduction]] ![](https://img.shields.io/badge/Status-1.1.5-green.svg?style=plastic)
 - [[zEnvironment]] ![](https://img.shields.io/badge/Status-1.1.5-green.svg?style=plastic)
+    - _Temperature_
+    - _Radiation_
+    - _Space weather_
 - [[zHabitat]] ![](https://img.shields.io/badge/Status-1.1.5-green.svg?style=plastic)
+    - _Pseudo-resources_
+    - _Atmosphere control_
+    - _Radiation shielding_
+    - _Enable/disable habitats_
+    - _Equalization and venting_
+    - _Inflatable habitats_
 - [[zReliability]] ![](https://img.shields.io/badge/Status-1.1.5-green.svg?style=plastic)
+    - _MTBF_
+    - _Failures_
+    - _Quality_
+    - _Inspection and repair_
+    - _Redundancy_
+    - _Supported components_
 - [[zSignal]] ![](https://img.shields.io/badge/Status-1.1.5-green.svg?style=plastic)
+    - _Connections_
+    - _Antennas_
+    - _Inter-vessel communication_
+    - _Transmission cost_
+    - _Best path_
+    - _Extended antennas_
 - [[zScience]] ![](https://img.shields.io/badge/Status-1.1.5-green.svg?style=plastic)
+    - _Storage_
+    - _Transmission_
+    - _Analysis_
+    - _Transfering data_
+    - _Stock experiments support_
+    - _Tweaks_
 - [[zResources]] ![](https://img.shields.io/badge/Status-1.1.5-green.svg?style=plastic)
+    - _Background simulation_
+    - _Solar panels_
+    - _Algorithm details_
+    - _Supported components_
 - [[zAutomation]] ![](https://img.shields.io/badge/Status-1.1.5-green.svg?style=plastic)
+    - _Scripts_
+    - _Editor_
+    - _Direct control_
+    - _Conditions_
+    - _Supported components_
 - [[zRule Framework]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
     - _Profiles_
     - _Rules_
