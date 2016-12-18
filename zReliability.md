@@ -1,5 +1,4 @@
-### Introduction
-Components don't last forever in the real world. This is modelled by a system that can trigger failures on arbitrary components. 
+Components don't last forever in the real world. This is modelled by a 
 
 ### MTBF
 The [mean time between failures](https://en.wikipedia.org/wiki/Mean_time_between_failures) is specified per-component and indicate how often it will experience a failure on average.
@@ -11,23 +10,22 @@ Failures comes in two variants: _malfunctions_ and _critical failures_. The form
 Every time a component fail on an unmanned vessel, there is a chance that it will be fixed remotely by mission control engineers.
 
 ### Quality
-Manufacturing quality can be specified per-component, in the VAB. An high quality will increase the MTBF, but also require more money and mass. Thus there is a tradeoff between high reliability and cost/mass of components.
+Manufacturing quality can be specified per-component, in the VAB. An high quality will increase the MTBF, but also require more money and mass. Thus there is a tradeoff between high reliability and cost/mass of components. Extra cost and mass are expressed in proportion to part cost and mass.
 
-### Inspections
+### Inspections and Repairs
 All Kerbals can inspect components to reveal some vague information about the time left until the next failure.
 
-### Repairs
-EVA Kerbals can repair malfunctioned components, provided that they have the necessary specialization and experience level required.
+Kerbals can also repair malfunctioned components, provided that they have the necessary specialization and experience level required.
 
 ### Redundancy
-The only way to plan around component failures is redundancy. To incentive this behaviour, each component can be assigned to a _redundancy group_. The planner will analyze redundancies on the vessel using this information. In addition, when a component experience a failure all other components in the same redundancy group will be less likely to fail.
+The only way to plan around component failures is redundancy. To incentive this behaviour, each component can be assigned to a _redundancy group_ and the planner will analyze redundancies on the vessel using this information. Optionally, when a component fail all others in the same _redundancy group_ will be less likely to fail.
 
 ### Supported components
-The reliability of any component can be simulated by simply adding an associated _Reliability_ module. The following types of components get one automatically:
+The system can trigger failures on arbitrary modules in a part, using the Reliability module. Most of the time, this will not even be necessary as this module is added automatically for most stock components.
 
 | COMPONENT                   | MTBF (y)      | REPAIR  | REDUNDANCY GROUP | EXTRA COST | EXTRA MASS
 |-----------------------------|---------------|----------|------------------|-----------|-------------
-| SolarPanel                  | 4             | Anyone   | Power Generation | 2.5       | 1.0
+| Solar Panel                 | 4             | Anyone   | Power Generation | 2.5       | 1.0
 | Reaction Wheel (standalone) | 4             | Anyone   | Attitude Control | 2.5       | 1.0
 | Reaction Wheel (pod)        | 4             | Anyone   | Attitude Control | 0.25      | 0.15
 | RCS                         | 8             | Engineer |                  | 2.0       | 1.0
