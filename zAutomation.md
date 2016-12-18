@@ -1,4 +1,4 @@
-Components in a vessel can be turned on and off automatically by environmental conditions. When a specified change in conditions is detected, the relative script is executed on a vessel. This work transparently for loaded and unloaded vessels. The set of component changes is stored in scripts, and a simple editor UI is provided.
+Components in a vessel can be turned on and off automatically by environmental conditions. The set of component changes is stored in scripts, and a simple editor UI is provided. When a specified change in conditions is detected, the relative script is executed on a vessel. This work transparently for loaded and unloaded vessels. 
 
 ***
 ### Scripts
