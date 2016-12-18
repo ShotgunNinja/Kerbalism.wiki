@@ -1,16 +1,32 @@
-...
-
 ### Background simulation
+Resource consumers and producers are simulated for unloaded vessels. 
 
-...
-
-### Solar panels orientation
-
-...
+### Solar panels
+Solar panels output is simulated. Fixed panels orientation is taken into account, and traking panels are simulated around the pivot.
 
 ### Algorithm details
+Each simulation step is atomic. Dependency information is preserved in _recipes_, then executed using an order-less iterative algorithm. The algorithm can work at arbitrary timesteps, and is not limited by storage capacity.
 
-- Order-less chains
-- Timestep independence
-- Storage size independence
-- Depletion estimates
+### Supported components
+| MODULE  | 
+|---------|-
+| Reliability                  |
+| Greenhouse                   |
+| GravityRing                  |
+| Emitter                      |
+| Harvester                    |
+| Laboratory                   |
+| ModuleCommand                |
+| ModuleDeployableSolarPanel   |
+| ModuleGenerator              |
+| ModuleResourceConverter (and some variants)
+| ModuleResourceHarvester
+| ModuleAsteroidDrill
+| ModuleScienceConverter
+| ModuleLight (and some variants)
+| SCANsat
+| ModuleSCANresourceScanner
+| ModuleCurvedSolarPanel
+| FissionGenerator
+| ModuleRadioisotopeGenerator
+| ModuleCryoTank
