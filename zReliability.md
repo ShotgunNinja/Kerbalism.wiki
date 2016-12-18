@@ -1,6 +1,4 @@
 ### Introduction
-> Components fail and usually they do it just when you need them.
-
 Components don't last forever in the real world. This is modelled by a system that can trigger failures on arbitrary components. 
 
 ### MTBF
