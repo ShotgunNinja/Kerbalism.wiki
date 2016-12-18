@@ -8,6 +8,7 @@ Antenna modules should go to parts that transmit data.
 | rate         | transmission rate at zero distance in Mb/s | 
 | dist         | distance at which transmission rate drop to zero | 
 
+***
 ### Comfort
 Add the comform module to parts that provide comforts, in some sense.
 
@@ -34,9 +35,11 @@ Some stock parts provide a comfort bonus, if the feature is enabled.
 | Cupola      | panorama
 | Octo2 probe core | not-alone
 
+***
 ### Configure
-![](https://img.shields.io/badge/Status-TODO-red.svg?style=plastic)
+![](https://img.shields.io/badge/-TODO-red.svg?style=plastic)
 
+***
 ### Emitter
 Add the emitter module to the parts that are supposed to generate radiation, or that provide active radiation shielding.
 
@@ -47,6 +50,7 @@ Add the emitter module to the parts that are supposed to generate radiation, or 
 | toggle       | true if the effect can be toggled on/off | false
 | active       | name of animation to play when enabling/disabling | 
 
+***
 ### GravityRing
 The GravityRing module provide the `firm-ground` bonus to a vessel, irregardless of the current situation.
 
@@ -56,6 +60,7 @@ The GravityRing module provide the `firm-ground` bonus to a vessel, irregardless
 | deploy       | a deploy animation can be specified | 
 | rotate       |a rotate loop animation can be specified | 
 
+***
 ### Greenhouse
 The Greenhouse module can simulate interesting greenhouse mechanics. The crop can require specific resources, lighting, pressure and radiation levels. By-product resources are also produced.
 
@@ -72,6 +77,7 @@ The Greenhouse module can simulate interesting greenhouse mechanics. The crop ca
 | shutters             | animation to manipulate shutters | 
 | plants               | animation to represent plant growth graphically | 
 
+***
 ### Habitat
 Add the Habitat to parts that can store kerbals, or otherwise make sense as part of the internal, possibly pressurized habitat.
 
@@ -82,6 +88,7 @@ Add the Habitat to parts that can store kerbals, or otherwise make sense as part
 | inflate      | inflate animation, if any | 
 | toggle       | show the enable/disable toggle | true
 
+***
 ### HardDrive
 The HardDrive module act as a part interface to access the vessel drive, where data files are stored.
 
@@ -89,6 +96,7 @@ The HardDrive module act as a part interface to access the vessel drive, where d
 | -------------|------------------------------|----
 | _no properties_
 
+***
 ### Harvester
 The Harvester module is similar to the stock resource harvester, with the exception that the extraction rate is as specified if the resource concentration is above a threshold, and zero if below.
 
@@ -103,6 +111,7 @@ The Harvester module is similar to the stock resource harvester, with the except
 | ec_rate         | rate of ec consumption per-second, irregardless of abundance |
 | drill           | the drill transform | 
 
+***
 ### Laboratory
 The Laboratory module replace the stock laboratory module. Non-transmissible data is analyzed in a lab, and become transmissible gradually over time.
 
@@ -112,6 +121,7 @@ The Laboratory module replace the stock laboratory module. Non-transmissible dat
 | analysis_rate   | analysis speed in Mb/s       | 
 | researcher      | required crew for analysis, in the format `trait@level` | 
 
+***
 ### PlannerController
 For some of the modules supported by the simulation and planner, it may be not possible or inconvenient to enable/disable the module in the VAB. This could be useful during design of the vessel. The PlannerController module address this situation: adding it to a part will add a toggle for the part UI, visible only in the editor, to let the planner consider or ignore all the modules in that part.
 
@@ -120,6 +130,7 @@ For some of the modules supported by the simulation and planner, it may be not p
 | toggle          | true to show the toggle button in editor |  true
 | considered      | true to consider the part modules in planner by default | bool | false
 
+***
 ### ProcessController
 This module helps implementing a nice scheme to provide many converter-like modules in a vessel, while keeping the computation independent on the number of individual converters.
 
@@ -136,6 +147,7 @@ This module then add some amount of that resource to its part automatically, and
 | toggle          | show the enable/disable toggle | true
 | running         | start the process by default | false
 
+***
 ### Reliability
 This module can disable other modules when a _failure_ happen.
 
@@ -149,6 +161,7 @@ This module can disable other modules when a _failure_ happen.
 | extra_cost      | extra cost for high-quality, in proportion of part cost | 0.0
 | extra_mass      | extra mass for high-quality, in proportion of part mass | 0.0
 
+***
 ### Sensor
 Add this module to a part where you want to show some environmental readings in the part UI.
 
