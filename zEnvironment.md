@@ -1,7 +1,7 @@
 ### Temperature
 Temperatures in space range from ridiculously low to extremely high. The temperature model consider [solar radiation](https://en.wikipedia.org/wiki/Solar_irradiance) *(the energy flux coming from the sun, if not occluded)*, [albedo radiation](https://en.wikipedia.org/wiki/Albedo) *(the energy flux reflected from a celestial body toward the vessel)*, [body radiation](https://en.wikipedia.org/wiki/Radiative_cooling) *(the radiative cooling flux from a near celestial body)* and the [cosmic background radiation](https://en.wikipedia.org/wiki/Cosmic_microwave_background). The temperature is then obtained according to the [Stefan-Boltzmann law](https://en.wikipedia.org/wiki/Stefan%E2%80%93Boltzmann_law) and assuming the vessel is a perfect [black body](https://en.wikipedia.org/wiki/Black_body). Inside an atmosphere, the stock atmospheric temperature model is used instead.
 
-
+***
 ### Radiation
 Celestial bodies interact in complex ways with radiation. Some have magnetopauses that shield radiation. Others have regions populated by extremely charged particles.
 
@@ -60,5 +60,6 @@ The **RadiationBody** associate a _RadiationModel_ to a celestial body, and defi
 
 Radiation is **computed** at a point by walking the 'body chain' and summing all contributions for that point, from all the fields overlapping with the point. When the top of the chain is reached the radiation value from _Settings.ExternRadiation_ is added.
 
+***
 ### Space weather
 [Coronal Mass Ejections](https://en.wikipedia.org/wiki/Coronal_mass_ejection) events are generated in the sun corona, and move toward either a planetary system or a sun-orbiting vessel. A warning will be issued as soon as the CME is ejected toward a body of interest. When the CME hit a planetary system or a sun-orbiting vessel, all vessels outside a magnetopause and in direct line of sight with the _Sun_ will receive extra radiation. Vessels inside a magnetopause will suffer a communications *blackout* instead. The effects last for some time, then the situation return to normality.
