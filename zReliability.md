@@ -1,22 +1,27 @@
 ### MTBF
 The [mean time between failures](https://en.wikipedia.org/wiki/Mean_time_between_failures) is specified per-component and indicate how often it will experience a failure on average.
 
+***
 ### Failures
 Failures comes in two variants: _malfunctions_ and _critical failures_. The former can be repaired, the latter can't but are less frequent. Both types of failure disable the associated module: that is, the module will stop working.
 
 Every time a component fail on an unmanned vessel, there is a chance that it will be fixed remotely by mission control engineers.
 
+***
 ### Quality
 Manufacturing quality can be specified per-component, in the VAB. An high quality will increase the MTBF, but also require more money and mass. Thus there is a tradeoff between high reliability and cost/mass of components. Extra cost and mass are expressed in proportion to part cost and mass.
 
+***
 ### Inspection and Repair
 All Kerbals can inspect components to reveal some vague information about the time left until the next failure.
 
 Kerbals can also repair malfunctioned components, provided that they have the necessary specialization and experience level required.
 
+***
 ### Redundancy
 The only way to plan around component failures is redundancy. To incentive this behaviour, each component can be assigned to a _redundancy group_ and the planner will analyze redundancies on the vessel using this information. Optionally, when a component fail all others in the same _redundancy group_ will be less likely to fail.
 
+***
 ### Supported components
 The system can trigger failures on arbitrary modules in a part, using the Reliability module. Most of the time, this will not even be necessary as this module is added automatically for most stock components.
 
