@@ -1,5 +1,3 @@
-> Everything in the world is about data.
-
 ### Storage
 The stock science data container is replaced by a solid state drive. The data stored is organized in files, and can be managed using a dedicated UI.
 
