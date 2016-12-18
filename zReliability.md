@@ -4,7 +4,6 @@ The [mean time between failures](https://en.wikipedia.org/wiki/Mean_time_between
 ### Failures
 Failures comes in two variants: _malfunctions_ and _critical failures_. The former can be repaired, the latter can't but are less frequent. Both types of failure disable the associated module: that is, the module will stop working.
 
-### Safemode
 Every time a component fail on an unmanned vessel, there is a chance that it will be fixed remotely by mission control engineers.
 
 ### Quality
