@@ -9,7 +9,7 @@ Every time a component fail on an unmanned vessel, there is a chance that it wil
 ### Quality
 Manufacturing quality can be specified per-component, in the VAB. An high quality will increase the MTBF, but also require more money and mass. Thus there is a tradeoff between high reliability and cost/mass of components. Extra cost and mass are expressed in proportion to part cost and mass.
 
-### Inspections and Repairs
+### Inspection and Repair
 All Kerbals can inspect components to reveal some vague information about the time left until the next failure.
 
 Kerbals can also repair malfunctioned components, provided that they have the necessary specialization and experience level required.
