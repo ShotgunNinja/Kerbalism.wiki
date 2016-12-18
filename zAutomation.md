@@ -13,15 +13,15 @@ Scripts are triggered by the following conditions
 | space      | reaching space
 | sunlight   | sun return visible
 | shadow     | sun get occluded
-| power_high | called when ec level goes above 15%
-| power_low  | called when ec level goes below 15%
-| rad_low    | called when radiation goes below 0.05 rad/h
-| rad_high   | called when radiation goes above 0.05 rad/h
-| linked     | called when signal is regained
-| unlinked   | called when signal is lost
-| eva_out    | called when going out on eva
-| eva_in     | called when coming back from eva
-| action[0-5]| called when pressing [0-5], on the active vessel
+| power_high | EC level goes above 15%
+| power_low  | EC level goes below 15%
+| rad_low    | radiation goes below 0.05 rad/h
+| rad_high   | radiation goes above 0.05 rad/h
+| linked     | signal is regained
+| unlinked   | signal is lost
+| eva_out    | going out on eva
+| eva_in     | coming back from eva
+| action[0-5]| press [0-5], on the active vessel
 
 ### Script editor
 There is a simple graphical editor for the Scripts conditions. It can be opened by clicking on the 'Scripts' icon in the Monitor UI. Click on the arrows in the window title to select one of the scripts, or the special _direct control_ mode. Then click on the components to change their state.
