@@ -73,7 +73,7 @@ From left to right:
 | ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/signal-yellow.png) | Signal relayed by another vessel
 | ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/signal-red.png) | No signal / Blackout
 
-***Vessel Configs***
+**Vessel Configs**
 
 Clicking on a vessel in the monitor will show the *vessel config* panel. Here is possible to control what kind of warnings are notified about that vessel, to assign it to a group for filtering, and to open secondary UI windows.
 
