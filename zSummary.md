@@ -90,4 +90,4 @@
     - _Greenhouse_
     - _ECLSS_
     - _ISRU_
-- [[zSettings]] ![](https://img.shields.io/badge/Status-TODO-red.svg?style=plastic)
+- [[zSettings]] ![](https://img.shields.io/badge/Status-1.1.5-green.svg?style=plastic)
