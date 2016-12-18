@@ -42,7 +42,7 @@
     - _Direct control_
     - _Conditions_
     - _Supported components_
-- [[zRule Framework]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
+- [[zRule Framework]] ![](https://img.shields.io/badge/Status-1.1.5-green.svg?style=plastic)
     - _Profiles_
     - _Rule_
     - _Supply_
