@@ -2,7 +2,7 @@ Components in a vessel can be turned on and off automatically by environmental c
 
 ***
 ### Scripts
-A script represent a list of changes for all vessel components. Each one can be one of the states _don't care_, _on_ and _off_. 
+A script represent a list of state changes for all vessel components. Each component can be set in one of three states: _don't care_, _on_ or _off_. 
 
 ***
 ### Editor
