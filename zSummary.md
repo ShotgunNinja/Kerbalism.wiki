@@ -5,6 +5,7 @@
 - [[zSignal]] ![](https://img.shields.io/badge/Status-1.1.5-green.svg?style=plastic)
 - [[zScience]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
 - [[zResources]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
+- [[zAutomation]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
 - [[zRule Framework]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
     - _Profiles_
     - _Rules_
@@ -12,10 +13,6 @@
     - _Processes_
     - _Modifiers_
     - _Features Detection_
-- [[zAutomation]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
-    - _Direct control_
-    - _Scripts_
-    - _Supported components_
 - [[zModules]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
     - _Antenna_
     - _Comfort_
