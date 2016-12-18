@@ -4,7 +4,7 @@ The stock science data container is replaced by a solid state drive. The data st
 ### Transmission
 Files can be flagged for transmission home, and they will be sent to DSN at the first opportunity. The transmission happen over time, even when the vessels are unloaded. Transmission times could range from mere seconds to months, depending on the size of the file transmitted and the transmission rate of your connection.
 
-### Laboratory analysis
+### Analysis
 Some data is not transmissible: these are considered samples, and need to be recovered or analyzed in a lab. Samples are flagged for analysis, and then analyzed over time in a laboratory. As the analysis proceed, the sample will be slowly converted into transmissible data.
 
 ### Transfering data between parts
