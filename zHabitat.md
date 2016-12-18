@@ -25,5 +25,5 @@ The user can enable and disable habitat parts individually, both in flight and i
 ### Equalization and venting
 When an habitat transition from the enabled to disabled state or viceversa, special care is used to avoid abrupt changes to the overall pressure of the whole vessel internal habitat. This is accomplished by two temporary states, in addition to the `enabled` and `disabled` ones: `equalizing`, that first match the part pressure with the rest of the vessel and then enable it, and `venting`, that instead depressurize the part completely by dumping the removed Atmosphere either in the rest of the vessel or outside.
 
-### Inflatable Habitats
+### Inflatable habitats
 If an habitat is inflatable, its inflate/deflate animation will be driven by the actual pressure of the part.
