@@ -14,7 +14,7 @@ When two vessels dock, their Hard Drives are merged. When they undock instead, o
 
 EVA Kerbals can interact with Hard Drives by taking or storing data.
 
-### Stock experiment support
+### Stock experiments support
 The Science system support arbitrary experiments, both stock and third-party ones. It does so by hijacking the data when the stock science dialog is created.
 
 ### Tweaks
