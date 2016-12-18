@@ -4,25 +4,25 @@ Profiles are just glorified .cfg files that contain a set of rules. These files 
 ### Rule
 A rule describe a mechanic that increment an accumulator per-kerbal based on the environment and the availability of resources. When the accumulator reach fatal threshold, the kerbal is killed. In alternative is possible to trigger a random unplanned event in the vessel.
 
-| PROPERTY     | DESCRIPTION                  | TYPE     | DEFAULT 
-| -------------|------------------------------|----------|---------
-| name         | unique name for the rule     | string   |         
-| input        | resource consumed, if any    | string   |
-| output       | resource produced, if any    | string   |
-| interval     | if 0 the rule is executed per-second, else it is executed every 'interval' seconds | double | 0.0
-| rate         | amount of input resource to consume at each execution | double | 0.0
-| ratio        | ratio of output resource in relation to input consumed, deduced automatically from input and output density ratio if not specified | double | 0.0
-| degeneration | amount to add to the property at each execution, when we must degenerate | double | 0.0
-| variance     | variance for property rate, unique per-kerbal and in range `[1.0-variance, 1.0+variance]` | double | 0.0
-| modifiers    | comma-separed list of modifiers influencing the rule | string | 
-| breakdown         | trigger a unplanned random event in the vessel, instead of killing the kerbal | bool | false
-| warning_threshold | threshold of degeneration used to show warning messages and yellow status color | double | 0.33
-| danger_threshold  | threshold of degeneration used to show danger messages and red status color | double | 0.66
-| fatal_threshold   | threshold of degeneration used to show fatal messages and kill/breakdown the kerbal double | 1.0
-| warning_message   | messages shown when degeneration goes above warning threshold, you can use _message macros_ here. | string | 
-| danger_message    | messages shown when degeneration goes above danger threshold, you can use _message macros_ here. | string | 
-| fatal_message     | messages shown when degeneration goes above fatal threshold, you can use _message macros_ here. | string | 
-| relax_message     | messages shown when degeneration goes back below warning threshold, you can use _message macros_ here. | string | 
+| PROPERTY     | DESCRIPTION                  | DEFAULT 
+| -------------|------------------------------|---------
+| name         | unique name for the rule     | 
+| input        | resource consumed, if any    | 
+| output       | resource produced, if any    | 
+| interval     | if 0 the rule is executed per-second, else it is executed every 'interval' seconds | 0.0
+| rate         | amount of input resource to consume at each execution | 0.0
+| ratio        | ratio of output resource in relation to input consumed, deduced automatically from input and output density ratio if not specified | 0.0
+| degeneration | amount to add to the property at each execution, when we must degenerate | 0.0
+| variance     | variance for property rate, unique per-kerbal and in range `[1.0-variance, 1.0+variance]` | 0.0
+| modifiers    | comma-separed list of modifiers influencing the rule | 
+| breakdown         | trigger a unplanned random event in the vessel, instead of killing the kerbal |  false
+| warning_threshold | threshold of degeneration used to show warning messages and yellow status color |  0.33
+| danger_threshold  | threshold of degeneration used to show danger messages and red status color |  0.66
+| fatal_threshold   | threshold of degeneration used to show fatal messages and kill/breakdown the kerbal | 1.0
+| warning_message   | messages shown when degeneration goes above warning threshold, you can use _message macros_ here. | 
+| danger_message    | messages shown when degeneration goes above danger threshold, you can use _message macros_ here. | 
+| fatal_message     | messages shown when degeneration goes above fatal threshold, you can use _message macros_ here. | 
+| relax_message     | messages shown when degeneration goes back below warning threshold, you can use _message macros_ here. | 
 
 ### Supply
 A supply definition describe how a specific Resource is:
@@ -31,28 +31,28 @@ A supply definition describe how a specific Resource is:
 . amount gifted to resque contracts victims
 . warning and danger levels for the resource, and messages to show
 
-| PROPERTY       | DESCRIPTION                  | TYPE     | DEFAULT 
-| ---------------|------------------------------|----------|---------
-| resource       | name of resource             | string   | 
-| on_pod         | how much resource to add to manned parts, per-kerbal | double | 0.0
-| on_eva         | how much resource to take on eva, if any | double | 0.0
-| on_resque      | how much resource to gift to resque missions | double | 0.0 
-| empty          | set initial amount to zero | bool | false
-| low_threshold  | at what level the resource is considered low | double | 0.15
-| low_message    | messages shown when level goes below low threshold, you can use _message macros_ here. | string | 
-| empty_message  | messages shown when level goes below low threshold, you can use _message macros_ here. | string | 
-| refill_message | messages shown when level goes below low threshold, you can use _message macros_ here. | string | 
+| PROPERTY       | DESCRIPTION                  | DEFAULT 
+| ---------------|------------------------------|------
+| resource       | name of resource             | 
+| on_pod         | how much resource to add to manned parts, per-kerbal | 0.0
+| on_eva         | how much resource to take on eva, if any | 0.0
+| on_resque      | how much resource to gift to resque missions | 0.0 
+| empty          | set initial amount to zero | false
+| low_threshold  | at what level the resource is considered low | 0.15
+| low_message    | messages shown when level goes below low threshold, you can use _message macros_ here. | 
+| empty_message  | messages shown when level goes below low threshold, you can use _message macros_ here. | 
+| refill_message | messages shown when level goes below low threshold, you can use _message macros_ here. | 
 
 ### Process
 Processes are 'vessel-wide' resource conversions, with rates that can be influenced by the environment, habitat conditions, and level of resources.
 
-| PROPERTY       | DESCRIPTION                     | TYPE     | DEFAULT 
-| ---------------| ---------------------------------|----------|---------
-| name           | unique name for the process     | string   | 
-| modifiers      | comma-separed list of modifiers | string   |
-| input          | one or more input resource names and rates, in the format `input = resource@rate' | string |
-| output         | one or more output resource names and rates, in the format `output = resource@rate' | string |
-| dump           | dump excess output overboard | bool | true
+| PROPERTY       | DESCRIPTION                     | DEFAULT 
+| ---------------| --------------------------------|---
+| name           | unique name for the process     | 
+| modifiers      | comma-separed list of modifiers | 
+| input          | one or more input resource names and rates, in the format `input = resource@rate' | 
+| output         | one or more output resource names and rates, in the format `output = resource@rate' | 
+| dump           | dump excess output overboard | true
 
 ### Modifiers
 The resource consumption and property degeneration rate of a *rule* can be multiplied by values determined from environment, habitat conditions, and resource levels. Multiple modifiers can be combined together.
