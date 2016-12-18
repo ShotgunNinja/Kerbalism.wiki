@@ -3,7 +3,7 @@ Components in a vessel can be turned on and off automatically by environmental c
 ### Scripts
 A script represent a list of changes for all vessel components. Each one can be one of the states _don't care_, _on_ and _off_. 
 
-### Script editor
+### Editor
 There is a simple graphical editor for the Scripts conditions. It can be opened by clicking on the 'Scripts' icon in the Monitor UI. Click on the arrows in the window title to select one of the scripts, or the special _direct control_ mode. Then click on the components to change their state.
 
 ### Direct control
@@ -30,19 +30,19 @@ Scripts are triggered by the following conditions
 | action[0-5]| press [0-5], on the active vessel
 
 ### Supported components
-Only some components are supported, as that require special handling. This is a list of what's available for now, and how the _on_ and off_ states are used:
 
-| COMPONENT          | MODULE  | ACTION
+| MODULE  | ACTION
 |--------------------|---------|----------------------------------
-| Antenna            | Antenna | Extend/Retract
-| Stock Converter    | ModuleResourceConverter, ModuleKPBSConverter, FissionReactor | Start/Stop
-| Stock Harvester    | ModuleResourceHarvester | Start/Stop
-| Emitter            | Emitter | Enable/Disable
-| Stock Generator    | ModuleGenerator | Start/Stop
-| Greenhouse         | Greenhouse | Enable/Disable
-| Harvester          | Harvester | Start/Stop
-| Laboratory         | Laboratory | Start/Stop
-| Light              | ModuleLight, ModuleColoredLensLight, ModuleMultiPointSurfaceLight | Turn on/off
-| Panel              | ModuleDeployableSolarPanel | Extend/Retract
+| Antenna | Extend/Retract
+| Emitter | Enable/Disable
+| Greenhouse | Enable/Disable
+| Harvester | Start/Stop
+| Laboratory | Start/Stop
 | Process Controller | ProcessController | Start/Stop
 | Gravity Ring       | GravityRing | Enable/Disable
+| ModuleDeployableSolarPanel | Extend/Retract
+| ModuleGenerator | Start/Stop
+| ModuleLight (and some derivates) | Turn on/off
+| ModuleResourceConverter (and some derivates) | Start/Stop
+| ModuleResourceHarvester | Start/Stop
+
