@@ -2,7 +2,7 @@
 - [[zEnvironment]] ![](https://img.shields.io/badge/Status-1.1.5-green.svg?style=plastic)
 - [[zHabitat]] ![](https://img.shields.io/badge/Status-1.1.5-green.svg?style=plastic)
 - [[zReliability]] ![](https://img.shields.io/badge/Status-1.1.5-green.svg?style=plastic)
-- [[zSignal]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
+- [[zSignal]] ![](https://img.shields.io/badge/Status-1.1.5-green.svg?style=plastic)
 - [[zScience]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
 - [[zResources]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
 - [[zRule Framework]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
