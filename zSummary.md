@@ -5,7 +5,7 @@
 - [[zSignal]] ![](https://img.shields.io/badge/Status-1.1.5-green.svg?style=plastic)
 - [[zScience]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
 - [[zResources]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
-- [[zAutomation]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
+- [[zAutomation]] ![](https://img.shields.io/badge/Status-1.1.5-green.svg?style=plastic)
 - [[zRule Framework]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
     - _Profiles_
     - _Rules_
