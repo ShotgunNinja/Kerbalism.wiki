@@ -13,9 +13,9 @@ Some data is not transmissible: these are considered samples, and need to be rec
 ### Transfering data
 It is possible to transfer files from a drive to another in the same vessel, even without a crew: it is sufficient to click on 'transfer data here' in the UI of the part desired.
 
-When two vessels dock, their Hard Drives are merged. When they undock instead, one of the vessels get all the data: the one containing the active Hard Drive part.
+When two vessels dock, their Hard Drives are merged. When they undock instead, the one containing the active Hard Drive get all the data.
 
-EVA Kerbals can interact with Hard Drives by taking or storing data.
+Kerbals can interact with Hard Drives by taking or storing data during EVAs.
 
 ***
 ### Stock experiments support
