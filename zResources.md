@@ -5,7 +5,7 @@ Resource consumers and producers are simulated for unloaded vessels.
 Solar panels output is simulated. Fixed panels orientation is taken into account, and traking panels are simulated around the pivot.
 
 ### Algorithm details
-Each simulation step is atomic. Dependency information is preserved in _recipes_, then executed using an order-less iterative algorithm. The algorithm can work at arbitrary timesteps, and is not limited by storage capacity.
+Each simulation step is atomic. Dependency information is preserved in _recipes_, and all the recipes are then executed using an order-less iterative algorithm. The algorithm work at arbitrary timesteps, and is not limited by storage capacity.
 
 ### Supported components
 | MODULE  | 
