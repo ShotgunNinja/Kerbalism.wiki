@@ -33,7 +33,7 @@ The Script editor UI can also serve as a simple way to change the state of singl
 Only some components are supported, as that require special handling. This is a list of what's available for now, and how the _on_ and off_ states are used:
 
 | COMPONENT          | MODULE  | ACTION
-|--------------------|-------------------------------------------
+|--------------------|---------|----------------------------------
 | Antenna            | Antenna | Extend/Retract
 | Stock Converter    | ModuleResourceConverter, ModuleKPBSConverter, FissionReactor | Start/Stop
 | Stock Harvester    | ModuleResourceHarvester | Start/Stop
