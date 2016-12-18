@@ -43,7 +43,7 @@ Scripts are triggered by the following conditions
 | Greenhouse | Enable/Disable
 | Harvester | Start/Stop
 | Laboratory | Start/Stop
-| Process Controller | ProcessController | Start/Stop
+| Process Controller | Start/Stop
 | Gravity Ring       | GravityRing | Enable/Disable
 | ModuleDeployableSolarPanel | Extend/Retract
 | ModuleGenerator | Start/Stop
