@@ -1,4 +1,3 @@
-### Introduction
 > Living in a tin can is vastly superior to living in a suit.
 
 The internal habitat of a vessel is modelled as a set of individual parts flagged as habitats using the relative module. Each part has an internal volume and an external surface, deduced automatically from their bounding box or specified by the part author.
