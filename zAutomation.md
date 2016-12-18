@@ -24,12 +24,25 @@ Scripts are triggered by the following conditions
 | action[0-5]| called when pressing [0-5], on the active vessel
 
 ### Script editor
-There is a simple graphical editor for the Scripts conditions. It can be opened by clicking on the 'Scripts' icon in the Monitor UI. Click on the arrows in the window title to select one of the scripts, or the special _direct control_ mode. Click on ...todo..
+There is a simple graphical editor for the Scripts conditions. It can be opened by clicking on the 'Scripts' icon in the Monitor UI. Click on the arrows in the window title to select one of the scripts, or the special _direct control_ mode. Then click on the components to change their state.
 
 ### Direct control
 The Script editor UI can also serve as a simple way to change the state of single components without clicking on the part first. This work even for unloaded vessels. When the UI is in direct control mode, it show the component status. This is not much informative usually, but can act as a sort of summary of the vessel status.
 
-
-
 ### Supported components
-...
+Only some components are supported, as that require special handling. This is a list of what's available for now, and how the _on_ and off_ states are used:
+
+| COMPONENT          | MODULE  | ACTION
+|--------------------|-------------------------------------------
+| Antenna            | Antenna | Extend/Retract
+| Stock Converter    | ModuleResourceConverter, ModuleKPBSConverter, FissionReactor | Start/Stop
+| Stock Harvester    | ModuleResourceHarvester | Start/Stop
+| Emitter            | Emitter | Enable/Disable
+| Stock Generator    | ModuleGenerator | Start/Stop
+| Greenhouse         | Greenhouse | Enable/Disable
+| Harvester          | Harvester | Start/Stop
+| Laboratory         | Laboratory | Start/Stop
+| Light              | ModuleLight, ModuleColoredLensLight, ModuleMultiPointSurfaceLight | Turn on/off
+| Panel              | ModuleDeployableSolarPanel | Extend/Retract
+| Process Controller | ProcessController | Start/Stop
+| Gravity Ring       | GravityRing | Enable/Disable
