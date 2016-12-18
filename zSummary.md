@@ -64,7 +64,7 @@
     - _ProcessController_
     - _Reliability_
     - _Sensor_
-- [[zParts]] ![](https://img.shields.io/badge/Status-TODO-red.svg?style=plastic)
+- [[zParts]] ![](https://img.shields.io/badge/Status-very WIP-yellow.svg?style=plastic)
     - _Active Shield_
     - _Chemical Plant_
     - _Geiger Counter_
