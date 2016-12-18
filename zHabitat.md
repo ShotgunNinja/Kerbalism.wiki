@@ -13,6 +13,14 @@ Some pseudo-resources are added to each habitat. Each one is used to simulate ad
 | WasteAtmosphere | Set from habitat volume  | Simulate co2 level           | 1 m^3 of CarbonDioxide at STP
 | Shielding       | Set from habitat surface | Simulate radiation shielding | 1 m^2 of 20mm Pb layer
 
+### Atmosphere control
+The internal atmosphere pressure can be regulated by consuming or producing the Atmosphere resource. This is used, for example, in the Pressure Control process defined in Default Profile.
+
+Likewise, the CO2 level can be regulated by consuming or producing the WasteAtmosphere resource. Used by the Scrubber process in Default Profile.
+
+### Radiation shielding
+The environment radiation is shielded by the _shielding factor_, determined as the level of Shielding resource so that `factor = env_radiation * shielding_amount / shielding_capacity`. The user can choose the level of Shielding in the editor. It is possible to influence the level by producing or consuming the Shielding resource.
+
 ### Enabling/disabling habitats
 The user can enable and disable habitat parts individually, both in flight and in the editor. This is used to configure and reconfigure the vessel internal space, to influence its properties as the need arise.
 
