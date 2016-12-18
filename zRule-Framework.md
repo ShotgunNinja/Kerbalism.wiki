@@ -1,6 +1,7 @@
 ### Profiles
 Profiles are just glorified .cfg files that contain a set of rules. These files can contain ConfigNode definitions and MM patches as well, of course. A few profiles are included in the profiles/ directory, including the default one that implement all the mechanics as this wiki describes. Profiles are just a convention used by Kerbalism. Feel free to define the rules and features anywhere, as long as it is inside a .cfg file in the GameData folder.
 
+***
 ### Rule
 A rule describe a mechanic that increment an accumulator per-kerbal based on the environment and the availability of resources. When the accumulator reach fatal threshold, the kerbal is killed. In alternative is possible to trigger a random unplanned event in the vessel.
 
@@ -24,6 +25,7 @@ A rule describe a mechanic that increment an accumulator per-kerbal based on the
 | fatal_message     | messages shown when degeneration goes above fatal threshold, you can use _message macros_ here. | 
 | relax_message     | messages shown when degeneration goes back below warning threshold, you can use _message macros_ here. | 
 
+***
 ### Supply
 A supply definition describe how a specific Resource is:
 . amount added to all manned pods, in proportion of crew capacity
@@ -43,6 +45,7 @@ A supply definition describe how a specific Resource is:
 | empty_message  | messages shown when level goes below low threshold, you can use _message macros_ here. | 
 | refill_message | messages shown when level goes below low threshold, you can use _message macros_ here. | 
 
+***
 ### Process
 Processes are 'vessel-wide' resource conversions, with rates that can be influenced by the environment, habitat conditions, and level of resources.
 
@@ -54,6 +57,7 @@ Processes are 'vessel-wide' resource conversions, with rates that can be influen
 | output         | one or more output resource names and rates, in the format `output = resource@rate' | 
 | dump           | dump excess output overboard | true
 
+***
 ### Modifiers
 The resource consumption and property degeneration rate of a *rule* can be multiplied by values determined from environment, habitat conditions, and resource levels. Multiple modifiers can be combined together.
 
@@ -72,6 +76,7 @@ The resource consumption and property degeneration rate of a *rule* can be multi
 | per_capita        | the inverse of number of crew members, the effect on rates is a division by number of crew members
 | _{resource name}_ | the level of resource specified
 
+***
 ### Message macros
 The messages specified in a *Rule* or a *Supply* can contain macros.
 
@@ -83,7 +88,8 @@ The messages specified in a *Rule* or a *Supply* can contain macros.
 | $ON_VESSEL     | Replaced by 'On $VESSEL, ' if the vessel is not the active one, or an empty string otherwise
 | $HIS_HER       | Replaced by 'his' or 'her' based on Kerbal gender
 
-###Features
+***
+### Features
 The features enabled are specified by the user in Settings, and detected automatically from the modifiers used in the current profile. It is possible to do conditional MM patching depending on the features enabled by using `:NEEDS[FeatureXXX]`. Likewise it is possible to use `:NEEDS[ProfileYYY]` to do conditional MM patching depending on the current profile.
 
 | FEATURE      | HOW IS DEFINED | WHAT DOES ENABLE
