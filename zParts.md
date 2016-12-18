@@ -1,4 +1,4 @@
-Some parts are provided, to showcase the mechanics. These parts will only be enabled if the respective feature is enabled, or if otherwise utilized by the selected profile.
+Some parts are provided, to showcase the mechanics. These parts will only be available if the respective feature is enabled, or if otherwise utilized by the selected profile.
 
 ***
 <img align=right height=140 src='https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/containers.png' />
