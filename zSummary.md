@@ -44,11 +44,11 @@
     - _Supported components_
 - [[zRule Framework]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
     - _Profiles_
-    - _Rules_
-    - _Supplies_
-    - _Processes_
+    - _Rule_
+    - _Supply_
+    - _Process_
     - _Modifiers_
-    - _Features Detection_
+    - _Features_
 - [[zModules]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
     - _Antenna_
     - _Comfort_
