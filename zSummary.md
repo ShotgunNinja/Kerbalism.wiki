@@ -73,7 +73,7 @@
     - _Inline Containers_
     - _Radial Containers_
     - _Short Antenna_
-- [[zGUI]] ![](https://img.shields.io/badge/Status-TODO-red.svg?style=plastic)
+- [[zGUI]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
     - _Planner_
     - _Monitor_
     - _Vessel Info_
