@@ -1,55 +1,55 @@
-- [[zIntroduction]] ![](https://img.shields.io/badge/Status-1.1.5-green.svg?style=plastic)
-- [[zEnvironment]] ![](https://img.shields.io/badge/Status-1.1.5-green.svg?style=plastic)
+- [[zIntroduction]]
+- [[zEnvironment]]
     - _Temperature_
     - _Radiation_
     - _Space weather_
-- [[zHabitat]] ![](https://img.shields.io/badge/Status-1.1.5-green.svg?style=plastic)
+- [[zHabitat]]
     - _Pseudo-resources_
     - _Atmosphere control_
     - _Radiation shielding_
     - _Enable/disable habitats_
     - _Equalization and venting_
     - _Inflatable habitats_
-- [[zReliability]] ![](https://img.shields.io/badge/Status-1.1.5-green.svg?style=plastic)
+- [[zReliability]]
     - _MTBF_
     - _Failures_
     - _Quality_
     - _Inspection and repair_
     - _Redundancy_
     - _Supported components_
-- [[zSignal]] ![](https://img.shields.io/badge/Status-1.1.5-green.svg?style=plastic)
+- [[zSignal]]
     - _Connections_
     - _Antennas_
     - _Inter-vessel communication_
     - _Transmission cost_
     - _Best path_
     - _Extended antennas_
-- [[zScience]] ![](https://img.shields.io/badge/Status-1.1.5-green.svg?style=plastic)
+- [[zScience]]
     - _Storage_
     - _Transmission_
     - _Analysis_
     - _Transfering data_
     - _Stock experiments support_
     - _Tweaks_
-- [[zResources]] ![](https://img.shields.io/badge/Status-1.1.5-green.svg?style=plastic)
+- [[zResources]]
     - _Background simulation_
     - _Solar panels_
     - _Algorithm details_
     - _Supported components_
-- [[zAutomation]] ![](https://img.shields.io/badge/Status-1.1.5-green.svg?style=plastic)
+- [[zAutomation]]
     - _Scripts_
     - _Editor_
     - _Direct control_
     - _Conditions_
     - _Supported components_
-- [[zRule Framework]] ![](https://img.shields.io/badge/Status-1.1.5-green.svg?style=plastic)
+- [[zRule Framework]]
     - _Profiles_
     - _Rule_
     - _Supply_
     - _Process_
     - _Modifiers_
     - _Features_
-- [[zModules]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
+- [[zModules]] ![](https://img.shields.io/badge/-WIP-yellow.svg?style=plastic)
     - _Antenna_
     - _Comfort_
     - _Configure_
@@ -64,7 +64,7 @@
     - _ProcessController_
     - _Reliability_
     - _Sensor_
-- [[zParts]] ![](https://img.shields.io/badge/Status-very WIP-yellow.svg?style=plastic)
+- [[zParts]] ![](https://img.shields.io/badge/-WIP-yellow.svg?style=plastic)
     - _Active Shield_
     - _Chemical Plant_
     - _Geiger Counter_
@@ -72,7 +72,7 @@
     - _Greenhouse_
     - _Containers_
     - _Short Antenna_
-- [[zGUI]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
+- [[zGUI]] ![](https://img.shields.io/badge/-WIP-yellow.svg?style=plastic)
     - _Planner_
     - _Monitor_
     - _Vessel Info_
@@ -80,7 +80,7 @@
     - _Device Manager_
     - _File Manager_
     - _Notepad_
-- [[zDefault Profile|]] ![](https://img.shields.io/badge/Status-TODO-red.svg?style=plastic)
+- [[zDefault Profile|]] ![](https://img.shields.io/badge/-TODO-red.svg?style=plastic)
     - _Introduction_
     - _Biological Needs_
     - _Psychological Needs_
@@ -89,4 +89,4 @@
     - _Greenhouse_
     - _ECLSS_
     - _ISRU_
-- [[zSettings]] ![](https://img.shields.io/badge/Status-1.1.5-green.svg?style=plastic)
+- [[zSettings]] ![](https://img.shields.io/badge/-WIP-yellow.svg?style=plastic)
