@@ -16,8 +16,5 @@ When two vessels dock, their Hard Drives are merged. When they undock instead, o
 ### Stock experiment support
 The Science system support arbitrary experiments, both stock and third-party ones. It does so by hijacking the data when the stock science dialog is created.
 
-### Triggered data support
-Some experiments however use what is called 'triggered' data: that is, they send the data and register a callback function to be called once the data is received. It is not possible to transmit this kind of data in background. The Science system instead simply send it only for the loaded vessel, without going through the Hard Drive at all.
-
 ### Tweaks
 Stock experiments get some tweaks: the data is transmissible completely or not at all, situations and biomes combinations have been altered, the need to repeat the same experiment in a situation multiple times has been removed, and the science credits returned have been rebalanced.
