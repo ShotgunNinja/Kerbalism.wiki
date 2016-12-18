@@ -64,7 +64,7 @@
     - _ProcessController_
     - _Reliability_
     - _Sensor_
-- [[zParts]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
+- [[zParts]] ![](https://img.shields.io/badge/Status-TODO-red.svg?style=plastic)
     - _Active Shield_
     - _Chemical Plant_
     - _Geiger Counter_
@@ -73,7 +73,7 @@
     - _Inline Containers_
     - _Radial Containers_
     - _Short Antenna_
-- [[zGUI]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
+- [[zGUI]] ![](https://img.shields.io/badge/Status-TODO-red.svg?style=plastic)
     - _Planner_
     - _Monitor_
     - _Vessel Info_
@@ -81,7 +81,7 @@
     - _Device Manager_
     - _File Manager_
     - _Notepad_
-- [[zDefault Profile|]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
+- [[zDefault Profile|]] ![](https://img.shields.io/badge/Status-TODO-red.svg?style=plastic)
     - _Introduction_
     - _Biological Needs_
     - _Psychological Needs_
@@ -90,4 +90,4 @@
     - _Greenhouse_
     - _ECLSS_
     - _ISRU_
-- [[zSettings]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
+- [[zSettings]] ![](https://img.shields.io/badge/Status-TODO-red.svg?style=plastic)
