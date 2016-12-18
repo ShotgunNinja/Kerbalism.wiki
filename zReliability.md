@@ -1,5 +1,3 @@
-Components don't last forever in the real world. This is modelled by a 
-
 ### MTBF
 The [mean time between failures](https://en.wikipedia.org/wiki/Mean_time_between_failures) is specified per-component and indicate how often it will experience a failure on average.
 
