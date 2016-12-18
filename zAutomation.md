@@ -10,7 +10,7 @@ There is a simple graphical editor for the Scripts conditions. It can be opened 
 
 ***
 ### Direct control
-The Script editor UI can also serve as a simple way to change the state of single components without clicking on the part first. This work even for unloaded vessels. When the UI is in direct control mode, it show the component status. This is not much informative usually, but can act as a sort of summary of the vessel status.
+The Script editor UI can also serve as a simple way to change the state of single components without clicking on the part first. This work even for unloaded vessels. The state of each component is also reported: this is not much informative usually, but can act as a sort of summary of the overall vessel status.
 
 ***
 ### Conditions
