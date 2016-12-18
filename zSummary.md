@@ -70,8 +70,7 @@
     - _Geiger Counter_
     - _Gravity Ring_
     - _Greenhouse_
-    - _Inline Containers_
-    - _Radial Containers_
+    - _Containers_
     - _Short Antenna_
 - [[zGUI]] ![](https://img.shields.io/badge/Status-WIP-yellow.svg?style=plastic)
     - _Planner_
