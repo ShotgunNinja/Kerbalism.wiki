@@ -1,6 +1,4 @@
 ### Introduction
-> At some point the signal to noise ratio drop to zero.
-
 To transmit data, vessels need a valid communication link with the [Deep Space Network](https://en.wikipedia.org/wiki/NASA_Deep_Space_Network) on the surface of your home planet. For unmanned vessels, this communication link is also required for remote control. Celestial bodies occlude the signal, and other vessels can act as relays. Data transmission speed is attenuated by distance.
 
 ### Antennas
