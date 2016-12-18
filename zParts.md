@@ -5,7 +5,7 @@ Some parts are provided, to showcase the mechanics. These parts will only be ava
 ### Containers
 - _name_: kerbalism-container-*
 - _enabled_by_: Part contain a module or resource
-- _description_: A set of inline and radial supply resource containers
+- _description_: A set of supply resource containers
 
 ***
 <img align=right height=140 src='https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/greenhouse.png' />
