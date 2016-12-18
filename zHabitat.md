@@ -22,7 +22,7 @@ The environment radiation is shielded by the _shielding factor_, determined as t
 ### Enabling/disabling habitats
 The user can enable and disable habitat parts individually, both in flight and in the editor. This is used to configure and reconfigure the vessel internal space, to influence its properties as the need arise.
 
-### Equalization and Venting
+### Equalization and venting
 When an habitat transition from the enabled to disabled state or viceversa, special care is used to avoid abrupt changes to the overall pressure of the whole vessel internal habitat. This is accomplished by two temporary states, in addition to the `enabled` and `disabled` ones: `equalizing`, that first match the part pressure with the rest of the vessel and then enable it, and `venting`, that instead depressurize the part completely by dumping the removed Atmosphere either in the rest of the vessel or outside.
 
 ### Inflatable Habitats
