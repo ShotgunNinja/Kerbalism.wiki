@@ -7,11 +7,12 @@ Files can be flagged for transmission home, and they will be sent to DSN at the 
 ### Analysis
 Some data is not transmissible: these are considered samples, and need to be recovered or analyzed in a lab. Samples are flagged for analysis, and then analyzed over time in a laboratory. As the analysis proceed, the sample will be slowly converted into transmissible data.
 
-### Transfering data between parts
-It is possible to transfer files from a drive to another in the same vessel, even without a crew: it is sufficient to click on 'transfer data here' in the UI of the part desired. If the option is not present, it mean that the data is already stored in the part.
+### Transfering data
+It is possible to transfer files from a drive to another in the same vessel, even without a crew: it is sufficient to click on 'transfer data here' in the UI of the part desired.
 
-### Transfering data between vessels
-When two vessels dock, their Hard Drives are merged. When they undock instead, one of the vessels get all the data: the one containing the active Hard Drive part. EVA Kerbals can interact with Hard Drives by taking or storing data.
+When two vessels dock, their Hard Drives are merged. When they undock instead, one of the vessels get all the data: the one containing the active Hard Drive part.
+
+EVA Kerbals can interact with Hard Drives by taking or storing data.
 
 ### Stock experiment support
 The Science system support arbitrary experiments, both stock and third-party ones. It does so by hijacking the data when the stock science dialog is created.
