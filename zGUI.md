@@ -1,17 +1,18 @@
 ### Planner
 A planner is provided in the editors to help design around the mechanics introduced.
 
-All the calculations are done relative to a target body and situation, that can be changed by clicking on the respective labels. Also some calculations need to make assumptions about the sun visibility, and you can control the one used by clicking on the little sun icon on top.
+The calculations are done relative to a target body and situation (that can be changed by clicking on the respective labels), assuming the sun is visible or in shadow (can be choosed by clicking on the little sun icon) and considering the crew currently assigned to the vessel in the VAB (keep pressed ALT to consider the whole vessel capacity instead).
 
 Hover the mouse on an entry to show tooltips with explanations and additional informations.
 
-The planner make some assumptions, as a matter of fact: plan for the worst case scenario. 
+![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/planner_0.png)
+![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/planner_1.png)
 
+***
 ### Monitor
 The *vessel monitor* is available in the space center, the tracking station and in flight. It show the state of your vessels and the Kerbals inside them.
 
 <img src='https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/monitor_0.png' align=right />
-
 From left to right:
 - vessel name
 - body name
@@ -84,19 +85,24 @@ From the *vessel config* you can see and change the *group* a vessel is assigned
 
 ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/filter.gif)
 
+***
 ### Vessel info
 Right clicking on a vessel name in the monitor will show the *vessel info* window, containing detailed informations about the vessel and its crew.
 
 ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/new_vessel_info.png)
 
+***
 ### Body info
 When in the tracking station or map view, press **B** to toggle the *body info window*. Here some information about the body atmosphere and radiation environment are provided, and the rendering of radiation fields can be controlled.
 
+***
 ### Device manager
 The device manager UI is opened by clicking on the _scripts_ icon in *vessel config*. It can be used as an editor for scripts, but also to show and control the status of all components in a vessel.
 
+***
 ### File manager
 The file manager UI permit to visualize files stored in a vessel drive, flag them for transmission or analysis, and delete them. Hovering on a file will display a tooltip with additional informations.
 
+***
 ### Notepad
 Finally, it is possible to take some notes for each vessel. To open the notepad, click on the _notes_ icon in *vessel config*.
