@@ -12,26 +12,26 @@
     - _[Inflatable habitats](https://github.com/ShotgunNinja/Kerbalism/wiki/zHabitat#inflatable-habitats)_
     - _[Comforts](https://github.com/ShotgunNinja/Kerbalism/wiki/zHabitat#comforts)_
 - [[zReliability]]
-    - _MTBF_
-    - _Failures_
-    - _Quality_
-    - _Inspection and repair_
-    - _Redundancy_
-    - _Supported components_
+    - _[MTBF](https://github.com/ShotgunNinja/Kerbalism/wiki/zReliability#mtbf)_
+    - _[Failures](https://github.com/ShotgunNinja/Kerbalism/wiki/zReliability#failures)_
+    - _[Quality](https://github.com/ShotgunNinja/Kerbalism/wiki/zReliability#quality)_
+    - _[Inspection and repair](https://github.com/ShotgunNinja/Kerbalism/wiki/zReliability#inspection-and-repair)_
+    - _[Redundancy](https://github.com/ShotgunNinja/Kerbalism/wiki/zReliability#redundancy)_
+    - _[Supported modules](https://github.com/ShotgunNinja/Kerbalism/wiki/zReliability#supported-modules)_
 - [[zSignal]]
-    - _Connections_
-    - _Antennas_
-    - _Inter-vessel communication_
-    - _Transmission cost_
-    - _Best path_
-    - _Extended antennas_
+    - _[Connections](https://github.com/ShotgunNinja/Kerbalism/wiki/zSignal#connections)_
+    - _[Antennas](https://github.com/ShotgunNinja/Kerbalism/wiki/zSignal#antennas)_
+    - _[Inter-vessel communication](https://github.com/ShotgunNinja/Kerbalism/wiki/zSignal#inter-vessel-communication)_
+    - _[Transmission cost](https://github.com/ShotgunNinja/Kerbalism/wiki/zSignal#transmission-cost)_
+    - _[Best path](https://github.com/ShotgunNinja/Kerbalism/wiki/zSignal#best-path)_
+    - _[Extending antennas](https://github.com/ShotgunNinja/Kerbalism/wiki/zSignal#extending-antennas)_
 - [[zScience]]
     - _Storage_
     - _Transmission_
     - _Analysis_
     - _Transfering data_
-    - _Stock experiments support_
     - _Tweaks_
+    - _Supported experiments_
 - [[zResources]]
     - _Background simulation_
     - _Solar panels_
