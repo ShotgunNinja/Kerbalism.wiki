@@ -89,5 +89,6 @@
     - _[Containers](https://github.com/ShotgunNinja/Kerbalism/wiki/zDefault-Profile#containers)_
     - _[Greenhouse](https://github.com/ShotgunNinja/Kerbalism/wiki/zDefault-Profile#greenhouse)_
     - _[ECLSS](https://github.com/ShotgunNinja/Kerbalism/wiki/zDefault-Profile#eclss)_
-    - _[ISRU](https://github.com/ShotgunNinja/Kerbalism/wiki/zDefault-Profile#isru)_
+    - _[Chemical plants](https://github.com/ShotgunNinja/Kerbalism/wiki/zDefault-Profile#chemical-plants)_
+    - _[Harvesters](https://github.com/ShotgunNinja/Kerbalism/wiki/zDefault-Profile#harvesters)_
 - [[zSettings]]
