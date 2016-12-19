@@ -1,8 +1,8 @@
 - [[zIntroduction]]
 - [[zEnvironment]]
-    - _Temperature_
-    - _Radiation_
-    - _Space weather_
+    - _[Temperature](https://github.com/ShotgunNinja/Kerbalism/wiki/zEnvironment#temperature)_
+    - _[Radiation](https://github.com/ShotgunNinja/Kerbalism/wiki/zEnvironment#radiation)_
+    - _[Space weather](https://github.com/ShotgunNinja/Kerbalism/wiki/zEnvironment#space-weather)_
 - [[zHabitat]]
     - _Pseudo-resources_
     - _Atmosphere control_
