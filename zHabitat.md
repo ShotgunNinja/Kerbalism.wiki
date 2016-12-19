@@ -23,7 +23,7 @@ Likewise, the CO2 level can be regulated by consuming or producing the WasteAtmo
 The environment radiation is shielded by the _shielding factor_, determined as the level of Shielding resource so that `factor = env_radiation * shielding_amount / shielding_capacity`. The user can choose the level of Shielding in the editor. It is possible to influence the level by producing or consuming the Shielding resource.
 
 ***
-### Enabling/disabling habitats
+### Enable/disable habitats
 The user can enable and disable habitat parts individually, both in flight and in the editor. This is used to configure and reconfigure the vessel internal space, to influence its properties as the need arise.
 
 ***
