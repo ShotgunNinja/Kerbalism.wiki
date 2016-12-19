@@ -16,9 +16,9 @@ Kerbals will suffer mental breakdown after some time, that can be increased by p
 
 ***
 ### Environmental hazards
-The internal temperature in a vessel is maintained constantly inside the survival range. This **climatization** cost *ElectricCharge* in proportion to the volume of the habitat to climatize, and the difference between the external temperature and the survival range. Kerbals die if exposed to temperatures outide the survival range for too long. 
+Kerbals die if exposed to temperatures outside the *survival range*. The internal temperature in a vessel is maintained constantly inside this range. The **climatization** cost *ElectricCharge* in proportion to the volume of the habitat to climatize, and the difference between the external temperature and the survival range.
 
-The **environment radiation** level also need to be considered. Radiation belts will have extremely high levels. *Solar storms* will dramatically increase the levels for all vessels involved for a few days. Kerbals die if exposed to high level of radiation for too long.
+Kerbals also die if exposed to extreme levels of **radiation**. Radiation belts will have extremely high levels, and *solar storms* will dramatically increase the radiation for all vessels in a region temporarely.
 
 *Shielding* can be specified per-part, in the VAB, to reduce the environment radiation reaching the internal habitat.
 
