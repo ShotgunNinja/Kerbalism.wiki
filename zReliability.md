@@ -22,7 +22,7 @@ Kerbals can also repair malfunctioned components, provided that they have the ne
 The only way to plan around component failures is redundancy. To incentive this behaviour, each component can be assigned to a _redundancy group_ and the planner will analyze redundancies on the vessel using this information. Optionally, when a component fail all others in the same _redundancy group_ will be less likely to fail.
 
 ***
-### Supported components
+### Supported modules
 The system can trigger failures on arbitrary modules in a part, using the Reliability module. Most of the time, this will not even be necessary as this module is added automatically for most stock components.
 
 | COMPONENT                   | MTBF (y)      | REPAIR  | REDUNDANCY GROUP | EXTRA COST | EXTRA MASS
