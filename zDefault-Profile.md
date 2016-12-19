@@ -5,7 +5,7 @@ Kerbals also breath *Oxygen*, and produce *CO2* in the internal habitat. The CO2
 
 ***
 ### Psychological needs
-Kerbals will suffer mental breakdown after some time. The inevitable can be delayed by providing more living space, a pressurized habitat and some basic comforts.
+Kerbals will suffer mental breakdown after some time, triggering unplanned events on the vessel. The inevitable can be delayed by providing more living space, a pressurized habitat and some basic comforts.
 
 **Living space**
 
@@ -17,7 +17,7 @@ Kerbals hate suits. Use *Pressure Control* to keep the pressure above 90 kPA. Th
 
 **Comforts**
 
-Provided by some vessel conditions, or by specific parts. See [here](https://github.com/ShotgunNinja/Kerbalism/wiki/zHabitat#comforts).
+Even providing a few basic [comforts](https://github.com/ShotgunNinja/Kerbalism/wiki/zHabitat#comforts) can be beneficial for the crew mental fitness.
 
 ***
 ### Environmental hazards
