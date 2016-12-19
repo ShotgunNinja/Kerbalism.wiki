@@ -12,7 +12,7 @@ Kerbals need a constant supply of basic resources. CO2 level in the internal atm
 Kerbals will suffer mental breakdown after some time, that can be increased by providing:
 - **More habitat volume per-capita**
 - **A pressurized habitat**
-- **Basic [comforts](https://github.com/ShotgunNinja/Kerbalism/wiki/zHabitat#comforts)**
+- **Basic [comforts](https://github.com/ShotgunNinja/Kerbalism/wiki/Habitat#comforts)**
 
 ***
 ### Environmental hazards
