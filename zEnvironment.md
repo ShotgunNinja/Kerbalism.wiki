@@ -9,7 +9,7 @@ This is modelled with 'radiation fields': regions of space around a celestial bo
 
 These fields are rendered in map view or the tracking station. They can be toggled by pressing _Keypad 0/1/2/3_, or by using the _Body Info_ window.
 
-![](https://github.com/ShotgunNinja/Kerbalism/raw/master/misc/magnetic_fields0.png)
+![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/img/rdr/radiation-fields-0.png)
 
 A **RadiationModel** define the signed distance functions parameters that determine the shapes of the inner belt, outer belt and magnetopause. The model can then be assigned to one or more celestial bodies using _RadiationBody_.
 
