@@ -28,18 +28,18 @@ A **pressurized habitat** is important. Kerbals hate suits, and the diaper that 
 ### Environmental hazards
 The internal temperature in a vessel is maintained constantly inside the survival range. This **climatization** cost *ElectricCharge* in proportion to the volume of the habitat to climatize, and the difference between the external temperature and the survival range. Kerbals die if exposed to temperatures outide the survival range for too long. 
 
-The **environment radiation** level need to be considered. Radiation belts will have extremely high levels. Solar storms will dramatically increase the levels for all vessels involved, if exposed to the sun. Outside the heliopause radiation levels are also considerably high. Kerbals die if exposed to high level of radiation for too long. *Shielding* can be specified per-part, in the VAB, to reduce the environment radiation reaching the internal habitat.
+The **environment radiation** level need to be considered. Radiation belts will have extremely high levels. *Solar storms* will dramatically increase the levels for all vessels involved, if exposed to the sun. Outside the heliopause, radiation levels are considerably higher. Kerbals die if exposed to high level of radiation for too long. *Shielding* can be specified per-part, in the VAB, to reduce the environment radiation reaching the internal habitat.
 
 ***
 ### ECLSS
 Each pod can be configured with 2 ECLSS setups among the following:
 
-| ECLSS SETUP | DESCRIPTION | TECH REQUIRED | EXTRA COST | EXTRA MASS
-|-------------|-------------|---------------|------------|-----------------
-| Scrubber    | Sequester CO2 from the internal atmosphere | (start) | 250 | 0.01
-| Pressure Control | Consume Nitrogen to keep the internal pressure at an acceptable level | Engineering 101 | 250 | 0.01
-| Water Recycler | Extract potable water out of waste water | Space Exploration | 500 | 0.05
-| Waste Processor | Extract ammonia out of organic waste | Advanced Exploration | 500 | 0.05
+| ECLSS SETUP | DESCRIPTION | TECH REQUIRED
+|-------------|-------------|--------------
+| Scrubber    | Sequester CO2 from the internal atmosphere | start
+| Pressure Control | Consume Nitrogen to keep the internal pressure at an acceptable level | Engineering 101
+| Water Recycler | Extract potable water out of waste water | Space Exploration
+| Waste Processor | Extract ammonia out of organic waste | Advanced Exploration
 
 ***
 ### Greenhouse
@@ -78,4 +78,4 @@ Crustal and atmospheric harvesters can be configured to extract one among a set 
 | Atmospheric | Oxygen
 | Atmospheric | Nitrogen
 
-Fuel cells consume _Hydrogen _and _Oxygen_, producing _ElectricCharge _and some by-product _Water_.
+Fuel cells consume _Hydrogen_ and _Oxygen_, producing _ElectricCharge_ and some _Water_.
