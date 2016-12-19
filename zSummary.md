@@ -82,7 +82,6 @@
     - _File Manager_
     - _Notepad_
 - [[zDefault Profile|]]
-    - _Introduction_
     - _Biological Needs_
     - _Psychological Needs_
     - _Environmental Hazards_
