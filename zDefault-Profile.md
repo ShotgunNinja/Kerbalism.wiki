@@ -5,7 +5,7 @@ Kerbals also breath *Oxygen*, and produce *CO2* in the internal habitat. The CO2
 
 ***
 ### Psychological needs
-Kerbals will suffer mental breakdown after some time, triggering unplanned events on the vessel. The inevitable can be delayed by providing more living space, a pressurized habitat and some basic comforts.
+Kerbals will suffer mental breakdown after some time, triggering unplanned events on the vessel. This can be delayed by providing more living space, a pressurized habitat and some basic comforts.
 
 **Living space**
 
