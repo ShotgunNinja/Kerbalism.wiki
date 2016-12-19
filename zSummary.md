@@ -26,67 +26,67 @@
     - _[Best path](https://github.com/ShotgunNinja/Kerbalism/wiki/zSignal#best-path)_
     - _[Extending antennas](https://github.com/ShotgunNinja/Kerbalism/wiki/zSignal#extending-antennas)_
 - [[zScience]]
-    - _Storage_
-    - _Transmission_
-    - _Analysis_
-    - _Transfering data_
-    - _Tweaks_
-    - _Supported experiments_
+    - _[Storage](https://github.com/ShotgunNinja/Kerbalism/wiki/zScience#storage)_
+    - _[Transmission](https://github.com/ShotgunNinja/Kerbalism/wiki/zScience#transmission)_
+    - _[Analysis](https://github.com/ShotgunNinja/Kerbalism/wiki/zScience#analysis)_
+    - _[Transfering data](https://github.com/ShotgunNinja/Kerbalism/wiki/zScience#transfering-data)_
+    - _[Tweaks](https://github.com/ShotgunNinja/Kerbalism/wiki/zScience#tweaks)_
+    - _[Supported experiments](https://github.com/ShotgunNinja/Kerbalism/wiki/zScience#supported-experiments)_
 - [[zResources]]
-    - _Background simulation_
-    - _Solar panels_
-    - _Algorithm details_
-    - _Supported components_
+    - _[Background simulation](https://github.com/ShotgunNinja/Kerbalism/wiki/zResources#background-simulation)_
+    - _[Solar panels](https://github.com/ShotgunNinja/Kerbalism/wiki/zResources#solar-panels)_
+    - _[Algorithm details](https://github.com/ShotgunNinja/Kerbalism/wiki/zResources#algorithm-details)_
+    - _[Supported modules](https://github.com/ShotgunNinja/Kerbalism/wiki/zResources#supported-modules)_
 - [[zAutomation]]
-    - _Scripts_
-    - _Editor_
-    - _Direct control_
-    - _Conditions_
-    - _Supported components_
+    - _[Scripts](https://github.com/ShotgunNinja/Kerbalism/wiki/zAutomation#scripts)_
+    - _[Editor](https://github.com/ShotgunNinja/Kerbalism/wiki/zAutomation#editor)_
+    - _[Direct control](https://github.com/ShotgunNinja/Kerbalism/wiki/zAutomation#direct-control)_
+    - _[Conditions](https://github.com/ShotgunNinja/Kerbalism/wiki/zAutomation#conditions)_
+    - _[Supported modules](https://github.com/ShotgunNinja/Kerbalism/wiki/zAutomation#supported-modules)_
 - [[zRule Framework]]
-    - _Profiles_
-    - _Rule_
-    - _Supply_
-    - _Process_
-    - _Modifiers_
-    - _Features_
+    - _[Profiles](https://github.com/ShotgunNinja/Kerbalism/wiki/zRule-Framework#profiles)_
+    - _[Rule](https://github.com/ShotgunNinja/Kerbalism/wiki/zRule-Framework#rule)_
+    - _[Supply](https://github.com/ShotgunNinja/Kerbalism/wiki/zRule-Framework#supply)_
+    - _[Process](https://github.com/ShotgunNinja/Kerbalism/wiki/zRule-Framework#process)_
+    - _[Modifiers](https://github.com/ShotgunNinja/Kerbalism/wiki/zRule-Framework#modifiers)_
+    - _[Features](https://github.com/ShotgunNinja/Kerbalism/wiki/zRule-Framework#features)_
 - [[zModules]]
-    - _Antenna_
-    - _Comfort_
-    - _Configure_
-    - _Emitter_
-    - _GravityRing_
-    - _Greenhouse_
-    - _Habitat_
-    - _HardDrive_
-    - _Harvester_
-    - _Laboratory_
-    - _PlannerController_
-    - _ProcessController_
-    - _Reliability_
-    - _Sensor_
+    - _[Antenna](https://github.com/ShotgunNinja/Kerbalism/wiki/zModules#antenna)_
+    - _[Comfort](https://github.com/ShotgunNinja/Kerbalism/wiki/zModules#comfort)_
+    - _[Configure](https://github.com/ShotgunNinja/Kerbalism/wiki/zModules#configure)_
+    - _[Emitter](https://github.com/ShotgunNinja/Kerbalism/wiki/zModules#emitter)_
+    - _[GravityRing](https://github.com/ShotgunNinja/Kerbalism/wiki/zModules#gravityring)_
+    - _[Greenhouse](https://github.com/ShotgunNinja/Kerbalism/wiki/zModules#greenhouse)_
+    - _[Habitat](https://github.com/ShotgunNinja/Kerbalism/wiki/zModules#habitat)_
+    - _[HardDrive](https://github.com/ShotgunNinja/Kerbalism/wiki/zModules#harddrive)_
+    - _[Harvester](https://github.com/ShotgunNinja/Kerbalism/wiki/zModules#harvester)_
+    - _[Laboratory](https://github.com/ShotgunNinja/Kerbalism/wiki/zModules#laboratory)_
+    - _[PlannerController](https://github.com/ShotgunNinja/Kerbalism/wiki/zModules#plannercontroller)_
+    - _[ProcessController](https://github.com/ShotgunNinja/Kerbalism/wiki/zModules#processcontroller)_
+    - _[Reliability](https://github.com/ShotgunNinja/Kerbalism/wiki/zModules#reliability)_
+    - _[Sensor](https://github.com/ShotgunNinja/Kerbalism/wiki/zModules#sensor)_
 - [[zParts]]
-    - _Containers_
-    - _Greenhouse_
-    - _Gravity Ring_
-    - _Active Shield_
-    - _Geiger Counter_
-    - _Chemical Plant_
-    - _Short Antenna_
+    - _[Containers](https://github.com/ShotgunNinja/Kerbalism/wiki/zParts#containers)_
+    - _[Greenhouse](https://github.com/ShotgunNinja/Kerbalism/wiki/zParts#greenhouse)_
+    - _[Gravity Ring](https://github.com/ShotgunNinja/Kerbalism/wiki/zParts#gravity-ring)_
+    - _[Active Shield](https://github.com/ShotgunNinja/Kerbalism/wiki/zParts#active-shield)_
+    - _[Geiger Counter](https://github.com/ShotgunNinja/Kerbalism/wiki/zParts#geiger-counter)_
+    - _[Chemical Plant](https://github.com/ShotgunNinja/Kerbalism/wiki/zParts#chemical-plant)_
+    - _[Short Antenna](https://github.com/ShotgunNinja/Kerbalism/wiki/zParts#short-antenna)_
 - [[zGUI]]
-    - _Planner_
-    - _Monitor_
-    - _Vessel Info_
-    - _Body Info_
-    - _Device Manager_
-    - _File Manager_
-    - _Notepad_
+    - _[Planner](https://github.com/ShotgunNinja/Kerbalism/wiki/zGUI#planner)_
+    - _[Monitor](https://github.com/ShotgunNinja/Kerbalism/wiki/zGUI#monitor)_
+    - _[Vessel Info](https://github.com/ShotgunNinja/Kerbalism/wiki/zGUI#vessel-info)_
+    - _[Body Info](https://github.com/ShotgunNinja/Kerbalism/wiki/zGUI#body-info)_
+    - _[Device Manager](https://github.com/ShotgunNinja/Kerbalism/wiki/zGUI#device-manager)_
+    - _[File Manager](https://github.com/ShotgunNinja/Kerbalism/wiki/zGUI#file-manager)_
+    - _[Notepad](https://github.com/ShotgunNinja/Kerbalism/wiki/zGUI#notepad)_
 - [[zDefault Profile|]]
-    - _Biological Needs_
-    - _Psychological Needs_
-    - _Environmental Hazards_
-    - _Containers_
-    - _Greenhouse_
-    - _ECLSS_
-    - _ISRU_
+    - _[Biological Needs](https://github.com/ShotgunNinja/Kerbalism/wiki/zDefault-Profile#biological-needs)_
+    - _[PsychologicalNeeds](https://github.com/ShotgunNinja/Kerbalism/wiki/zDefault-Profile#psychological-needs)_
+    - _[Environmental Hazards](https://github.com/ShotgunNinja/Kerbalism/wiki/zDefault-Profile#environmental-hazards)_
+    - _[Containers](https://github.com/ShotgunNinja/Kerbalism/wiki/zDefault-Profile#containers)_
+    - _[Greenhouse](https://github.com/ShotgunNinja/Kerbalism/wiki/zDefault-Profile#greenhouse)_
+    - _[ECLSS](https://github.com/ShotgunNinja/Kerbalism/wiki/zDefault-Profile#eclss)_
+    - _[ISRU](https://github.com/ShotgunNinja/Kerbalism/wiki/zDefault-Profile#isru)_
 - [[zSettings]]
