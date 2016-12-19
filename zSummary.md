@@ -50,7 +50,6 @@
     - _[Modifiers](https://github.com/ShotgunNinja/Kerbalism/wiki/zRule-Framework#modifiers)_
     - _[Message macros](https://github.com/ShotgunNinja/Kerbalism/wiki/zRule-Framework#message-macros)_
     - _[Unplanned events](https://github.com/ShotgunNinja/Kerbalism/wiki/zRule-Framework#unplanned-events)_
-    - _[Features](https://github.com/ShotgunNinja/Kerbalism/wiki/zRule-Framework#features)_
 - [[zModules]]
     - _[Antenna](https://github.com/ShotgunNinja/Kerbalism/wiki/zModules#antenna)_
     - _[Comfort](https://github.com/ShotgunNinja/Kerbalism/wiki/zModules#comfort)_
@@ -66,6 +65,7 @@
     - _[ProcessController](https://github.com/ShotgunNinja/Kerbalism/wiki/zModules#processcontroller)_
     - _[Reliability](https://github.com/ShotgunNinja/Kerbalism/wiki/zModules#reliability)_
     - _[Sensor](https://github.com/ShotgunNinja/Kerbalism/wiki/zModules#sensor)_
+    - _[Patch injection](https://github.com/ShotgunNinja/Kerbalism/wiki/zModules#patch-injection)_
 - [[zParts]]
     - _[Containers](https://github.com/ShotgunNinja/Kerbalism/wiki/zParts#containers)_
     - _[Greenhouse](https://github.com/ShotgunNinja/Kerbalism/wiki/zParts#greenhouse)_
