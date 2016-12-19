@@ -129,7 +129,7 @@ This module then add that resource to its part automatically, and provide a way 
 
 ***
 ### Reliability
-Disable other moduless when a _failure_ happen.
+Disable other modules when a _failure_ happen.
 
 | PROPERTY        | DESCRIPTION                  | DEFAULT 
 | ----------------|------------------------------|------
