@@ -9,25 +9,18 @@ Kerbals need a constant supply of basic resources. CO2 level in the internal atm
 
 ***
 ### Psychological needs
-Kerbals will suffer mental breakdown after some time, triggering unplanned events on the vessel. This can be delayed by providing more living space, a pressurized habitat and some basic comforts.
-
-**Living space**
-
-Determined from the habitat volume per-capita. To increase it, add more and bigger habitats. Or decrease the crew.
-
-**Pressurized habitat**
-
-Kerbals hate suits. Use *Pressure Control* to keep the pressure above 90 kPA. This will consume *Nitrogen*, as the internal atmosphere will *leak* over time and need to be replaced.
-
-**Comforts**
-
-Even providing a few basic [comforts](https://github.com/ShotgunNinja/Kerbalism/wiki/zHabitat#comforts) can be beneficial for the crew mental fitness.
+Kerbals will suffer mental breakdown after some time, that can be increased by providing the following:
+- **More habitat volume per-capita**
+- **A pressurized habitat**
+- **Basic [comforts](https://github.com/ShotgunNinja/Kerbalism/wiki/zHabitat#comforts)**
 
 ***
 ### Environmental hazards
 The internal temperature in a vessel is maintained constantly inside the survival range. This **climatization** cost *ElectricCharge* in proportion to the volume of the habitat to climatize, and the difference between the external temperature and the survival range. Kerbals die if exposed to temperatures outide the survival range for too long. 
 
-The **environment radiation** level need to be considered. Radiation belts will have extremely high levels. *Solar storms* will dramatically increase the levels for all vessels involved, if exposed to the sun. Outside the heliopause, radiation levels are considerably higher. Kerbals die if exposed to high level of radiation for too long. *Shielding* can be specified per-part, in the VAB, to reduce the environment radiation reaching the internal habitat.
+The **environment radiation** level also need to be considered. Radiation belts will have extremely high levels. *Solar storms* will dramatically increase the levels for all vessels involved for a few days. Kerbals die if exposed to high level of radiation for too long.
+
+*Shielding* can be specified per-part, in the VAB, to reduce the environment radiation reaching the internal habitat.
 
 ***
 ### ECLSS
