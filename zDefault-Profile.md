@@ -1,7 +1,11 @@
 ### Biological needs
-Kerbals need to eat *Food* and drink *Water*, multiple times a day. *Waste* and *WasteWater* is produced in return.
+Kerbals need a constant supply of basic resources. CO2 level in the internal atmosphere need to remain below 2%.
 
-Kerbals also breath *Oxygen*, and produce *CO2* in the internal habitat. The CO2 level must not exceed 2% or the Kerbals will start suffering from *co2 poisoning*.
+| RULE | CONSUME | PRODUCE | MASS PER-DAY (Kg) | UNIT PER-DAY
+|------|---------|---------|-------------------|--------------
+|Eating|Food|Waste|1.77|6.29
+|Drinking|Water|WasteWater|2.42|2.42
+|Breathing|Oxygen|WasteAtmosphere|0.84|595
 
 ***
 ### Psychological needs
