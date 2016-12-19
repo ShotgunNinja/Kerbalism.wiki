@@ -16,11 +16,11 @@ The *vessel monitor* is available in the space center, the tracking station and 
 From left to right:
 - vessel name
 - body name
-- problem icons, if any
+- problem icons
 - battery level
-- food & oxygen level
-- malfunctions
-- connection status
+- supplies level
+- reliability status
+- signal status
 
 Click on a vessel to reveal its *config panel*, where it is possible to control what kind of warnings are notified about that vessel, to assign it to a group for filtering, and to open additional UI windows.
 
