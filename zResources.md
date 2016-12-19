@@ -7,7 +7,7 @@ Solar panels output is simulated. Fixed panels orientation is taken into account
 
 ***
 ### Algorithm details
-Each simulation step is atomic. Dependency information is preserved in _recipes_, and all the recipes are then executed using an order-less iterative algorithm. The algorithm work at arbitrary timesteps, and is not limited by storage capacity.
+Dependency information is preserved in _recipes_, and all the recipes are then executed using an iterative algorithm that is order-less, work at arbitrary timesteps, and is not limited by storage capacity.
 
 ***
 ### Supported components
