@@ -66,12 +66,12 @@
     - _Reliability_
     - _Sensor_
 - [[zParts]]
-    - _Active Shield_
-    - _Chemical Plant_
-    - _Geiger Counter_
-    - _Gravity Ring_
-    - _Greenhouse_
     - _Containers_
+    - _Greenhouse_
+    - _Gravity Ring_
+    - _Active Shield_
+    - _Geiger Counter_
+    - _Chemical Plant_
     - _Short Antenna_
 - [[zGUI]]
     - _Planner_
