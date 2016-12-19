@@ -52,13 +52,13 @@ Configurable chemical plants can execute one among a set of available chemical p
 
 | CHEMICAL PROCESS | FORMULA | TECH REQUIRED
 |------------------|---------|--------------
-| Water electrolysis | `Water + ElectricCharge => Hydrogen + Oxygen`
-| Sabatier process | `CarbonDioxide + Hydrogen + ElectricCharge => Water + LiquidFuel [Methane]`
-| Haber process | `Nitrogen + Hydrogen => Ammonia`
-| Anthraquinone process | `Hydrogen + Oxygen => Oxidizer [HydrogenPeroxide]` | Advanced Science Tech
-| Hydrazine production | `Ammonia + Oxidizer [HydrogenPeroxide] = > Water + Monoprop [Hydrazine]` | Advanced Science Tech
-| Solid oxide electrolysis | `CarbonDioxide + ElectricCharge => Oxygen` | Experimental Science
-| Molten regolith electrolysis | `Ore [Regolyth] + ElectricCharge => Oxygen` | Experimental Science
+| Water electrolysis | Water + ElectricCharge => Hydrogen + Oxygen
+| Sabatier process | CarbonDioxide + Hydrogen + ElectricCharge => Water + LiquidFuel [Methane]
+| Haber process | Nitrogen + Hydrogen => Ammonia
+| Anthraquinone process | Hydrogen + Oxygen => Oxidizer [HydrogenPeroxide] | Advanced Science Tech
+| Hydrazine production | Ammonia + Oxidizer [HydrogenPeroxide] = > Water + Monoprop [Hydrazine] | Advanced Science Tech
+| Solid oxide electrolysis | CarbonDioxide + ElectricCharge => Oxygen | Experimental Science
+| Molten regolith electrolysis | Ore [Regolyth] + ElectricCharge => Oxygen | Experimental Science
 
 ***
 ### Harvesters
