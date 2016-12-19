@@ -28,7 +28,7 @@ A **pressurized habitat** is important. Kerbals hate suits, and the diaper that 
 ### Environmental hazards
 The internal temperature in a vessel is maintained constantly inside the survival range. This **climatization** cost *ElectricCharge* in proportion to the volume of the habitat to climatize, and the difference between the external temperature and the survival range. Kerbals die if exposed to temperatures outide the survival range for too long. 
 
-The **environment radiation** level need to be considered. Radiation belts will have extremely high levels. Slar storms will dramatically increase the levels for all vessels involved, if exposed to the sun. Outside the heliopause radiation levels are also considerably high. Kerbals die if exposed to high level of radiation for too long. *Shielding* can be specified per-part, in the VAB, to reduce the environment radiation reaching the internal habitat.
+The **environment radiation** level need to be considered. Radiation belts will have extremely high levels. Solar storms will dramatically increase the levels for all vessels involved, if exposed to the sun. Outside the heliopause radiation levels are also considerably high. Kerbals die if exposed to high level of radiation for too long. *Shielding* can be specified per-part, in the VAB, to reduce the environment radiation reaching the internal habitat.
 
 ***
 ### ECLSS
