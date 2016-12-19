@@ -74,9 +74,7 @@ The part has an internal habitat.
 ### HardDrive
 Act as a part interface to access the vessel drive, where data files are stored.
 
-| PROPERTY     | DESCRIPTION                  | DEFAULT 
-| -------------|------------------------------|----
-| _no properties_
+_It has no properties_.
 
 ***
 ### Harvester
