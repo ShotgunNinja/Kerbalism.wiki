@@ -3,7 +3,7 @@ Profiles are just glorified .cfg files that contain a set of rules. These files 
 
 ***
 ### Rule
-A rule describe a mechanic that increment an accumulator per-kerbal based on the environment and the availability of resources. When the accumulator reach fatal threshold, the kerbal is killed. In alternative is possible to trigger a random unplanned event in the vessel.
+A rule describe a mechanic that increment an accumulator per-kerbal based on the environment and the availability of resources. When the accumulator reach fatal threshold, the kerbal is killed. In alternative it is possible to trigger an *unplanned event* in the vessel.
 
 | PROPERTY     | DESCRIPTION                  | DEFAULT 
 | -------------|------------------------------|---------
@@ -16,14 +16,14 @@ A rule describe a mechanic that increment an accumulator per-kerbal based on the
 | degeneration | amount to add to the property at each execution, when we must degenerate | 0.0
 | variance     | variance for property rate, unique per-kerbal and in range `[1.0-variance, 1.0+variance]` | 0.0
 | modifiers    | comma-separed list of modifiers influencing the rule | 
-| breakdown         | trigger a unplanned random event in the vessel, instead of killing the kerbal |  false
+| breakdown         | trigger a unplanned event in the vessel, instead of killing the kerbal |  false
 | warning_threshold | threshold of degeneration used to show warning messages and yellow status color |  0.33
 | danger_threshold  | threshold of degeneration used to show danger messages and red status color |  0.66
 | fatal_threshold   | threshold of degeneration used to show fatal messages and kill/breakdown the kerbal | 1.0
 | warning_message   | messages shown when degeneration goes above warning threshold, you can use _message macros_ here. | 
 | danger_message    | messages shown when degeneration goes above danger threshold, you can use _message macros_ here. | 
 | fatal_message     | messages shown when degeneration goes above fatal threshold, you can use _message macros_ here. | 
-| relax_message     | messages shown when degeneration goes back below warning threshold, you can use _message macros_ here. | 
+| relax_message     | messages shown when degeneration goes back below warning threshold, you can use _message macros_ here. 
 
 ***
 ### Supply
@@ -87,6 +87,17 @@ The messages specified in a *Rule* or a *Supply* can contain macros.
 | $KERBAL        | The Kerbal name. Empty for the resource level messages
 | $ON_VESSEL     | Replaced by 'On $VESSEL, ' if the vessel is not the active one, or an empty string otherwise
 | $HIS_HER       | Replaced by 'his' or 'her' based on Kerbal gender
+
+***
+### Unplanned events
+One of these events will trigger at random when a rule reach the fatal threshold, if breakdown is set to true.
+
+|TYPE              | DESCRIPTION                                            | EFFECT
+|------------------|------------------------------------------------------- |-------------------------
+|Mumbling          | A Kerbal has been in space for too long                | *none*
+|Fat Finger        | The wrong button was pressed on the control panel      | Loss of science data
+|Wrong Valve       | The wrong valve was opened for lack of concentration   | Loss of supply resources
+|Rage              | A component was the victim of your Kerbal's rage       | A component fail
 
 ***
 ### Features
