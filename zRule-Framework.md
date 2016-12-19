@@ -98,22 +98,3 @@ One of these events will trigger at random when a rule reach the fatal threshold
 |Fat Finger        | The wrong button was pressed on the control panel      | Loss of science data
 |Wrong Valve       | The wrong valve was opened for lack of concentration   | Loss of supply resources
 |Rage              | A component was the victim of your Kerbal's rage       | A component fail
-
-***
-### Features
-The features enabled are specified by the user in Settings, and detected automatically from the modifiers used in the current profile. It is possible to do conditional MM patching depending on the features enabled by using `:NEEDS[FeatureXXX]`. Likewise it is possible to use `:NEEDS[ProfileYYY]` to do conditional MM patching depending on the current profile.
-
-| FEATURE      | HOW IS DEFINED | WHAT DOES ENABLE
-|--------------|----------------|----
-| Reliability  | user-specified | component malfunctions and critical failures
-| Signal       | user-specified | the signal system
-| Science      | user-specified | the science system
-| SpaceWeather | user-specified | coronal mass ejections
-| Automation   | user-specified | script ui and automatic execution
-| Radiation    | detected from modifiers used | simulation and rendering of radiation
-| Shielding    | detected from modifiers used | shielding resource added to habitats
-| LivingSpace  | detected from modifiers used | volume is calculated for habitats
-| Comfort      | detected from modifiers used | comforts parts are added
-| Poisoning    | detected from modifiers used | co2 level is simulated in habitats
-| Pressure     | detected from modifiers used | atmosphere pressure is simulated in habitats
-| Habitat      | one or more other features require it  | the habitat module is added to parts
