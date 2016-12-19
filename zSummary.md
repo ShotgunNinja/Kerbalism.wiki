@@ -48,6 +48,8 @@
     - _[Supply](https://github.com/ShotgunNinja/Kerbalism/wiki/zRule-Framework#supply)_
     - _[Process](https://github.com/ShotgunNinja/Kerbalism/wiki/zRule-Framework#process)_
     - _[Modifiers](https://github.com/ShotgunNinja/Kerbalism/wiki/zRule-Framework#modifiers)_
+    - _[Message macros](https://github.com/ShotgunNinja/Kerbalism/wiki/zRule-Framework#message-macros)_
+    - _[Unplanned events](https://github.com/ShotgunNinja/Kerbalism/wiki/zRule-Framework#unplanned-events)_
     - _[Features](https://github.com/ShotgunNinja/Kerbalism/wiki/zRule-Framework#features)_
 - [[zModules]]
     - _[Antenna](https://github.com/ShotgunNinja/Kerbalism/wiki/zModules#antenna)_
