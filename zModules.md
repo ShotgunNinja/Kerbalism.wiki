@@ -1,5 +1,5 @@
 ### Antenna
-Render the part able to transmit data.
+The part is able to transmit data.
 
 | PROPERTY     | DESCRIPTION                  | DEFAULT 
 | -------------|------------------------------|-----
@@ -10,7 +10,7 @@ Render the part able to transmit data.
 
 ***
 ### Comfort
-Mark the part as a comfort provider.
+The part provide comfort.
 
 | PROPERTY     | DESCRIPTION                  | DEFAULT 
 | -------------|------------------------------|----
@@ -23,7 +23,7 @@ Mark the part as a comfort provider.
 
 ***
 ### Emitter
-Cause the part to emit radiation that affect the whole vessel. The radiation can also be absorbed by using negative emission rates.
+The part emit radiation. Use negative rate for absorption.
 
 | PROPERTY     | DESCRIPTION                  | DEFAULT 
 | -------------|------------------------------|-----
@@ -34,7 +34,7 @@ Cause the part to emit radiation that affect the whole vessel. The radiation can
 
 ***
 ### GravityRing
-Implement a rotating habitat, that provide a specific comfort bonus.
+Used by the *Gravity Ring* part.
 
 | PROPERTY     | DESCRIPTION                  | DEFAULT 
 | -------------|------------------------------|------
@@ -61,7 +61,7 @@ Simulate a greenhouse. The crop grow over time, then it is harvested as a resour
 
 ***
 ### Habitat
-Mark the part as part of the internal habitat.
+The part has an internal habitat.
 
 | PROPERTY     | DESCRIPTION                  |  DEFAULT 
 | -------------|------------------------------|-----------
@@ -72,7 +72,7 @@ Mark the part as part of the internal habitat.
 
 ***
 ### HardDrive
-The HardDrive module act as a part interface to access the vessel drive, where data files are stored.
+Act as a part interface to access the vessel drive, where data files are stored.
 
 | PROPERTY     | DESCRIPTION                  | DEFAULT 
 | -------------|------------------------------|----
