@@ -5,14 +5,14 @@ The calculations are done relative to a target body and situation (that can be c
 
 Hover the mouse on an entry to show tooltips with explanations and additional informations.
 
-![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/planner_0.png)
-![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/planner_1.png)
+![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/img/gui/planner.png)
 
 ***
 ### Monitor
 The *vessel monitor* is available in the space center, the tracking station and in flight. It show the state of your vessels and the Kerbals inside them.
 
-<img src='https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/monitor_0.png' align=right />
+![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/img/gui/monitor.png)
+
 From left to right:
 - vessel name
 - body name
@@ -21,6 +21,14 @@ From left to right:
 - food & oxygen level
 - malfunctions
 - connection status
+
+Click on a vessel to reveal its *config panel*, where it is possible to control what kind of warnings are notified about that vessel, to assign it to a group for filtering, and to open additional UI windows.
+
+**Groups and Filtering**
+
+From the *vessel config* you can see and change the *group* a vessel is assigned to. The group is just a string. When at least one of the vessel is assigned to a group, the *filter bar* will appear at the bottom of the monitor. Click on it and type a group string to hide all vessels except the members of that group.
+
+![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/img/gui/monitor-filter.gif)
 
 **Problem icons**
 
@@ -72,35 +80,29 @@ From left to right:
 | ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/signal-yellow.png) | Signal relayed by another vessel
 | ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/signal-red.png) | No signal / Blackout
 
-**Vessel Configs**
-
-Clicking on a vessel in the monitor will show the *vessel config* panel. Here is possible to control what kind of warnings are notified about that vessel, to assign it to a group for filtering, and to open secondary UI windows.
-
-![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/monitor_1.png)
-
-**Groups and Filtering**
-
-From the *vessel config* you can see and change the *group* a vessel is assigned to. The group is just a string. When at least one of the vessel is assigned to a group, the *filter bar* will appear at the bottom of the monitor. Click on it and type a group string to hide all vessels except the members of that group.
-
-![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/filter.gif)
-
 ***
 ### Vessel info
 Right clicking on a vessel name in the monitor will show the *vessel info* window, containing detailed informations about the vessel and its crew.
 
-![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/new_vessel_info.png)
+![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/img/gui/vessel-info.png)
 
 ***
 ### Body info
 When in the tracking station or map view, press **B** to toggle the *body info window*. Here some information about the body atmosphere and radiation environment are provided, and the rendering of radiation fields can be controlled.
 
+![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/img/gui/body-info.png)
+
 ***
 ### Device manager
 The device manager UI is opened by clicking on the _scripts_ icon in *vessel config*. It can be used as an editor for scripts, but also to show and control the status of all components in a vessel.
 
+![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/img/gui/dev-manager.png)
+
 ***
 ### File manager
 The file manager UI permit to visualize files stored in a vessel drive, flag them for transmission or analysis, and delete them. Hovering on a file will display a tooltip with additional informations.
+
+![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/img/gui/file-manager.png)
 
 ***
 ### Notepad
