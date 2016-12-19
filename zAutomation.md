@@ -34,7 +34,8 @@ Scripts are triggered by the following conditions
 | action[0-5]| press [0-5], on the active vessel
 
 ***
-### Supported components
+### Supported modules
+Only these modules are supported by the automation system:
 
 | MODULE  | ACTION
 |--------------------|---------|----------------------------------
