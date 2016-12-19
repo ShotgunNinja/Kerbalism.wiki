@@ -4,21 +4,21 @@ Some parts are provided, to showcase the mechanics. These parts will only be ava
 <img align=right height=140 src='https://github.com/ShotgunNinja/Kerbalism/raw/master/misc/img/parts/containers.png' />
 ### Containers
 - _name_: kerbalism-container-*
-- _enabled_by_: Part contain a module or resource
+- _enabled by_: Part contain a module or resource
 - _description_: A set of supply resource containers
 
 ***
 <img align=right height=140 src='https://github.com/ShotgunNinja/Kerbalism/raw/master/misc/img/parts/greenhouse.png' />
 ### Greenhouse
 - _name_: kerbalism-greenhouse
-- _enabled_by_: Part contain a module
+- _enabled by_: Part contain a module
 - _description_: A greenhouse model
 
 ***
 <img align=right height=140 src='https://github.com/ShotgunNinja/Kerbalism/raw/master/misc/img/parts/gravity-ring.png' />
 ### Gravity Ring
 - _name_: kerbalism-gravityring
-- _enabled_by_: Comfort feature is enabled
+- _enabled by_: Comfort feature is enabled
 - _description_: A rotating ring habitat
 
 ***
@@ -46,5 +46,5 @@ Some parts are provided, to showcase the mechanics. These parts will only be ava
 <img align=right height=140 src='https://github.com/ShotgunNinja/Kerbalism/raw/master/misc/img/parts/short-antenna.png' />
 ### Short Antenna
 - _name_: kerbalism-antenna
-- _enabled_by_: Signal feature is enabled
+- _enabled by_: Signal feature is enabled
 - _description_: A small low-gain antenna
