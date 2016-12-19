@@ -9,7 +9,7 @@ Kerbals need a constant supply of basic resources. CO2 level in the internal atm
 
 ***
 ### Psychological needs
-Kerbals will suffer mental breakdown after some time, that can be increased by providing the following:
+Kerbals will suffer mental breakdown after some time, that can be increased by providing:
 - **More habitat volume per-capita**
 - **A pressurized habitat**
 - **Basic [comforts](https://github.com/ShotgunNinja/Kerbalism/wiki/zHabitat#comforts)**
@@ -47,7 +47,7 @@ The greenhouse growth is configured to:
 The containers are configurable in the VAB. The inline supply containers can store *Food*, *Water*, *Waste* or *WasteWater*. The radial pressurized containers instead can store *Oxygen*, *Nitrogen*, *Hydrogen*, *Ammonia* or *CarbonDioxide*.
 
 ***
-### ISRU
+### Chemical plants
 Configurable chemical plants can execute one among a set of available chemical processes, that can be configured in the VAB:
 
 | CHEMICAL PROCESS | FORMULA | TECH REQUIRED
@@ -60,6 +60,8 @@ Configurable chemical plants can execute one among a set of available chemical p
 | Solid oxide electrolysis | `CarbonDioxide + ElectricCharge => Oxygen` | Experimental Science
 | Molten regolith electrolysis | `Ore [Regolyth] + ElectricCharge => Oxygen` | Experimental Science
 
+***
+### Harvesters
 Crustal and atmospheric harvesters can be configured to extract one among a set of resources:
 
 | HARVESTER   | RESOURCE
@@ -70,4 +72,6 @@ Crustal and atmospheric harvesters can be configured to extract one among a set 
 | Atmospheric | Oxygen
 | Atmospheric | Nitrogen
 
+***
+### Fuel cells
 Fuel cells consume _Hydrogen_ and _Oxygen_, producing _ElectricCharge_ and some _Water_.
