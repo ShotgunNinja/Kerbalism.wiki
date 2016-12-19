@@ -49,7 +49,7 @@
     - _Process_
     - _Modifiers_
     - _Features_
-- [[zModules]] ![](https://img.shields.io/badge/-WIP-yellow.svg?style=plastic)
+- [[zModules]]
     - _Antenna_
     - _Comfort_
     - _Configure_
@@ -64,7 +64,7 @@
     - _ProcessController_
     - _Reliability_
     - _Sensor_
-- [[zParts]] ![](https://img.shields.io/badge/-WIP-yellow.svg?style=plastic)
+- [[zParts]]
     - _Active Shield_
     - _Chemical Plant_
     - _Geiger Counter_
@@ -72,7 +72,7 @@
     - _Greenhouse_
     - _Containers_
     - _Short Antenna_
-- [[zGUI]] ![](https://img.shields.io/badge/-WIP-yellow.svg?style=plastic)
+- [[zGUI]]
     - _Planner_
     - _Monitor_
     - _Vessel Info_
