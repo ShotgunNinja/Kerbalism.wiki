@@ -10,6 +10,7 @@
     - _Enable/disable habitats_
     - _Equalization and venting_
     - _Inflatable habitats_
+    - _Comforts_
 - [[zReliability]]
     - _MTBF_
     - _Failures_
