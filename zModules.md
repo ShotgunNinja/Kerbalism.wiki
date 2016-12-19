@@ -159,3 +159,22 @@ These type of sensors are available:
 | solar flux | solar flux in W/m^2
 | albedo flux | albedo radiation flux in W/m^2
 | body flux | radiative cooling flux of the nearest body, in W/m^2
+
+***
+### Patch injection
+The features enabled are specified by the user in Settings, and detected automatically from the modifiers used in the current profile. Then they are used to inject MM patches on-the-fly at loading time, so that it is possible to do conditional MM patching depending on the features enabled by using `:NEEDS[FeatureXXX]`. Likewise it is possible to use `:NEEDS[ProfileYYY]` to do conditional MM patching depending on the current profile.
+
+| FEATURE      | HOW IS DEFINED | WHAT DOES ENABLE
+|--------------|----------------|----
+| Reliability  | user-specified | component malfunctions and critical failures
+| Signal       | user-specified | the signal system
+| Science      | user-specified | the science system
+| SpaceWeather | user-specified | coronal mass ejections
+| Automation   | user-specified | script ui and automatic execution
+| Radiation    | detected from modifiers used | simulation and rendering of radiation
+| Shielding    | detected from modifiers used | shielding resource added to habitats
+| LivingSpace  | detected from modifiers used | volume is calculated for habitats
+| Comfort      | detected from modifiers used | comforts parts are added
+| Poisoning    | detected from modifiers used | co2 level is simulated in habitats
+| Pressure     | detected from modifiers used | atmosphere pressure is simulated in habitats
+| Habitat      | one or more other features require it  | the habitat module is added to parts
