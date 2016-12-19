@@ -1,5 +1,5 @@
 ### Profiles
-A profile describe a set of rules, supplies and processes. Profiles are defined in .cfg files that can contain MM patches related to the profile. These in turns should `NEED[ProfileXXX]`.
+A profile describe a set of rules, supplies and processes. Only a profile can be enabled.
 
 ***
 ### Rule
