@@ -1,4 +1,4 @@
-<img width=320 align=right src='https://github.com/ShotgunNinja/Kerbalism/raw/master/misc/img/banner.png' />
+![](https://github.com/ShotgunNinja/Kerbalism/raw/master/misc/img/banner.png)
 
 - [[Introduction]]
 - [[Environment]]
