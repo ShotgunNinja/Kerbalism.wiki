@@ -1,6 +1,3 @@
-### Introduction
-
-***
 ### Biological needs
 Kerbals need to eat *Food* and drink *Water*, multiple times a day. *Waste* and *WasteWater* is produced in return.
 
