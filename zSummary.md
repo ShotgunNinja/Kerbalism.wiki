@@ -32,11 +32,10 @@
     - _[Transfering data](https://github.com/ShotgunNinja/Kerbalism/wiki/zScience#transfering-data)_
     - _[Tweaks](https://github.com/ShotgunNinja/Kerbalism/wiki/zScience#tweaks)_
     - _[Supported experiments](https://github.com/ShotgunNinja/Kerbalism/wiki/zScience#supported-experiments)_
-- [[zResources]]
-    - _[Background simulation](https://github.com/ShotgunNinja/Kerbalism/wiki/zResources#background-simulation)_
-    - _[Solar panels](https://github.com/ShotgunNinja/Kerbalism/wiki/zResources#solar-panels)_
-    - _[Algorithm details](https://github.com/ShotgunNinja/Kerbalism/wiki/zResources#algorithm-details)_
-    - _[Supported modules](https://github.com/ShotgunNinja/Kerbalism/wiki/zResources#supported-modules)_
+- [[zResource Simulation]]
+    - _[Consumers and producers](https://github.com/ShotgunNinja/Kerbalism/wiki/zResource-Simulation#consumers-and-producers)_
+    - _[Solar panels](https://github.com/ShotgunNinja/Kerbalism/wiki/zResource-Simulation#solar-panels)_
+    - _[Supported modules](https://github.com/ShotgunNinja/Kerbalism/wiki/zResource-Simulation#supported-modules)_
 - [[zAutomation]]
     - _[Scripts](https://github.com/ShotgunNinja/Kerbalism/wiki/zAutomation#scripts)_
     - _[Editor](https://github.com/ShotgunNinja/Kerbalism/wiki/zAutomation#editor)_
