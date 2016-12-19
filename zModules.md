@@ -110,7 +110,7 @@ For some of the modules supported by the simulation and planner, it may be not p
 | PROPERTY        | DESCRIPTION                  | DEFAULT 
 | ----------------|------------------------------|--------
 | toggle          | true to show the toggle button in editor |  true
-| considered      | true to consider the part modules in planner by default | bool | false
+| considered      | true to consider the part modules in planner by default | false
 
 ***
 ### ProcessController
