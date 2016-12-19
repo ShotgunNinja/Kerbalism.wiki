@@ -4,13 +4,13 @@
     - _[Radiation](https://github.com/ShotgunNinja/Kerbalism/wiki/zEnvironment#radiation)_
     - _[Space weather](https://github.com/ShotgunNinja/Kerbalism/wiki/zEnvironment#space-weather)_
 - [[zHabitat]]
-    - _Pseudo-resources_
-    - _Atmosphere control_
-    - _Radiation shielding_
-    - _Enable/disable habitats_
-    - _Equalization and venting_
-    - _Inflatable habitats_
-    - _Comforts_
+    - _[Pseudo-resources](https://github.com/ShotgunNinja/Kerbalism/wiki/zHabitat#pseudo-resources)_
+    - _[Atmosphere control](https://github.com/ShotgunNinja/Kerbalism/wiki/zHabitat#atmosphere-control)_
+    - _[Radiation shielding](https://github.com/ShotgunNinja/Kerbalism/wiki/zHabitat#radiation-shielding)_
+    - _[Enable/disable habitats](https://github.com/ShotgunNinja/Kerbalism/wiki/zHabitat#enabledisable-habitats)_
+    - _[Equalization and venting](https://github.com/ShotgunNinja/Kerbalism/wiki/zHabitat#equalization-and-venting)_
+    - _[Inflatable habitats](https://github.com/ShotgunNinja/Kerbalism/wiki/zHabitat#inflatable-habitats)_
+    - _[Comforts](https://github.com/ShotgunNinja/Kerbalism/wiki/zHabitat#comforts)_
 - [[zReliability]]
     - _MTBF_
     - _Failures_
