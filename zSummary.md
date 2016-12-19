@@ -80,7 +80,7 @@
     - _Device Manager_
     - _File Manager_
     - _Notepad_
-- [[zDefault Profile|]] ![](https://img.shields.io/badge/-TODO-red.svg?style=plastic)
+- [[zDefault Profile|]]
     - _Introduction_
     - _Biological Needs_
     - _Psychological Needs_
