@@ -17,24 +17,6 @@ Mark the part as a comfort provider.
 | bonus        | the comfort bonus provided   |
 | desc         | short description shown in part tooltip |
 
-These are the comfort bonuses supported. Their actual contribution to the _comfort_factor_ is determined from user settings. Some of the bonuses are provide from environmental conditions, but can also be provided by parts.
-
-| COMFORT     | CONDITION
-| ------------|------------------------
-| firm-ground | vessel is landed
-| not-alone   | more than 1 crew member in the vessel
-| call-home   | vessel can communicate with DSN
-| exercise    | no conditions, provided only by parts 
-| panorama    | no conditions, provided only by parts
-
-Some stock parts provide a comfort bonus, if the feature is enabled.
-
-| PART        | BONUS
-|-------------|--------------
-| Hithiker    | exercise
-| Cupola      | panorama
-| Octo2 probe core | not-alone
-
 ***
 ### Configure
 ![](https://img.shields.io/badge/-TODO-red.svg?style=plastic)
