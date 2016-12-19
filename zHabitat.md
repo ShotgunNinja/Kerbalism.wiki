@@ -33,3 +33,15 @@ When an habitat transition from the enabled to disabled state or viceversa, spec
 ***
 ### Inflatable habitats
 If an habitat is inflatable, its inflate/deflate animation will be driven by the actual pressure of the part.
+
+***
+### Comforts
+Comforts are provided by some vessel conditions, or by parts implementing the *Comfort* module. The contributions are specified in *Settings*.
+
+| COMFORT     | CONDITION                                     | PART
+| ------------|-----------------------------------------------|----------
+| firm-ground | vessel is landed                              | Gravity Ring
+| not-alone   | more than 1 crew member in the vessel         | 
+| call-home   | vessel can communicate with DSN               |
+| exercise    |          | Hitchiker
+| panorama    |          | Cupola
