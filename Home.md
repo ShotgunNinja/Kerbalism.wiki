@@ -79,11 +79,10 @@
 - [[GUI]]
     - _[Planner](https://github.com/ShotgunNinja/Kerbalism/wiki/GUI#planner)_
     - _[Monitor](https://github.com/ShotgunNinja/Kerbalism/wiki/GUI#monitor)_
-    - _[Vessel Info](https://github.com/ShotgunNinja/Kerbalism/wiki/GUI#vessel-info)_
-    - _[Body Info](https://github.com/ShotgunNinja/Kerbalism/wiki/GUI#body-info)_
+    - _[Telemetry](https://github.com/ShotgunNinja/Kerbalism/wiki/GUI#telemetry)_
     - _[Device Manager](https://github.com/ShotgunNinja/Kerbalism/wiki/GUI#device-manager)_
     - _[File Manager](https://github.com/ShotgunNinja/Kerbalism/wiki/GUI#file-manager)_
-    - _[Notepad](https://github.com/ShotgunNinja/Kerbalism/wiki/GUI#notepad)_
+    - _[Body Info](https://github.com/ShotgunNinja/Kerbalism/wiki/GUI#body-info)_
 - [[Default Profile|]]
     - _[Biological Needs](https://github.com/ShotgunNinja/Kerbalism/wiki/Default-Profile#biological-needs)_
     - _[PsychologicalNeeds](https://github.com/ShotgunNinja/Kerbalism/wiki/Default-Profile#psychological-needs)_
