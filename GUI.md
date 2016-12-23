@@ -13,6 +13,7 @@ The *vessel monitor* is available in the space center, the tracking station and 
 
 ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/img/gui/monitor.png)
 
+The monitor will show a list of vessels, and a summary of its state represented with indicator icons.
 From left to right:
 - vessel name
 - body name
@@ -22,7 +23,9 @@ From left to right:
 - reliability status
 - signal status
 
-Click on a vessel to reveal its *config panel*, where it is possible to control what kind of warnings are notified about that vessel, to assign it to a group for filtering, and to open additional UI windows.
+Click on a vessel in the list will select it. The monitor will then show a panel about the vessel. Right-clicking anywhere in the monitor to de-select the vessel and go back to the list view.
+
+In the vessel details, select what panel to display by left-clicking on the menu entries. Right-click on the menu entries instead to popout that panel as a window.
 
 **Groups and Filtering**
 
@@ -81,29 +84,25 @@ From the *vessel config* you can see and change the *group* a vessel is assigned
 | ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/signal-red.png) | No signal / Blackout
 
 ***
-### Vessel info
-Right clicking on a vessel name in the monitor will show the *vessel info* window, containing detailed informations about the vessel and its crew.
+### Telemetry
+This panel show readings from the vessel, including: crew vitals, resource supply levels, habitat and environment info. 
 
-![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/img/gui/vessel-info.png)
-
-***
-### Body info
-When in the tracking station or map view, press **B** to toggle the *body info window*. Here some information about the body atmosphere and radiation environment are provided, and the rendering of radiation fields can be controlled.
-
-![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/img/gui/body-info.png)
+![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/img/gui/telemetry.png)
 
 ***
 ### Device manager
-The device manager UI is opened by clicking on the _scripts_ icon in *vessel config*. It can be used as an editor for scripts, but also to show and control the status of all components in a vessel.
+This panel can be used as an editor for scripts, but also to show and control the status of all components in a vessel.
 
 ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/img/gui/dev-manager.png)
 
 ***
 ### File manager
-The file manager UI permit to visualize files stored in a vessel drive, flag them for transmission or analysis, and delete them. Hovering on a file will display a tooltip with additional informations.
+This panel permit to visualize files stored in a vessel drive, flag them for transmission or analysis, and delete them. Hovering on a file will display a tooltip with additional informations.
 
 ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/img/gui/file-manager.png)
 
 ***
-### Notepad
-Finally, it is possible to take some notes for each vessel. To open the notepad, click on the _notes_ icon in *vessel config*.
+### Body info
+When in the tracking station or map view, press **B** to open the *body info window*. Here some information about the body atmosphere and radiation environment are provided, and the rendering of radiation fields can be controlled.
+
+![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/img/gui/body-info.png)
