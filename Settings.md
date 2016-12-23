@@ -41,4 +41,3 @@ These settings can be used to select a profile, enable/disable features, fine-tu
 | StockMessages           | use the stock messages instead of our own message box | false
 | MessageLength           | duration of messages on screen in seconds | 6.66
 | LowQualityRendering     | use less particles to render the magnetic fields | false
-| ShowBodyInfo            | show the body info panel at start, can still be toggled with B | true
