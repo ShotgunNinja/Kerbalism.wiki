@@ -27,11 +27,11 @@ A rule describe a mechanic that increment an accumulator per-kerbal based on the
 
 ***
 ### Supply
-A supply definition describe how a specific Resource is:
-. amount added to all manned pods, in proportion of crew capacity
-. capacity added to EVA Kerbals, that will then take the resources when going out on EVa
-. amount gifted to resque contracts victims
-. warning and danger levels for the resource, and messages to show
+Supply details about a resource are described by a Supply definition. They are used to determine:
+- amount added to all manned pods, in proportion of crew capacity
+- capacity added to EVA Kerbals, that will then take the resources when going out on EVA
+- amount gifted to resque contracts victims
+- warning and danger levels for the resource, and messages to show
 
 | PROPERTY       | DESCRIPTION                  | DEFAULT 
 | ---------------|------------------------------|------
