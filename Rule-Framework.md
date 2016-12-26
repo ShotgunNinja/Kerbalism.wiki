@@ -3,7 +3,7 @@ A profile describe a set of rules, supplies and processes. Only a profile can be
 
 ***
 ### Rule
-A rule describe a mechanic that increment an accumulator per-kerbal based on the environment and the availability of resources. When the accumulator reach fatal threshold, the kerbal is killed. In alternative it is possible to trigger an *unplanned event* in the vessel.
+A rule describe a mechanic that increment an accumulator per-kerbal based on the environment and the availability of resources. When the accumulator reach fatal threshold, the rule can be configured to *kill* the kerbal, or to trigger an *unplanned event* instead.
 
 | PROPERTY     | DESCRIPTION                  | DEFAULT 
 | -------------|------------------------------|---------
@@ -59,7 +59,7 @@ Processes are 'vessel-wide' resource conversions, with rates that can be influen
 
 ***
 ### Modifiers
-The resource consumption and property degeneration rate of a *rule* can be multiplied by values determined from environment, habitat conditions, and resource levels. Multiple modifiers can be combined together.
+Rule and Process rates can be influenced by the environment, habitat conditions and resource levels. This is accomplished by multipling the rates with a set of modifiers, that can be specified as a comma-separed list.
 
 | MODIFIER          | RATES ARE MULTIPLIED BY
 | ------------------|------------------------------- |
