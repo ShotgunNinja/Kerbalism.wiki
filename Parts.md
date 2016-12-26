@@ -40,7 +40,7 @@ An environment radiation sensor
 ### Chemical Plant
 A rescaled and retextured version of the stock ISRU plant
 - _name_: kerbalism-chemicalplant
-- _enabled by_: part containing a module
+- _enabled by_: part contain a module
 
 ***
 <img align=right height=140 src='https://github.com/ShotgunNinja/Kerbalism/raw/master/misc/img/parts/short-antenna.png' />
