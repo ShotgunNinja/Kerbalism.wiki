@@ -25,7 +25,7 @@ Modules that consume and produce resources are simulated for unloaded vessels.
 
 ***
 ### Solar panels
-Solar panels output is simulated. Fixed panels orientation is taken into account, and traking panels are simulated around the pivot. A portion of the flux is blocked by the atmosphere, depending on density and path lenght.
+Solar panels output is simulated. Fixed panels orientation is taken into account, and traking panels are simulated around the pivot. A portion of the flux is blocked by the atmosphere, depending on density and path length.
 
 ***
 ### Algorithm details
