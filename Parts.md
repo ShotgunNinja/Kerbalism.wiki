@@ -26,21 +26,21 @@ A rotating ring habitat
 ### Active Shield
 A late-game active radiation shield
 - _name_: kerbalism-activeshield
-- _enabled by_: Radiation feature
+- _enabled by_: Radiation feature is enabled
 
 ***
 <img align=right height=140 src='https://github.com/ShotgunNinja/Kerbalism/raw/master/misc/img/parts/geiger-counter.gif' />
 ### Geiger Counter
 An environment radiation sensor
 - _name_: kerbalism-geigercounter
-- _enabled by_: Radiation feature
+- _enabled by_: Radiation feature is enabled
 
 ***
 <img align=right height=140 src='https://github.com/ShotgunNinja/Kerbalism/raw/master/misc/img/parts/chemical-plant.png' />
 ### Chemical Plant
 A rescaled and retextured version of the stock ISRU plant
 - _name_: kerbalism-chemicalplant
-- _enabled by_: part contain a module
+- _enabled by_: Part contain a module
 
 ***
 <img align=right height=140 src='https://github.com/ShotgunNinja/Kerbalism/raw/master/misc/img/parts/short-antenna.png' />
