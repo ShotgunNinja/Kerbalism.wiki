@@ -120,9 +120,7 @@ Transform non-transmissible data into transmissible data, over time.
 ### PlannerController
 The *Planner* simulate resource consumption and production for many types of modules, and most of the time it is useful to being able to toggle these on and off in the VAB to simulate different scenarios for the vessel.
 
-All kerbalism modules permit this, as well as some stock ones. But other modules don't, however.
-
-That's where the *PlannerController* comes in: once added to a part, it will add a toggle button in the part UI visible only in the VAB. The *Planner* then will consider or ignore all modules in that part depending on the toggle button state.
+Some modules do not offer any way to toggle them on and off in the VAB, and that's where the *PlannerController* comes in: once added to a part, it will add an editor-only toggle button. The *Planner* will then consider or ignore all modules in that part depending on the toggle button state.
 
 | PROPERTY        | DESCRIPTION                  | DEFAULT 
 | ----------------|------------------------------|--------
