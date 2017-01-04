@@ -59,6 +59,21 @@ Simulate a greenhouse. The crop grow over time, then it is harvested as a resour
 | shutters             | animation to manipulate shutters | 
 | plants               | animation to represent plant growth graphically | 
 
+Resources requirements (other than EC for the lamps) and by-products are specified using the stock *resHandler* specification:
+```
+INPUT_RESOURCE
+{
+  name = Water
+  rate = 0.00023148
+}
+
+OUTPUT_RESOURCE
+{
+  name = Oxygen
+  rate = 0.00463
+}
+```
+
 ***
 ### Habitat
 The part has an internal habitat.
@@ -103,7 +118,11 @@ Transform non-transmissible data into transmissible data, over time.
 
 ***
 ### PlannerController
-For some of the modules supported by the simulation and planner, it may be not possible or inconvenient to enable/disable the module in the VAB. This could be useful during design of the vessel. The PlannerController module address this situation: adding it to a part will add a toggle for the part UI, visible only in the editor, to control when the planner consider or ignore all the modules in that part.
+The *Planner* simulate resource consumption and production for many types of modules, and most of the time it is useful to being able to toggle these on and off in the VAB to simulate different scenarios for the vessel.
+
+All kerbalism modules permit this, as well as some stock ones. But other modules don't, however.
+
+That's where the *PlannerController* comes in: once added to a part, it will add a toggle button in the part UI visible only in the VAB. The *Planner* then will consider or ignore all modules in that part depending on the toggle button state.
 
 | PROPERTY        | DESCRIPTION                  | DEFAULT 
 | ----------------|------------------------------|--------
