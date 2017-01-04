@@ -23,7 +23,7 @@ From left to right:
 - reliability status
 - signal status
 
-Click on a vessel in the list will select it. The monitor will then show a panel about the vessel. Right-clicking anywhere in the monitor to de-select the vessel and go back to the list view.
+Clicking on a vessel in the list will select it. The monitor will then show a panel about the vessel. Right-clicking anywhere in the monitor to de-select the vessel and go back to the list view.
 
 In the vessel details, select what panel to display by left-clicking on the menu entries. Right-click on the menu entries instead to popout that panel as a window.
 
