@@ -51,4 +51,6 @@ Only these modules are supported by the automation system:
 | ModuleLight (and some derivates) | Turn on/off
 | ModuleResourceConverter (and some derivates) | Start/Stop
 | ModuleResourceHarvester | Start/Stop
+| SCANsat | Start/Stop scanning
+| ModuleSCANresourceScanner | Start/Stop scanning
 
