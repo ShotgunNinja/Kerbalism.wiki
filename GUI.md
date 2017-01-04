@@ -29,7 +29,7 @@ In the vessel details, select what panel to display by left-clicking on the menu
 
 **Groups and Filtering**
 
-From the *vessel config* you can see and change the *group* a vessel is assigned to. The group is just a string. When at least one of the vessel is assigned to a group, the *filter bar* will appear at the bottom of the monitor. Click on it and type a group string to hide all vessels except the members of that group.
+Next to the menu entries in *vessel details* you can see and change the *group* a vessel is assigned to. The group is just a string. When at least one of the vessel is assigned to a group, the *filter bar* will appear at the bottom of the monitor. Click on it and type a group string to hide all vessels except the members of that group.
 
 ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/misc/img/gui/monitor-filter.gif)
 
