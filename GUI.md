@@ -70,17 +70,17 @@ Next to the menu entries in *vessel details* you can see and change the *group* 
 
 |   |   |
 |---|---|
-| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/wrench-white.png) | No malfunctions
-| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/wrench-yellow.png) | *Minor* malfunctions
-| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/wrench-red.png) | *Major* malfunctions
+| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/wrench-white.png) | No failures
+| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/wrench-yellow.png) | One or more *malfunctions*
+| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/wrench-red.png) | One or more *critical failures*
 
 
 **Signal icon**
 
 |   |   |
 |---|---|
-| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/signal-white.png) | Direct link
-| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/signal-yellow.png) | Signal relayed by another vessel
+| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/signal-white.png) | Transmission rate above 5kbps
+| ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/signal-yellow.png) | Transmission rate below 5kbps
 | ![](https://raw.githubusercontent.com/ShotgunNinja/Kerbalism/master/GameData/Kerbalism/Textures/signal-red.png) | No signal / Blackout
 
 ***
