@@ -189,12 +189,12 @@ Disable other modules when a _failure_ happen.
 
 ***
 ### Sensor
-Add environmental readings to a part UI.
+Add environmental readings to a part UI, and to the *telemetry* panel in *Monitor*.
 
 | PROPERTY        | DESCRIPTION                  | DEFAULT 
 | ----------------|------------------------------|------
 | type            | type of sensor               | 
-| pin             | pin animation driven by readings | 
+| pin             | pin animation driven by telemetry value | 
 
 These type of sensors are available:
 
@@ -202,9 +202,8 @@ These type of sensors are available:
 |------|-----------
 | temperature | external vessel temperature in K
 | radiation | environment radiation at vessel position, in rad/s (before shielding is applied)
-| solar flux | solar flux in W/m^2
-| albedo flux | albedo radiation flux in W/m^2
-| body flux | radiative cooling flux of the nearest body, in W/m^2
+| pressure | environment pressure in kPA
+| gravioli | number of negative gravioli particles detected
 
 ***
 ### Patch injection
