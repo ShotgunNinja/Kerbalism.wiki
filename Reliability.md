@@ -23,7 +23,7 @@ The only way to plan around component failures is redundancy. To incentive this 
 
 ***
 ### Supported modules
-The system can trigger failures on arbitrary modules in a part, using the Reliability module. Most of the time, this will not even be necessary as this module is added automatically for most stock components.
+The system can trigger failures on arbitrary modules in a part, using the Reliability module. This module is added automatically for most stock components.
 
 | COMPONENT                   | MTBF (y)      | REPAIR  | REDUNDANCY GROUP | EXTRA COST | EXTRA MASS
 |-----------------------------|---------------|----------|------------------|-----------|-------------
