@@ -23,8 +23,8 @@ Scripts are triggered by the following conditions
 | space      | reaching space
 | sunlight   | sun return visible
 | shadow     | sun get occluded
-| power_high | EC level goes above 85%
-| power_low  | EC level goes below 15%
+| power_high | EC level goes above 80%
+| power_low  | EC level goes below 20%
 | rad_low    | radiation goes below 0.02 rad/h
 | rad_high   | radiation goes above 0.05 rad/h
 | linked     | signal is regained
