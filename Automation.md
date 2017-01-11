@@ -45,7 +45,7 @@ Only these modules are supported by the automation system:
 | Harvester | Start/Stop
 | Laboratory | Start/Stop
 | Process Controller | Start/Stop
-| Gravity Ring       | GravityRing | Enable/Disable
+| Gravity Ring       | Enable/Disable
 | ModuleDeployableSolarPanel | Extend/Retract
 | ModuleGenerator | Start/Stop
 | ModuleLight (and some derivates) | Turn on/off
