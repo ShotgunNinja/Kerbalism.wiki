@@ -72,7 +72,7 @@ Rule and Process rates can be influenced by the environment, habitat conditions 
 | living_space      | the _volume_ per-capita, normalized against an ideal living space
 | comfort           | the _comfort factor_, computed from the Comfort providers in the vessel
 | pressure          | the _pressure factor_, or 1.0 if _Atmosphere_ level is above threshold (both specified in settings)
-| poisoning         | the _poisonign_factor_, or 1.0 if _WasteAtmosphere_ level is above shreshold (both specified in settings)
+| poisoning         | the _poisoning_factor_, or 1.0 if _WasteAtmosphere_ level is above shreshold (both specified in settings)
 | per_capita        | the inverse of number of crew members, the effect on rates is a division by number of crew members
 | _{resource name}_ | the level of resource specified
 
