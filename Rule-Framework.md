@@ -47,14 +47,14 @@ Supply details about a resource are described by a Supply definition. They are u
 
 ***
 ### Process
-Processes are 'vessel-wide' resource conversions, with rates that can be influenced by the environment, habitat conditions, and level of resources.
+Processes are 'vessel-wide' resource producers/consumers, with rates that can be influenced by the environment, habitat conditions, and level of resources.
 
 | PROPERTY       | DESCRIPTION                     | DEFAULT 
 | ---------------| --------------------------------|---
 | name           | unique name for the process     | 
 | modifiers      | comma-separed list of modifiers | 
-| input          | one or more input resource names and rates, in the format `input = resource@rate' | 
-| output         | one or more output resource names and rates, in the format `output = resource@rate' | 
+| input          | zero or more input resource names and rates, in the format `input = resource@rate' | 
+| output         | zero or more output resource names and rates, in the format `output = resource@rate' | 
 | dump           | dump excess output overboard | true
 
 ***
