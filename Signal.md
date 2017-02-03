@@ -21,3 +21,6 @@ When multiple communication links are available for a vessel, the path with the 
 ### Extending antennas
 Antenna need to be extended to work. This can be used by the player to configure what antennas are used for transmission, at any time. As a special case, extending and retracting antennas is possible even when the vessel is not controllable.
 
+***
+### Control models for unlinked vessels
+There are 3 different models for control loss in vessels without a connection, that can be choosed in _Settings_. The **none** model, that is selected by default, cause complete loss of control on unlinked vessels. The **limited** model instead permit partial control of the vessel (with the exact same limitations as the limited control feature of the stock CommNet system). The **full** model cause no loss of control, so that signal loss only affect data transmission.
