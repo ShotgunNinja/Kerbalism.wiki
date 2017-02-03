@@ -6,7 +6,7 @@ A script represent a list of state changes for all vessel components. Each compo
 
 ***
 ### Editor
-There is a simple graphical editor for the Scripts conditions. It can be opened by clicking on the 'Scripts' icon in the Monitor UI. Click on the arrows in the window title to select one of the scripts, or the special _direct control_ mode. Then click on the components to change their state.
+There is a simple graphical editor for the Scripts conditions. It can be opened by clicking on the 'auto' icon in the Monitor UI. Click on the arrows in the window title to select one of the scripts, or the special _direct control_ mode. Then click on the components to change their state.
 
 ***
 ### Direct control
