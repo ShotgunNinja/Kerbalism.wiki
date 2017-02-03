@@ -20,7 +20,7 @@ Likewise, the CO2 level can be regulated by consuming or producing the WasteAtmo
 
 ***
 ### Radiation shielding
-The environment radiation is shielded by the _shielding factor_, determined as the level of Shielding resource so that `factor = env_radiation * shielding_amount / shielding_capacity`. The user can choose the level of Shielding in the editor. It is possible to influence the level by producing or consuming the Shielding resource.
+The user can choose the level of _Shielding_ for each individual habitat part, in the editor. The overall _Shielding_ level in all enabled habitat parts is then used to reduce the environment radiation. It is possible to influence the level after launch by producing or consuming the Shielding resource.
 
 ***
 ### Enable/disable habitats
