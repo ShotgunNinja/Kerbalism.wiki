@@ -39,7 +39,7 @@ The greenhouse growth is configured to:
 * consume *Water* and *Ammonia*
 * produce *WasteWater* and *Oxygen* as a by-product
 * consume *ElectricCharge* for the artificial lighting lamps, when their use is required
-* require a pressure of at least 10kPA
+* require an internal pressure of at least 10kPA
 * require radiation level not in excess of 0.03 rad/h
 
 ***
