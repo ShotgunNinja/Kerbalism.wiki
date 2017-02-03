@@ -5,7 +5,7 @@ Temperatures in space range from ridiculously low to extremely high. The tempera
 ### Radiation
 Celestial bodies interact in complex ways with radiation. Some have magnetopauses that shield radiation. Others have regions populated by extremely charged particles.
 
-This is modelled with 'radiation fields': regions of space around a celestial body that have an associated radiation level. The overall radiation level for a vessel is then determined by evaluating all the fields overlapping at the vessel position.
+This is modelled with _radiation fields_: regions of space around a celestial body that have an associated radiation level. The overall radiation level for a vessel is then determined by evaluating all the fields overlapping at the vessel position.
 
 These fields are rendered in map view or the tracking station. They can be toggled by pressing _Keypad 0/1/2/3_, or by using the _Body Info_ window.
 
