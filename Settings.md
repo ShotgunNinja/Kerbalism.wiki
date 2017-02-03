@@ -16,10 +16,10 @@ These settings can be used to select a profile, enable/disable features, fine-tu
 | ComfortNotAlone         | not-alone comfort factor | 0.1
 | ComfortCallHome         | call-home comfort factor | 0.1
 | ComfortPanorama         | panorama comfort factor | 0.1
-| PressureFactor          | pressurized modifier value for vessels below the threshold | 10.0
-| PressureThreshold       | level of atmosphere resource that determine pressurized status | 0.9
-| PoisoningFactor         | poisoning modifier value for vessels below threshold | 0.0
-| PoisoningThreshold      | level of waste atmosphere resource that determine co2 poisoning status | 0.02
+| PressureFactor          | _pressurized_ modifier value for vessels below the threshold | 10.0
+| PressureThreshold       | level of atmosphere resource that determine _pressurized_ modifier status | 0.9
+| PoisoningFactor         | _poisoning_ modifier value for vessels below threshold | 0.0
+| PoisoningThreshold      | level of waste atmosphere resource that determine _poisoning_ modifier status | 0.02
 | ShieldingEfficiency     | proportion of radiation blocked by shielding (at max amount) | 0.9
 | StormRadiation          | radiation during a solar storm, in rad/h | 5.0
 | ExternRadiation         | radiation outside the heliopause, in rad/h | 0.04
