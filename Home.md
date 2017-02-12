@@ -27,6 +27,7 @@
     - _[Transmission cost](https://github.com/ShotgunNinja/Kerbalism/wiki/Signal#transmission-cost)_
     - _[Best path](https://github.com/ShotgunNinja/Kerbalism/wiki/Signal#best-path)_
     - _[Extending antennas](https://github.com/ShotgunNinja/Kerbalism/wiki/Signal#extending-antennas)_
+    - _[Control loss](https://github.com/ShotgunNinja/Kerbalism/wiki/Signal#control-loss)_
 - [[Science]]
     - _[Storage](https://github.com/ShotgunNinja/Kerbalism/wiki/Science#storage)_
     - _[Transmission](https://github.com/ShotgunNinja/Kerbalism/wiki/Science#transmission)_
