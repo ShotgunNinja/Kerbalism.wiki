@@ -30,7 +30,7 @@ A rule describe a mechanic that increment an accumulator per-kerbal based on the
 Supply details about a resource are described by a Supply definition. They are used to determine:
 - amount added to all manned pods, in proportion of crew capacity
 - capacity added to EVA Kerbals, that will then take the resources when going out on EVA
-- amount gifted to resque contracts victims
+- amount gifted to rescue contracts victims
 - warning and danger levels for the resource, and messages to show
 
 | PROPERTY       | DESCRIPTION                  | DEFAULT 
@@ -38,7 +38,7 @@ Supply details about a resource are described by a Supply definition. They are u
 | resource       | name of resource             | 
 | on_pod         | how much resource to add to manned parts, per-kerbal | 0.0
 | on_eva         | how much resource to take on eva, if any | 0.0
-| on_resque      | how much resource to gift to resque missions | 0.0 
+| on_rescue      | how much resource to gift to rescue missions | 0.0 
 | empty          | set initial amount to zero | false
 | low_threshold  | at what level the resource is considered low | 0.15
 | low_message    | messages shown when level goes below low threshold, you can use _message macros_ here. | 
