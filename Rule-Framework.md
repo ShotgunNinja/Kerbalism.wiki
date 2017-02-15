@@ -1,5 +1,5 @@
 ### Profiles
-A profile describe a set of rules, supplies and processes. Only a profile can be enabled.
+A profile is a named set of rules, supplies and processes. Multiple profiles can cohexist in the same install, and can be defined anywhere inside the GameData folder. At any time, only the one specified by the user in *Settings* is used.
 
 ***
 ### Rule
