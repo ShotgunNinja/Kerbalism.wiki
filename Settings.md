@@ -29,7 +29,6 @@ These settings can be used to select a profile, enable/disable features, fine-tu
 | StormEjectionSpeed      | cme speed in m/s | 1000000
 | UnlinkedControl         | available control for unlinked vessels: 'none', 'limited' or 'full' | 'none'
 | ExtendedAntenna         | antenna only work if extended | true
-| ControlRate             | data rate required for control, in Mb/s | 0.000001
 | ScienceDialog           | keep the stock science results dialog around | true
 | QualityScale            | scale applied to MTBF for high-quality components | 4.0
 | CriticalChance          | proportion of malfunctions that lead to critical failures | 0.25
