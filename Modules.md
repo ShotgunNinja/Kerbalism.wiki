@@ -129,7 +129,7 @@ Similar to the stock resource harvester. The differences are that the output doe
 | title           | name to show on ui | 
 | type            | type of resource, same values accepted by stock harvester | 0
 | resource        | resource to extract | 
-| min_abundance   | minimal abundance required, in percentual |
+| min_abundance   | minimal abundance required, in the range [0,1] |
 | min_pressure    | minimal pressure required, in kPA |
 | rate            | rate of resource to extract when abundance is above threshold |
 | ec_rate         | rate of ec consumption per-second, irregardless of abundance |
