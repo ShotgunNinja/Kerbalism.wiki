@@ -131,8 +131,8 @@ Similar to the stock resource harvester. The differences are that the output doe
 | resource        | resource to extract | 
 | min_abundance   | minimal abundance required, in the range [0,1] |
 | min_pressure    | minimal pressure required, in kPA |
-| rate            | rate of resource to extract when abundance is above threshold |
-| ec_rate         | rate of ec consumption per-second, irregardless of abundance |
+| rate            | amount of resource to extract per-second, when abundance is above threshold |
+| ec_rate         | amount of EC consumed per-second, irregardless of abundance |
 | drill           | the drill transform | 
 
 ***
