@@ -32,6 +32,8 @@ Each pod can be configured with 2 ECLSS setups among the following:
 | Pressure Control | Consume Nitrogen to keep the internal pressure at an acceptable level | Engineering 101
 | Water Recycler | Extract potable water out of waste water | Space Exploration
 | Waste Processor | Extract ammonia out of organic waste | Advanced Exploration
+| Waste Compressor | Compact waste to the density of lead, for use in radiation shielding | Precision Engineering
+| Monoprop Fuel Cell | Burn monoprop, producing water and nitrogen as by-products | Advanced Electrics
 
 ***
 ### Greenhouse
