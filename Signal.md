@@ -3,7 +3,7 @@ To transmit data, vessels need a valid communication link with the [Deep Space N
 
 ***
 ### Antennas
-Antennas comes in two types: _Low-Gain_ and _High-Gain_. The former can be used for short-range communications with DSN and other vessels, while the latter is always implicitly pointed at DSN.
+Antennas comes in two types: _Low-Gain_ and _High-Gain_. The former are omnidirectional and can be used for short-range communications with DSN and other vessels, while the latter are directional and always implicitly pointed at DSN.
 
 ***
 ### Inter-vessel communication
