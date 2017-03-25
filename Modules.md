@@ -6,7 +6,7 @@ The part is able to transmit data.
 | AntennaType  | type of antenna - one of 'low_gain' or 'high_gain' | 
 | cost         | cost of transmission in EC/s |  
 | rate         | transmission rate at zero distance in Mb/s | 
-| dist         | distance at which transmission rate drop to zero | 
+| dist         | distance at which transmission rate drop to zero, in meters | 
 
 ***
 ### Comfort
