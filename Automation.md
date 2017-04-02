@@ -38,7 +38,7 @@ Scripts are triggered by the following conditions
 Only these modules are supported by the automation system:
 
 | MODULE  | ACTION
-|--------------------|---------|----------------------------------
+|--------------------|--------
 | Antenna | Extend/Retract
 | Emitter | Enable/Disable
 | Greenhouse | Enable/Disable
@@ -52,4 +52,3 @@ Only these modules are supported by the automation system:
 | ModuleResourceConverter (and some derivates) | Start/Stop
 | ModuleResourceHarvester | Start/Stop
 | SCANsat | Start/Stop scanning
-
