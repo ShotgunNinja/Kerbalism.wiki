@@ -1,8 +1,8 @@
 ### Resources
 Modules that consume and produce resources are simulated for unloaded vessels.
 
-| MODULE  | 
-|---------|-
+| MODULE  |   |
+|---------|---
 | Greenhouse                   |
 | GravityRing                  |
 | Emitter                      |
