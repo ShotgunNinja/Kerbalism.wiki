@@ -45,4 +45,5 @@ The system can trigger failures on arbitrary modules in a part, using the Reliab
 | Chemical Plant (DP)         | 8             | Engineer |                  | 1.0       | 0.2
 | Crustal Harvester (DP)      | 8             | Engineer |                  | 1.0       | 0.2
 | Atmospheric Harvester (DP)  | 8             | Engineer |                  | 1.0       | 0.5
+
 *_DP: Default Profile_
