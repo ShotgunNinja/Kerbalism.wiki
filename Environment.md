@@ -57,6 +57,7 @@ The **RadiationBody** associate a _RadiationModel_ to a celestial body, and defi
 | radiation_inner | | Radiation contribution inside the inner belt, in rad/h
 | radiation_outer | | Radiation contribution inside the outer belt, in rad/h
 | radiation_pause | | Radiation contribution inside the magnetopause, in rad/h
+| reference | 0 | Index of the body used to determine radiation fields orientation
 
 Radiation is **computed** at a point by walking the 'body chain' and summing all contributions for that point, from all the fields overlapping with the point. When the top of the chain is reached the radiation value from _Settings.ExternRadiation_ is added.
 
