@@ -1,5 +1,5 @@
 ### Antenna
-The part is able to transmit data.
+The part is able to transmit and receive data.
 
 | PROPERTY     | DESCRIPTION                  | DEFAULT 
 | -------------|------------------------------|-----
@@ -10,7 +10,7 @@ The part is able to transmit data.
 
 ***
 ### Comfort
-The part provide comfort.
+The part provide comfort to the crew.
 
 | PROPERTY     | DESCRIPTION                  | DEFAULT 
 | -------------|------------------------------|----
@@ -109,8 +109,8 @@ The part has an internal habitat.
 
 | PROPERTY     | DESCRIPTION                  |  DEFAULT 
 | -------------|------------------------------|-----------
-| volume       | habitable volume in m^3, deduced from bounding box if not specified | 
-| surface      | external surface in m^2, deduced from bounding box if not specified | 
+| volume       | habitable volume in m³, deduced from bounding box if not specified | 
+| surface      | external surface in m², deduced from bounding box if not specified | 
 | inflate      | inflate animation, if any | 
 | toggle       | show the enable/disable toggle | true
 
