@@ -10,7 +10,7 @@ A rule describe a mechanic that increment an accumulator per-kerbal based on the
 | name         | unique name for the rule     | 
 | input        | resource consumed, if any    | 
 | output       | resource produced, if any    | 
-| interval     | if 0 the rule is executed per-second, else it is executed every 'interval' seconds | 0.0
+| interval     | if 0 the rule is executed continuously, else it is executed every 'interval' seconds | 0.0
 | rate         | amount of input resource to consume at each execution | 0.0
 | ratio        | ratio of output resource in relation to input consumed, deduced automatically from input and output density ratio if not specified | 0.0
 | degeneration | amount to add to the property at each execution, when we must degenerate | 0.0
@@ -42,8 +42,8 @@ Supply details about a resource are described by a Supply definition. They are u
 | empty          | set initial amount to zero | false
 | low_threshold  | at what level the resource is considered low | 0.15
 | low_message    | messages shown when level goes below low threshold, you can use _message macros_ here. | 
-| empty_message  | messages shown when level goes below low threshold, you can use _message macros_ here. | 
-| refill_message | messages shown when level goes below low threshold, you can use _message macros_ here. | 
+| empty_message  | messages shown when level reach zero, you can use _message macros_ here. | 
+| refill_message | messages shown when level goes back above low threshold, you can use _message macros_ here. | 
 
 ***
 ### Process
@@ -63,16 +63,16 @@ Rule and Process rates can be influenced by the environment, habitat conditions 
 
 | MODIFIER          | RATES ARE MULTIPLIED BY
 | ------------------|------------------------------- |
-| breathable        | zero inside the atmosphere of the home planet and above 25kPA of atmospheric pressure, 1.0 otherwise
-| temperature       | absolute difference between the external temperature, and the survival range that is specificable in settings.
+| breathable        | zero inside an atmosphere containing oxygen and above 25kPA of atmospheric pressure, 1.0 otherwise
+| temperature       | absolute difference between the external temperature, and the survival range that is specificable in settings
 | radiation         | incoming radiation at the vessel position, in rad/s
 | shielding         | _shielding factor_, computed from the level of Shielding resource
-| volume            | volume in m^3 of all enabled habitats in the vessel
-| surface           | surface in m^2 of all enabled habitats in the vessel
+| volume            | volume in m³ of all enabled habitats in the vessel
+| surface           | surface in m² of all enabled habitats in the vessel
 | living_space      | the _volume_ per-capita, normalized against an ideal living space
 | comfort           | the _comfort factor_, computed from the Comfort providers in the vessel
 | pressure          | the _pressure factor_, or 1.0 if _Atmosphere_ level is above threshold (both specified in settings)
-| poisoning         | the _poisoning_factor_, or 1.0 if _WasteAtmosphere_ level is above shreshold (both specified in settings)
+| poisoning         | the _poisoning_factor_, or 1.0 if _WasteAtmosphere_ level is above threshold (both specified in settings)
 | per_capita        | the inverse of number of crew members, the effect on rates is a division by number of crew members
 | _{resource name}_ | the level of resource specified
 
