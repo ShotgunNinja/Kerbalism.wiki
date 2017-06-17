@@ -8,9 +8,9 @@ Some pseudo-resources are added to each habitat. Each one is used to simulate ad
 
 | RESOURCE        | CAPACITY                 | USE                          | DENSITY (per-unit)
 |-----------------|--------------------------|------------------------------|-------------------------
-| Atmosphere      | Set from habitat volume  | Simulate pressure            | 1 m^3 of Nitrogen at STP
-| WasteAtmosphere | Set from habitat volume  | Simulate co2 level           | 1 m^3 of CarbonDioxide at STP
-| Shielding       | Set from habitat surface | Simulate radiation shielding | 1 m^2 of 20mm Pb layer
+| Atmosphere      | Set from habitat volume  | Simulate pressure            | 1 m³ of Nitrogen at STP
+| WasteAtmosphere | Set from habitat volume  | Simulate co2 level           | 1 m³ of CarbonDioxide at STP
+| Shielding       | Set from habitat surface | Simulate radiation shielding | 1 m² of 20mm Pb layer
 
 ***
 ### Atmosphere control
