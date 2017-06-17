@@ -41,12 +41,11 @@ Only these modules are supported by the automation system:
 |--------------------|--------
 | Antenna | Extend/Retract
 | Emitter | Enable/Disable
+| Gravity Ring       | Enable/Disable
 | Greenhouse | Enable/Disable
 | Harvester | Start/Stop
 | Laboratory | Start/Stop
-| Light | Turn on/off
 | Process Controller | Start/Stop
-| Gravity Ring       | Enable/Disable
 | ModuleDeployableSolarPanel | Extend/Retract
 | ModuleGenerator | Start/Stop
 | ModuleLight (and some derivates) | Turn on/off
